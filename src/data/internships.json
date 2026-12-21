@@ -1,0 +1,166 @@
+{
+  "title": "Internships — SUPROS",
+  "description": "Practical experience and mentorship for students on real industrial projects.",
+  "path": "/internships.html",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "hero": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Social Responsibility",
+        "href": "/social-responsibility.html"
+      },
+      {
+        "label": "Internships"
+      }
+    ],
+    "title": "Internships",
+    "lead": "Practical experience and mentorship for students on real industrial projects.",
+    "background": {
+      "src": "/src/images/pages/trainings-hero.jpg",
+      "alt": "",
+      "width": 1920,
+      "height": 1280
+    },
+    "aside": {
+      "image": {
+        "src": "/src/images/pages/trainings-photo.jpg",
+        "alt": "SUPROS engineer in a hard hat and safety vest in the Atyrau workshop",
+        "width": 1440,
+        "height": 960
+      },
+      "promo": {
+        "title": "Start your career with SUPROS",
+        "link": {
+          "label": "Send CV",
+          "href": "#request"
+        }
+      }
+    }
+  },
+  "statement": {
+    "label": "What we teach",
+    "text": "Interns join our engineering, supply and site teams in Atyrau and work on live projects — from thermal calculations and material selection to system design and installation, with an experienced mentor."
+  },
+  "pillars": [
+    {
+      "title": "Team",
+      "text": "Our collective strength comes from collaboration, diverse expertise and respect for individual contributions."
+    },
+    {
+      "title": "Growth",
+      "text": "We welcome challenges as opportunities to learn, develop and continually improve."
+    },
+    {
+      "title": "Reliability",
+      "text": "We build trust through consistency, accountability and dependable delivery in every relationship."
+    }
+  ],
+  "topics": {
+    "label": "Topics",
+    "items": [
+      "Thermal calculations",
+      "Material selection",
+      "System design",
+      "Installation"
+    ]
+  },
+  "audience": [
+    {
+      "title": "Technical university students",
+      "text": "Summer and semester internships with a mentor and a real project scope.",
+      "image": {
+        "src": "/src/images/pages/company-values.jpg",
+        "alt": "SUPROS hard hats and safety vests",
+        "width": 1440,
+        "height": 960
+      }
+    },
+    {
+      "title": "Graduates",
+      "text": "Entry-level placements with a path to a full-time role at SUPROS.",
+      "image": {
+        "src": "/src/images/pages/sustainability-epc.jpg",
+        "alt": "Student-built robot with SUPROS branding",
+        "width": 1094,
+        "height": 730
+      }
+    }
+  ],
+  "nia": {
+    "label": "NIA",
+    "text": "As Kazakhstan’s only member of the National Insulation Association (NIA), we bring international best practices to local industry.",
+    "link": {
+      "label": "Partners and memberships",
+      "href": "/about.html#partners"
+    }
+  },
+  "request": {
+    "id": "request",
+    "title": "Send your CV",
+    "contact": {
+      "title": "General inquiries",
+      "lines": [
+        {
+          "text": "+7 775 393 93 25",
+          "href": "tel:+77753939325"
+        },
+        {
+          "text": "info@supros.kz",
+          "href": "mailto:info@supros.kz"
+        }
+      ]
+    },
+    "form": {
+      "action": "/contacts.html",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "autocomplete": "name",
+          "placeholder": "Your name",
+          "required": true,
+          "marked": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "autocomplete": "email",
+          "placeholder": "name@company.kz",
+          "required": true,
+          "marked": true
+        },
+        {
+          "name": "role",
+          "label": "Desired role",
+          "placeholder": "Engineer, supply, site, other",
+          "type": "text",
+          "wide": true
+        }
+      ],
+      "upload": {
+        "name": "cv",
+        "title": "Attach CV — PDF or DOCX, up to 10 MB",
+        "hint": "Drag the file here or choose it from your computer",
+        "accept": ".pdf,.docx"
+      },
+      "submit": "Send CV",
+      "consent": {
+        "text": "I consent to the processing of my personal data in accordance with the",
+        "link": {
+          "label": "Privacy Policy",
+          "href": "/privacy.html"
+        }
+      }
+    }
+  }
+}

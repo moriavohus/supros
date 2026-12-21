@@ -1,0 +1,9 @@
+{#- T_PromoCard: бирюзовая карточка первого экрана — описание сверху, ссылка со стрелкой снизу
+    (Figma «Dark card» 2816:35056). card: text, link {label, href} -#}
+{% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
+{% macro PromoCard(card, class='') -%}
+<div class="T_PromoCard{% if class %} {{ class }}{% endif %}">
+  <p class="Subtitle mBody">{{ card.text }}</p>
+  {{ LinkLine({ label: card.link.label, href: card.link.href, icon: 'diagonal-l', wide: true }) }}
+</div>
+{%- endmacro %}

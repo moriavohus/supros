@@ -1,0 +1,57 @@
+/* ===== M_HeroCaptions ===== */
+/* Подписи акцентной карточки первого экрана — по одной на снимок слайдера,
+   в том же порядке. Лежат стопкой в одной ячейке, видна активная
+   (data-active, hero.js); смена — проявлением, с той же скоростью, что у
+   снимков. Подпись: заголовок, справа от него необязательный ярлык, внизу
+   ссылка. */
+
+.M_HeroCaptions {
+  display: grid;
+  flex: 1;
+  align-self: stretch;
+}
+
+.M_HeroCaption {
+  display: grid;
+  grid-area: 1 / 1;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  gap: var(--space-5) var(--space-3);
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(var(--space-2));
+  transition:
+    opacity var(--transition-slow),
+    transform var(--transition-slow),
+    visibility var(--transition-slow);
+
+  &[data-active] {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+  }
+
+  /* колонка под ярлык — только у подписи с ярлыком */
+  &:has(.A_Tag) {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .A_Tag {
+    position: static;
+  }
+
+  .A_LinkLine {
+    grid-column: 1 / -1;
+    align-self: end;
+    justify-self: start;
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* ссылка подписи — во всю ширину, как остальные на телефоне */
+  .M_HeroCaption .A_LinkLine {
+    justify-self: stretch;
+  }
+}

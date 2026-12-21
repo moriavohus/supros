@@ -1,0 +1,12 @@
+{#- O_Statement: крупное заявление на бледной бирюзе (Figma Web/Statement 2637:12723).
+    statement — строка или {label, text, link {label, href}, size: display (Display 64 — «Not listed?»)};
+    по умолчанию текст Title 40, как в копии на Trainings -#}
+{% macro Statement(statement) -%}
+{% set s = statement if statement.text else { text: statement } %}
+<section class="O_Statement W_Grid{% if s.size %} O_Statement--{{ s.size }}{% endif %}">
+  <div class="M_StatementText">
+    {% if s.label %}<p class="Caps">{{ s.label }}</p>{% endif %}
+    <p class="{{ 'Display Display--m mTitle' if s.size == 'display' else 'Title Title--xl Title--tight mHeading' }}" data-reveal>{{ s.text }}{% if s.link %} <a href="{{ s.link.href }}">{{ s.link.label }}</a>{% endif %}</p>
+  </div>
+</section>
+{%- endmacro %}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" fill="none" overflow="visible" aria-hidden="true" focusable="false"><defs><clipPath id="ill-ceramic-fibre-1"><rect x="40" y="76" width="90" height="24" rx="2" />
+</clipPath></defs><g>
+<rect x="10" y="40" width="60" height="60" rx="30" fill="var(--ill-shape)" />
+</g>
+<path d="M58 70C58 74.769 56.1075 79.3431 52.7379 82.7179C49.3684 86.0928 44.7973 87.9925 40.0283 88C35.2593 88.0075 30.6822 86.1221 27.3021 82.7579C23.922 79.3936 22.0151 74.8255 22.0001 70.0565C21.9851 65.2876 23.8633 60.7076 27.2222 57.3222C30.5811 53.9368 35.1462 52.0227 39.9152 52.0002C44.6841 51.9777 49.2671 53.8487 52.6578 57.2023C56.0484 60.5559 57.9697 65.118 57.9996 69.8869L56.9997 69.8932C56.9714 65.3892 55.1569 61.0806 51.9545 57.9133C48.7522 54.746 44.4239 52.979 39.9199 53.0002C35.4159 53.0214 31.1044 54.8292 27.9321 58.0265C24.7598 61.2238 22.9859 65.5494 23.0001 70.0534C23.0142 74.5574 24.8152 78.8718 28.0075 82.0491C31.1999 85.2264 35.5227 87.0071 40.0267 87C44.5308 86.9929 48.8479 85.1987 52.0303 82.0114C55.2126 78.824 57 74.5041 57 70H58Z" fill="var(--ill-hatch)" />
+<path d="M48 70C48 72.1196 47.1589 74.1525 45.6613 75.6524C44.1637 77.1523 42.1321 77.9967 40.0126 78C37.893 78.0033 35.8588 77.1654 34.3565 75.6702C32.8542 74.175 32.0067 72.1447 32 70.0251C31.9934 67.9056 32.8281 65.87 34.321 64.3654C35.8138 62.8608 37.8428 62.0101 39.9623 62.0001C42.0818 61.9901 44.1187 62.8216 45.6257 64.3121C47.1326 65.8026 47.9865 67.8302 47.9998 69.9497L46.9999 69.956C46.9882 68.1014 46.2411 66.3273 44.9225 65.0231C43.6039 63.7189 41.8216 62.9913 39.967 63.0001C38.1124 63.0088 36.3371 63.7532 35.0309 65.0697C33.7246 66.3863 32.9942 68.1674 33 70.022C33.0059 71.8766 33.7474 73.6531 35.0619 74.9614C36.3764 76.2697 38.1564 77.0029 40.011 77C41.8656 76.9971 43.6433 76.2583 44.9536 74.9459C46.264 73.6334 47 71.8546 47 70H48Z" fill="var(--ill-hatch)" />
+<g>
+<rect x="40" y="76" width="90" height="24" rx="2" fill="var(--ill-shape)" />
+<g clip-path="url(#ill-ceramic-fibre-1)"><rect x="42" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="45" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="48" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="51" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="54" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="57" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="60" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="63" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="66" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="69" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="72" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="75" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="78" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="81" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="84" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="87" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="90" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="93" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="96" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="99" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="102" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="105" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="108" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="111" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="114" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="117" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="120" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="123" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="126" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+<rect x="129" y="76" width="1" height="24" fill="var(--ill-hatch)" />
+</g></g>
+<circle cx="40" cy="70" r="3" fill="var(--ill-dot)" />
+</svg>

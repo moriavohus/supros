@@ -1,0 +1,15 @@
+{#- O_Pillars: три плитки (Figma «Why SUPROS» 2816:37962) — колонка 1, колонки 2–3, колонка 4;
+    тёмная бирюза, бледная бирюза, серая. Заголовок Title 40 сверху, текст Body снизу.
+    pillars: [{title, text}] -#}
+{% macro Pillars(pillars) -%}
+<section class="O_Pillars W_Grid">
+  <ul class="M_PillarList">
+    {% for pillar in pillars %}
+    <li class="T_Pillar">
+      <h3 class="Title Title--xl Title--tight mHeading">{{ pillar.title }}</h3>
+      <p class="Body Body--l">{{ pillar.text }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{%- endmacro %}

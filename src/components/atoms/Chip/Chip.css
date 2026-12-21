@@ -1,0 +1,19 @@
+/* ===== A_Chip ===== */
+/* Серая плашка с галочкой: поля 8 / 14, слева 10, между галочкой и
+   текстом 8 (Figma 2816:35030). */
+
+.A_Chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-1-75) var(--space-1) var(--space-1-25);
+  background: var(--color-surface-soft);
+  border-radius: var(--radius-s);
+  color: var(--color-accent-dark);
+}
+
+/* на фото первого экрана: белая на 30%, белый текст (Figma 2816:36702) */
+.A_Chip--glass {
+  background: var(--color-white-30);
+  color: var(--color-text-inverse);
+}

@@ -1,0 +1,40 @@
+/* ===== компоненты главной ===== */
+/* Порядок файла: основа → сетка → атомы (A_) → молекулы (M_) → плитки (T_) →
+   секции (O_) → утилиты (U_). Значения — только токены из vars.css, кегли —
+   только классы из typekit.css. Один и тот же элемент на странице — один
+   компонент: модификатор меняет роль, а не копирует разметку стилей. */
+
+/* ===== основа ===== */
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-text-inverse);
+}
+
+:focus-visible {
+  outline: var(--hairline) solid var(--color-accent);
+  outline-offset: var(--focus-offset);
+}
+
+
+/* ===== responsive ===== */
+/* Desktop-first. Базовые стили — style.css, здесь только переопределения
+   раскладки; мобильная шкала кеглей — в typekit.css. Брейкпоинты:
+   1440 — шапка отвязывается от колонок; 1279 — в шапке бургер и
+   полноэкранное меню (nav.js держит тот же порог); 1024 — поля уже;
+   768 — телефон по макету «Главная · Mobile v2» (Figma 2338:22694, ширина
+   393, поля 16). */
+
+@media (max-width: 768px) {
+  /* Ритм страницы (Figma 1Zd6…:1:1884): секции идут встык, у каждой
+     сверху поле 50; полоса «Our service areas» — шапка Engineering
+     solutions со своим полем 16. */
+  body {
+    background: var(--color-surface);
+  }
+}

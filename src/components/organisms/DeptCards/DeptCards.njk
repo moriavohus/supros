@@ -1,0 +1,11 @@
+{#- O_DeptCards: контакты отделов по четыре в ряд (Figma «contacts» 2816:38361). cards [DeptCard] -#}
+{% from "molecules/DeptCard/DeptCard.njk" import DeptCard %}
+{% macro DeptCards(cards) -%}
+<section class="O_DeptCards W_Grid">
+  <ul class="M_DeptList">
+    {% for card in cards %}
+    {{ DeptCard(card) }}
+    {% endfor %}
+  </ul>
+</section>
+{%- endmacro %}

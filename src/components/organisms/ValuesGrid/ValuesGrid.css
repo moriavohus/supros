@@ -1,0 +1,102 @@
+/* ===== O_ValuesGrid ===== */
+/* Сетка 4 колонки на фото (Figma 2816:36724): шапка на колонки 1–2, под
+   ней и рядом плитки 330 — встают по порядку, широкая занимает две
+   колонки. Крайние плитки дотянуты до краёв окна. */
+
+.O_ValuesGrid {
+  position: relative;
+  isolation: isolate;
+  grid-auto-flow: dense;
+
+  > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .M_HeadTile {
+    grid-column: 1 / 3;
+  }
+
+  /* список не рисует сам — его плитки встают в сетку секции */
+  .M_ValuesList {
+    display: contents;
+  }
+
+  .T_InfoTile {
+    min-height: var(--height-value);
+  }
+
+  .T_InfoTile--wide {
+    grid-column: span 2;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  /* шапка во всю ширину, плитки по две */
+  .O_ValuesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    .M_HeadTile {
+      grid-column: 1 / -1;
+      margin-right: calc(-1 * var(--grid-margin));
+    }
+
+    .T_InfoTile:nth-child(n) {
+      margin-inline: 0;
+      padding-inline: 0;
+
+      .M_InfoTileBody {
+        padding-inline: var(--tile-pad);
+      }
+    }
+
+    .T_InfoTile:nth-child(odd) {
+      margin-left: calc(-1 * var(--grid-margin));
+
+      .M_InfoTileBody {
+        padding-left: var(--grid-margin);
+      }
+    }
+
+    .T_InfoTile:nth-child(even),
+    .T_InfoTile--wide:nth-child(n) {
+      margin-right: calc(-1 * var(--grid-margin));
+
+      .M_InfoTileBody {
+        padding-right: var(--grid-margin);
+      }
+    }
+
+    .T_InfoTile--wide:nth-child(n) {
+      grid-column: 1 / -1;
+      margin-left: calc(-1 * var(--grid-margin));
+
+      .M_InfoTileBody {
+        padding-left: var(--grid-margin);
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .O_ValuesGrid {
+    grid-template-columns: minmax(0, 1fr);
+
+    .T_InfoTile:nth-child(n) {
+      min-height: 0;
+      margin-inline: calc(-1 * var(--grid-margin));
+
+      .M_InfoTileBody {
+        padding-inline: var(--grid-margin);
+      }
+    }
+
+    .M_HeadTile {
+      min-height: 0;
+      gap: var(--space-5);
+      padding-block: var(--space-6-25) var(--space-5);
+    }
+  }
+}

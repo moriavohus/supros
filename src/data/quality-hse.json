@@ -1,0 +1,63 @@
+{
+  "title": "Quality & HSE — SUPROS",
+  "description": "Industrial work needs more than skilled installers: it needs a controlled delivery process. Plan, execute, verify, hand over.",
+  "path": "/quality-hse.html",
+  "scripts": ["reveal", "nav", "footer"],
+  "hero": {
+    "breadcrumbs": [
+      { "label": "Home", "href": "/" },
+      { "label": "About", "href": "/about.html" },
+      { "label": "Quality & HSE" }
+    ],
+    "title": "Quality & HSE",
+    "lead": "Industrial work needs more than skilled installers: it needs a controlled delivery process.",
+    "background": { "src": "/src/images/pages/quality-hero.jpg", "alt": "", "width": 1920, "height": 1280 }
+  },
+  "intro": {
+    "label": "Quality & HSE at SUPROS",
+    "paragraphs": [
+      "Every project runs through the same four controlled stages — plan, execute, verify, hand over. Controls, method statements and quality records are agreed before mobilisation and handed over together with the as-built documentation."
+    ]
+  },
+  "process": {
+    "eyebrow": "Project execution & quality",
+    "titleLines": [{ "text": "A CONTROLLED" }, { "text": "DELIVERY", "end": true }, { "text": "PROCESS" }],
+    "lead": "Applied to the scope, contract responsibilities and site operating conditions.",
+    "button": { "label": "Talk to an engineer", "href": "#request" },
+    "rows": [
+      { "title": "Plan", "illustration": "plan", "text": "Scope review, quantities, interfaces, work packs, mobilisation.", "bullets": ["Scope review", "Work packs", "Mobilisation"] },
+      { "title": "Execute", "illustration": "execute", "text": "Site supervision, workface planning, permits and HSE controls.", "bullets": ["Site supervision", "Workface planning", "Permits & HSE"] },
+      { "title": "Verify", "illustration": "verify", "text": "ITP hold points, dimensional/film checks, records, punch closure.", "bullets": ["ITP hold points", "Dimensional checks", "Punch closure"] },
+      { "title": "Hand over", "illustration": "hand-over", "text": "Traceability, as-built records and quality dossiers as contracted.", "bullets": ["Traceability", "As-built records", "Quality dossiers"] }
+    ]
+  },
+  "controls": {
+    "compact": true,
+    "head": {
+      "title": "Delivery controls",
+      "lead": "Agreed with the client before mobilisation, checked at every stage and closed out in the quality records.",
+      "leadSize": "note"
+    },
+    "rows": [
+      "Responsibility Matrix",
+      "Schedule & workfront readiness",
+      "Method statements & ITPs",
+      "Material certificates",
+      "Quality release & records"
+    ]
+  },
+  "documents": {
+    "title": "Quality documents",
+    "files": [
+      { "type": "PDF", "title": "Quality documents", "meta": "PDF · file from client", "href": "/documents.html" },
+      { "type": "PDF", "title": "Certificates and licences", "meta": "PDF · file from client", "href": "/documents.html" },
+      { "type": "PDF", "title": "Company profile", "meta": "PDF · 8 MB", "href": "/supros-presentation.pdf" }
+    ]
+  },
+  "contact": {
+    "title": "Discuss your project",
+    "lead": "Facility, scope, contract model.",
+    "request": { "label": "Project", "placeholder": "Facility, scope, contract model" },
+    "submit": "Send request"
+  }
+}

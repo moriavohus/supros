@@ -1,0 +1,26 @@
+{#- O_Systems: виды систем (Figma 2816:35108). Слева метка, заголовок в три строки, лид и кнопка;
+    справа строки систем на бирюзе.
+    systems: eyebrow, titleLines [{text, end}], lead, button {label, href}, rows -#}
+{% from "atoms/Button/Button.njk" import Button %}
+{% from "molecules/SystemRow/SystemRow.njk" import SystemRow %}
+{% macro Systems(systems) -%}
+<section class="O_Systems W_Grid">
+  <div class="M_SystemsIntro U_BleedStart">
+    <p class="Caps">{{ systems.eyebrow }}</p>
+    <h2 class="Display Display--caps mTitle" data-reveal>
+      {% for line in systems.titleLines %}
+      <span class="M_SystemsLine{% if line.end %} M_SystemsLine--end{% endif %}">{{ line.text }}</span>
+      {% endfor %}
+    </h2>
+    <div class="M_SystemsLead">
+      <p class="Body Body--l">{{ systems.lead }}</p>
+      {{ Button(systems.button) }}
+    </div>
+  </div>
+  <ol class="M_SystemsRows U_ExtendEnd">
+    {% for row in systems.rows %}
+    {{ SystemRow(row, ('0' if loop.index < 10 else '') ~ loop.index) }}
+    {% endfor %}
+  </ol>
+</section>
+{%- endmacro %}

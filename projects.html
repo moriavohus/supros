@@ -1,0 +1,10 @@
+{% extends "layouts/Base/Base.njk" %}
+{% from "organisms/PageHead/PageHead.njk" import PageHead %}
+{% from "organisms/ProjectsGrid/ProjectsGrid.njk" import ProjectsGrid %}
+{% from "organisms/ContactSection/ContactSection.njk" import ContactSection %}
+
+{% block content %}
+{{ PageHead(page.head) }}
+{{ ProjectsGrid(page.grid) }}
+{{ ContactSection(site.contactSection, page.contact) }}
+{% endblock %}

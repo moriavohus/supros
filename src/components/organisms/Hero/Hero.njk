@@ -1,0 +1,28 @@
+{#- O_Hero: первый экран. Снимки — фон всей секции: под левой стеклянной
+    панелью они размыты, справа над акцентной карточкой видны как есть.
+    Подписи карточки меняются вместе со снимком (hero.js). -#}
+{% from "atoms/Image/Image.njk" import Image %}
+{% from "atoms/Button/Button.njk" import Button %}
+{% from "molecules/SectionHead/SectionHead.njk" import SectionHead %}
+{% from "molecules/HeroCaptions/HeroCaptions.njk" import HeroCaptions %}
+{% macro Hero(hero) -%}
+<section class="O_Hero W_Grid">
+  <div class="M_HeroSlider U_Layer" aria-hidden="true">
+    {% for slide in hero.slides %}
+    {{ Image(slide, { class: 'A_HeroSlide', priority: loop.first, active: loop.first }) }}
+    {% endfor %}
+  </div>
+
+  <div class="T_Card T_HeroTitle U_BleedStart">
+    {{ SectionHead({ tag: 'h1', title: hero.title, lead: hero.lead, leadClass: 'Body Body--l mBody' }) }}
+    {{ Button({ label: hero.button.label, href: hero.button.href, variant: 'light', size: 'mLabel' }) }}
+  </div>
+
+  <article class="T_Card T_Card--accent U_BleedEnd">
+    <span class="A_SlideProgress" aria-hidden="true">
+      <span class="A_SlideProgressFill"></span>
+    </span>
+    {{ HeroCaptions(hero.captions) }}
+  </article>
+</section>
+{%- endmacro %}

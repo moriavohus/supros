@@ -1,0 +1,58 @@
+{#- O_PageHero: первый экран внутренней страницы на фото (Figma «Hero» 2816:36279, Web/Page head 2816:36688).
+    Слева стеклянная панель: крошки, название, лид, кнопка. Справа — то же фото под стеклом
+    или своё фото (aside) с плитками цифр или бирюзовой карточкой внизу.
+    hero: breadcrumbs, title, lead, chips (плашки с галочкой на стекле), leadStyle (body — Body 16), leadWidth (m — 515), badge, button {label, href, variant},
+          background {src, width, height}, tight (поля панели 30 вместо 32 / 64),
+          aside {image, stats [StatTile], promo {title, link {label, href}}} -#}
+{% from "molecules/Breadcrumbs/Breadcrumbs.njk" import Breadcrumbs %}
+{% from "atoms/Chip/Chip.njk" import Chip %}
+{% from "atoms/Button/Button.njk" import Button %}
+{% from "atoms/Image/Image.njk" import Image %}
+{% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
+{% from "molecules/StatTile/StatTile.njk" import StatTile %}
+{% macro PageHero(hero) -%}
+{% set cards = hero.aside and (hero.aside.stats or hero.aside.promo) %}
+<section class="O_PageHero W_Grid{% if cards %} O_PageHero--cards{% endif %}">
+  {{ Image(hero.background, { priority: true, class: 'U_Layer M_PageHeroBg' }) }}
+  <div class="M_PageHeroText U_BleedStart{% if hero.tight %} M_PageHeroText--tight{% endif %}">
+    {{ Breadcrumbs(hero.breadcrumbs, 'inverse') }}
+    <div class="M_PageHeroBody">
+      <h1 class="Display Display--caps mTitle" data-reveal>{{ hero.title }}</h1>
+      {% if hero.chips %}
+      <div class="M_PageHeroLead">
+        <ul class="M_ChipList">
+          {% for chip in hero.chips %}
+          {{ Chip(chip, { tone: 'glass' }) }}
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+      {% if hero.lead or hero.badge %}
+      <div class="M_PageHeroLead">
+        {% if hero.badge %}{{ Chip(hero.badge, { icon: false, tone: 'glass', tag: 'span' }) }}{% endif %}
+        {% if hero.lead %}<p class="{{ 'Body Body--l' if hero.leadStyle == 'body' else 'Subtitle mBody' }}{% if hero.leadWidth %} M_PageHeroLead--{{ hero.leadWidth }}{% endif %}">{{ hero.lead }}</p>{% endif %}
+      </div>
+      {% endif %}
+      {% if hero.button %}{{ Button(hero.button) }}{% endif %}
+    </div>
+  </div>
+  {% if hero.aside %}
+  <div class="M_PageHeroAside U_ExtendEnd">
+    {{ Image(hero.aside.image, { priority: true, class: 'M_PageHeroPhoto' }) }}
+    {% if hero.aside.stats %}
+    <div class="M_PageHeroStats">
+      {% for stat in hero.aside.stats %}
+      {{ StatTile(stat) }}
+      {% endfor %}
+    </div>
+    {% endif %}
+    {% if hero.aside.promo %}
+    <div class="M_PageHeroPromo">
+      <p class="Title Title--l Title--medium mHeading">{{ hero.aside.promo.title }}</p>
+      {{ LinkLine({ label: hero.aside.promo.link.label, href: hero.aside.promo.link.href, icon: 'diagonal-l', wide: true }) }}
+    </div>
+    {% endif %}
+  </div>
+  {% endif %}
+</section>
+{%- endmacro %}

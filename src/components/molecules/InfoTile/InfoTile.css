@@ -1,0 +1,122 @@
+/* ===== T_InfoTile ===== */
+/* Плитка 345, поле 30 (Figma Web/Info tile 2665:15622). Сверху номер и
+   иллюстрация (иллюстрация обрезана рамкой верхней строки, как в макете),
+   снизу заголовок и текст через 8. Тон — модификатором:
+   strong — бирюзовая, белый текст, номер и текст на 72%;
+   accent — бледно-бирюзовая, текст тёмной бирюзой (текущая услуга);
+   light — светло-серая, заголовок тёмный, текст серый (призыв).
+   При наведении любая плитка-ссылка становится бледно-бирюзовой. */
+
+.T_InfoTile {
+  display: flex;
+  min-height: var(--height-info-tile);
+  background: var(--tile-bg);
+  color: var(--tile-fg);
+  transition: background var(--transition-base);
+}
+
+.M_InfoTileBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--tile-pad);
+  color: inherit;
+}
+
+.M_InfoTileTop {
+  display: flex;
+  min-height: var(--space-1-5);
+  align-items: flex-start;
+  justify-content: space-between;
+  overflow: hidden;
+
+  .M_InfoTileNumber {
+    color: var(--tile-muted);
+  }
+}
+
+.M_InfoTileText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+
+  .Note {
+    color: var(--tile-muted);
+  }
+}
+
+.T_InfoTile--strong {
+  --tile-bg: var(--color-accent-strong);
+  --tile-fg: var(--color-text-inverse);
+  --tile-muted: var(--color-white-72);
+}
+
+.T_InfoTile--light {
+  --tile-bg: var(--color-surface-soft);
+  --tile-fg: var(--color-ink);
+  --tile-muted: var(--color-text-muted);
+}
+
+/* ценности Company (Figma 2816:36724): тёмная бирюза и серое стекло на фото */
+.T_InfoTile--deep {
+  --tile-bg: var(--color-accent-deep);
+  --tile-fg: var(--color-text-inverse);
+  --tile-muted: var(--color-text-inverse);
+}
+
+.T_InfoTile--glass {
+  --tile-bg: var(--color-glass-gray);
+  --tile-fg: var(--color-text-inverse);
+  --tile-muted: var(--color-text-inverse);
+
+  -webkit-backdrop-filter: blur(var(--blur-s));
+  backdrop-filter: blur(var(--blur-s));
+}
+
+/* крайняя плитка: поле страницы даёт утилита U_Bleed* на самой плитке */
+.T_InfoTile.U_BleedStart .M_InfoTileBody {
+  padding-left: 0;
+}
+
+.T_InfoTile.U_BleedEnd .M_InfoTileBody {
+  padding-right: 0;
+}
+
+/* бледно-бирюзовая: текущая услуга и любая плитка под курсором —
+   текст тёмной бирюзой, иллюстрация в светлом тоне */
+.T_InfoTile--accent,
+.T_InfoTile:has(a:hover, a:focus-visible) {
+  --tile-bg: var(--color-accent-soft);
+  --tile-fg: var(--color-accent-dark);
+  --tile-muted: var(--color-accent-dark);
+
+  .M_InfoTileNumber {
+    color: var(--color-accent);
+  }
+
+  .A_Illustration {
+    --ill-shape: var(--color-accent-mid-15);
+    --ill-hatch: var(--color-accent);
+    --ill-arc: var(--color-accent-mid);
+    --ill-dot: var(--color-accent);
+  }
+}
+
+.M_InfoTileBody,
+.M_InfoTileText,
+.M_InfoTileNumber {
+  transition: color var(--transition-base);
+}
+
+
+@media (max-width: 768px) {
+  .T_InfoTile {
+    min-height: 0;
+  }
+
+  .M_InfoTileBody {
+    gap: var(--space-5);
+  }
+}

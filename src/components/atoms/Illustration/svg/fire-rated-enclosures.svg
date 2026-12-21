@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" fill="none" overflow="visible" aria-hidden="true" focusable="false"><defs><clipPath id="ill-fire-rated-enclosures-1"><rect x="14" y="26" width="112" height="88" rx="6" />
+</clipPath></defs><g>
+<rect x="14" y="26" width="112" height="88" rx="6" fill="var(--ill-shape)" />
+<g clip-path="url(#ill-fire-rated-enclosures-1)"><rect x="20" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+<rect x="24" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+<rect x="28" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+<rect x="32" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+<rect x="36" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+<rect x="40" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+<rect x="44" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+<rect x="48" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+<rect x="52" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+<rect x="56" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+<rect x="60" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+<rect x="64" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+<rect x="68" y="26" width="1" height="88" fill="var(--ill-hatch)" />
+</g></g>
+<rect x="70" y="26" width="1.5" height="88" fill="var(--ill-arc)" />
+<circle cx="83" cy="69" r="3" fill="var(--ill-dot)" />
+<path d="M4 24C4 18.6957 6.10714 13.6086 9.85786 9.85786C13.6086 6.10714 18.6957 4 24 4V5.5C19.0935 5.5 14.3879 7.4491 10.9185 10.9185C7.4491 14.3879 5.5 19.0935 5.5 24H4Z" fill="var(--ill-arc)" />
+</svg>

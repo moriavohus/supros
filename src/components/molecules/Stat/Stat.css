@@ -1,0 +1,35 @@
+/* ===== T_NumberLabel / T_Stat ===== */
+/* Метка блока цифр и карточки цифр. Карточка — число и подпись с шагом 10. */
+
+/* метка — сам заголовок с переносом строки, поэтому блочная, а не flex */
+.T_NumberLabel {
+  display: block;
+  grid-column: span 1;
+  height: var(--height-block);
+  margin-top: var(--height-stat);
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+.T_Stat {
+  position: sticky;
+  top: var(--pin-top);
+  grid-column: span 1;
+  min-height: var(--height-stat);
+  justify-content: flex-start;
+  gap: var(--space-1-25);
+  background: var(--color-surface);
+  color: var(--color-accent-deep);
+}
+
+.T_Stat--pale {
+  background: var(--color-accent-soft);
+}
+
+
+@media (max-width: 1024px) {
+  /* длинные подписи цифр переносятся, а не распирают клетку */
+  .T_Stat {
+    overflow-wrap: anywhere;
+  }
+}

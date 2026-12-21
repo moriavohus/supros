@@ -1,0 +1,56 @@
+/* ===== O_ServiceIntro ===== */
+/* Две половины встык (Figma 2816:35079): серая с меткой и белая с
+   текстом. У текста поле 60 сверху и снизу и 24 слева; абзацы через
+   пустую строку. */
+
+.O_ServiceIntro {
+  color: var(--color-ink);
+
+  .M_ServiceIntroLabel {
+    grid-column: 1 / 3;
+    padding-block: var(--space-7-5);
+    padding-right: var(--grid-margin);
+    background: var(--color-surface-muted);
+  }
+
+  .M_ServiceIntroText {
+    grid-column: 3 / 5;
+    padding-block: var(--space-7-5);
+    padding-left: var(--space-3);
+    background: var(--color-surface);
+
+    p + p {
+      margin-top: var(--space-3-5);
+    }
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .O_ServiceIntro {
+    .M_ServiceIntroLabel,
+    .M_ServiceIntroText {
+      grid-column: 1 / -1;
+      margin-inline: calc(-1 * var(--grid-margin));
+      padding-inline: var(--grid-margin);
+    }
+
+    .M_ServiceIntroLabel {
+      padding-block: var(--space-5);
+    }
+
+    .M_ServiceIntroText {
+      padding-block: var(--space-5) var(--space-7-5);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .O_ServiceIntro .M_ServiceIntroText {
+    padding-block: var(--space-4) var(--space-6-25);
+
+    p + p {
+      margin-top: var(--space-2-5);
+    }
+  }
+}

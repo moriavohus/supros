@@ -1,0 +1,11 @@
+{#- O_Numbers: SUPROS in numbers. Десктоп: карточки лесенкой, прилипают под
+    шапкой; телефон: метка и сетка 2 × 2 в шахматном порядке, NIA — только там. -#}
+{% from "molecules/Stat/Stat.njk" import Stat %}
+{% macro Numbers(numbers) -%}
+<section class="O_Numbers W_Grid">
+  <h2 class="T_Card T_NumberLabel U_BleedStart Title Title--l mLabel" data-reveal>{{ numbers.label | nl2br }}</h2>
+  {% for stat in numbers.stats %}
+  {{ Stat(stat) }}
+  {% endfor %}
+</section>
+{%- endmacro %}

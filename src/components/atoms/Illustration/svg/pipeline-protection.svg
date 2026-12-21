@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" fill="none" overflow="visible" aria-hidden="true" focusable="false"><defs><clipPath id="ill-pipeline-protection-1"><rect x="6" y="48" width="128" height="44" rx="22" />
+</clipPath></defs><g>
+<rect x="6" y="48" width="128" height="44" rx="22" fill="var(--ill-shape)" />
+<g clip-path="url(#ill-pipeline-protection-1)"><rect x="16" y="48" width="6" height="44" fill="var(--ill-hatch)" />
+<rect x="30" y="48" width="6" height="44" fill="var(--ill-hatch)" />
+<rect x="44" y="48" width="6" height="44" fill="var(--ill-hatch)" />
+<rect x="58" y="48" width="6" height="44" fill="var(--ill-hatch)" />
+<rect x="72" y="48" width="6" height="44" fill="var(--ill-hatch)" />
+<rect x="86" y="48" width="6" height="44" fill="var(--ill-hatch)" />
+<rect x="100" y="48" width="6" height="44" fill="var(--ill-hatch)" />
+<rect x="114" y="48" width="6" height="44" fill="var(--ill-hatch)" />
+<rect x="128" y="48" width="6" height="44" fill="var(--ill-hatch)" />
+</g></g>
+<path d="M149.681 32.4123C157.395 35.2199 164.058 40.3327 168.766 47.0569C173.474 53.7812 176 61.7912 176 70C176 78.2088 173.474 86.2188 168.766 92.9431C164.058 99.6673 157.395 104.78 149.681 107.588L149.168 106.178C156.592 103.476 163.006 98.5548 167.537 92.0827C172.069 85.6106 174.5 77.901 174.5 70C174.5 62.099 172.069 54.3894 167.537 47.9173C163.006 41.4452 156.592 36.5241 149.168 33.8218L149.681 32.4123Z" fill="var(--ill-arc)" />
+<circle cx="27" cy="70" r="3" fill="var(--ill-dot)" />
+</svg>

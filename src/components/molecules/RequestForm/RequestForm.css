@@ -1,0 +1,35 @@
+/* ===== M_RequestForm ===== */
+/* Раскладка формы заявки (Figma Web/Contact section 2637:12687): поля в
+   две колонки через 20, почта и тип запроса во всю ширину, под полями
+   через 30 кнопка и согласие. Секция задаёт только поля вокруг. */
+
+.M_RequestForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3-75);
+
+  .M_FieldList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2-5);
+  }
+
+  .A_Field--wide {
+    grid-column: 1 / -1;
+  }
+
+  .M_FormActions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2-5);
+  }
+}
+
+
+@media (max-width: 768px) {
+  .M_RequestForm .M_FieldList {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2);
+  }
+}

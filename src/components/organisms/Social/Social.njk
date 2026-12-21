@@ -1,0 +1,13 @@
+{#- O_Social: шапка и четыре карточки-ссылки с фото по колонкам сетки -#}
+{% from "molecules/SectionHead/SectionHead.njk" import SectionHead %}
+{% from "molecules/SocialCard/SocialCard.njk" import SocialCard %}
+{% macro Social(social) -%}
+<section class="O_Social" id="{{ social.id }}">
+  {{ SectionHead({ title: social.title, lead: social.lead }) }}
+  <div class="M_SocialGrid W_Grid">
+    {% for card in social.cards %}
+    {{ SocialCard(card, 'Start' if loop.first else ('End' if loop.last else 'Sm')) }}
+    {% endfor %}
+  </div>
+</section>
+{%- endmacro %}

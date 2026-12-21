@@ -1,0 +1,12 @@
+{#- T_ContactCard: отдел и его контакты. contact: title, tone (pale), lines [{text, href}] -#}
+{% macro ContactCard(contact) -%}
+<article class="T_Card T_ContactCard{% if contact.tone %} T_ContactCard--{{ contact.tone }}{% endif %}">
+  <h3 class="Subtitle mCaption">{{ contact.title }}</h3>
+  <p class="Subtitle mHeading">
+    {% for line in contact.lines %}
+    {% if line.href %}<a href="{{ line.href }}">{{ line.text }}</a>{% else %}{{ line.text }}{% endif %}{% if not loop.last %}<br />{% endif %}
+
+    {% endfor %}
+  </p>
+</article>
+{%- endmacro %}

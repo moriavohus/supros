@@ -1,0 +1,28 @@
+{
+  "title": "Careers — SUPROS",
+  "description": "We welcome challenges as opportunities to learn, develop and continually improve. Send your CV to SUPROS.",
+  "path": "/careers.html",
+  "scripts": ["reveal", "nav", "footer"],
+  "hero": {
+    "breadcrumbs": [
+      { "label": "Home", "href": "/" },
+      { "label": "About", "href": "/about.html" },
+      { "label": "Careers" }
+    ],
+    "title": "Careers",
+    "lead": "We welcome challenges as opportunities to learn, develop and continually improve.",
+    "background": { "src": "/src/images/pages/quality-hero.jpg", "alt": "", "width": 1920, "height": 1280 }
+  },
+  "values": {
+    "variant": "values",
+    "title": "What we value in the team",
+    "items": ["Team", "Growth", "Reliability"]
+  },
+  "contact": {
+    "title": "Send your CV",
+    "lead": "Desired role: engineer, supply, site, other. Attach CV — PDF",
+    "contacts": false,
+    "request": { "label": "Wanted position", "placeholder": "Facility, scope, deadline" },
+    "submit": "Send"
+  }
+}

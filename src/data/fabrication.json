@@ -1,0 +1,58 @@
+{
+  "title": "Fabrication in Atyrau — SUPROS",
+  "description": "Practical industrial fabrication in Atyrau — close to the project, connected to engineering: CNC cutting, metal cladding and non-standard parts.",
+  "path": "/fabrication.html",
+  "slug": "fabrication",
+  "scripts": ["reveal", "nav", "footer"],
+  "hero": {
+    "breadcrumbs": [
+      { "label": "Home", "href": "/" },
+      { "label": "Services", "href": "/services.html" },
+      { "label": "Fabrication in Atyrau" }
+    ],
+    "title": "Fabrication in Atyrau",
+    "lead": "Practical industrial fabrication — close to the project, connected to engineering.",
+    "leadWidth": "m",
+    "tight": true,
+    "button": { "label": "Request fabrication", "href": "#request", "variant": "strong" },
+    "background": { "src": "/src/images/pages/fabrication-hero.jpg", "alt": "", "width": 972, "height": 1688 }
+  },
+  "facts": [
+    { "value": "640 m²", "caption": "Production area" },
+    { "value": "900 m²", "caption": "Warehouse area" }
+  ],
+  "capabilities": {
+    "title": "Local manufacturing & prefabrication",
+    "cards": [
+      { "title": "CNC cutting", "text": "Mineral-wool and cellular-glass pipe insulation parts." },
+      { "title": "Metal cladding", "text": "Preparation of metal jacketing components from sheet and coil." },
+      { "title": "Non-standard parts", "text": "Prototype development and project-specific geometry." }
+    ]
+  },
+  "photos": [
+    { "src": "/src/images/pages/fabrication-workshop.jpg", "alt": "SUPROS workshop in Atyrau with metal coils for cladding", "width": 1440, "height": 960 },
+    { "src": "/src/images/pages/fabrication-warehouse.jpg", "alt": "Insulation materials and metal coils in the SUPROS warehouse", "width": 1440, "height": 960 }
+  ],
+  "example": {
+    "eyebrow": "Example of our work",
+    "title": "56″ × 50 mm V-groove prototype",
+    "text": "An engineered insulation component developed and produced in our Atyrau workshop: a V-groove section for a 56-inch pipe with 50 mm of insulation.",
+    "specs": [
+      { "label": "Pipe bore", "value": "56″" },
+      { "label": "Insulation thickness", "value": "50 mm" },
+      { "label": "Type", "value": "V-groove section" },
+      { "label": "Produced", "value": "Atyrau workshop" }
+    ],
+    "diagram": {
+      "illustration": "v-groove",
+      "labels": ["Engineered component", "Insulation", "Pipe bore"],
+      "caption": "56″ × 50 mm V-groove prototype produced in Atyrau."
+    }
+  },
+  "contact": {
+    "title": "Need project-specific parts?",
+    "lead": "Send the drawing.",
+    "request": { "label": "Drawing and quantity", "placeholder": "Part, size, quantity, deadline" },
+    "submit": "Request fabrication"
+  }
+}

@@ -1,0 +1,15 @@
+{#- O_Chain: How we work — шапка в первой колонке, шаги по колонке сетки -#}
+{% from "molecules/ChainStep/ChainStep.njk" import ChainStep %}
+{% macro Chain(chain) -%}
+<section class="O_Chain W_Grid">
+  <div class="M_ChainHead U_BleedStart">
+    <h2 class="Display Display--m" data-reveal>{{ chain.title }}</h2>
+    <p class="Body Body--l">{{ chain.lead }}</p>
+  </div>
+  <ol class="M_ChainSteps">
+    {% for step in chain.steps %}
+    {{ ChainStep(step, 'End' if loop.last else 'Sm') }}
+    {% endfor %}
+  </ol>
+</section>
+{%- endmacro %}

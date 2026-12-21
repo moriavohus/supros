@@ -1,0 +1,18 @@
+{% extends "layouts/Base/Base.njk" %}
+{% from "organisms/PageHero/PageHero.njk" import PageHero %}
+{% from "organisms/HeadRows/HeadRows.njk" import HeadRows %}
+{% from "organisms/ValuesGrid/ValuesGrid.njk" import ValuesGrid %}
+{% from "organisms/ClientStrip/ClientStrip.njk" import ClientStrip %}
+{% from "organisms/Quotes/Quotes.njk" import Quotes %}
+{% from "organisms/Partners/Partners.njk" import Partners %}
+{% from "organisms/TeamBlock/TeamBlock.njk" import TeamBlock %}
+
+{% block content %}
+{{ PageHero(page.hero) }}
+{{ HeadRows(page.about) }}
+{{ ValuesGrid(page.values) }}
+{{ ClientStrip(page.clients, site.clientLogos) }}
+{{ Quotes(page.letters) }}
+{{ Partners(page.partners) }}
+{{ TeamBlock(page.team) }}
+{% endblock %}

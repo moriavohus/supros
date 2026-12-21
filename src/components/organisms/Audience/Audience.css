@@ -1,0 +1,53 @@
+/* ===== O_Audience ===== */
+/* Две плитки 420 по половине экрана (Figma 2816:37989): фото под
+   градиентом deep 10% → 85%, поля 30 / 60 / 40, заголовок и текст через 8. */
+
+.O_Audience {
+  .M_AudienceList {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-inline: calc(-1 * var(--grid-margin));
+  }
+
+  .T_AudienceTile {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    min-height: var(--height-audience);
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: var(--space-1);
+    padding: var(--tile-pad) var(--grid-margin) var(--space-5);
+    overflow: hidden;
+    color: var(--color-text-inverse);
+
+    img {
+      position: absolute;
+      z-index: -2;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background: linear-gradient(var(--color-deep-10), var(--color-deep-85));
+    }
+  }
+}
+
+
+@media (max-width: 768px) {
+  .O_Audience .M_AudienceList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .O_Audience .T_AudienceTile {
+    min-height: var(--height-block);
+  }
+}

@@ -1,0 +1,15 @@
+{#- O_Projects: кейсы. На главной пока скрыт (hidden) до реальных проектов. -#}
+{% from "molecules/ProjectCard/ProjectCard.njk" import ProjectCard %}
+{% macro Projects(projects) -%}
+<section class="O_Projects"{% if projects.hidden %} hidden{% endif %}>
+  <div class="M_SectionHead">
+    <h2 class="Display">{{ projects.title }}</h2>
+    <p class="Title">{{ projects.lead }}</p>
+  </div>
+  <div class="M_ProjectList">
+    {% for project in projects.items %}
+    {{ ProjectCard(project) }}
+    {% endfor %}
+  </div>
+</section>
+{%- endmacro %}

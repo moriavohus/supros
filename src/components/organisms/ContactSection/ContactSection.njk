@@ -1,0 +1,34 @@
+{#- O_ContactSection: заявка внизу каждой внутренней страницы (Figma Web/Contact section 2637:12645).
+    Слева заголовок, лид и плашки контактов, справа форма.
+    section: id, title, lines [{text, href}], form (как site.requestForm) — общее из site.contactSection;
+    custom — свойства копии на странице: title, lead (Show lead), contacts: false (Show contacts),
+    request {label, placeholder} — последнее поле формы, submit -#}
+{% from "molecules/ContactChip/ContactChip.njk" import ContactChip %}
+{% from "molecules/RequestForm/RequestForm.njk" import RequestForm %}
+{% macro ContactSection(section, custom={}) -%}
+{% set fields = [] %}
+{% for field in section.form.fields %}
+{% if loop.last and custom.request %}
+{% set _ = fields.push({ name: field.name, type: field.type, wide: field.wide, label: custom.request.label, placeholder: custom.request.placeholder }) %}
+{% else %}
+{% set _ = fields.push(field) %}
+{% endif %}
+{% endfor %}
+{% set form = { action: section.form.action, fields: fields, submit: custom.submit or section.form.submit, consent: section.form.consent } %}
+<section class="O_ContactSection W_Grid" id="{{ section.id }}">
+  <div class="M_ContactIntro U_BleedStart">
+    <div class="M_ContactHead">
+      <h2 class="Display Display--m mTitle" data-reveal>{{ custom.title or section.title }}</h2>
+      {% if custom.lead %}<p class="Subtitle mBody">{{ custom.lead }}</p>{% endif %}
+    </div>
+    {% if custom.contacts !== false %}
+    <ul class="M_ContactChips">
+      {% for line in section.lines %}
+      {{ ContactChip(line) }}
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+  {{ RequestForm(form, 'U_ExtendEnd', { buttonVariant: 'strong', consentClass: 'Note', fieldClass: 'Body Body--l' }) }}
+</section>
+{%- endmacro %}

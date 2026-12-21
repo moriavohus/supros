@@ -25,6 +25,13 @@ body {
   font-size: var(--font-size-64);
 }
 
+/* «Supros Web/New … 80 Caps · lh 88% · ls -4%» — заголовки внутренних страниц */
+.Display--caps {
+  line-height: 88%;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
 /* текст обучения: шаг 31 из макета, 34 межстрочный, Medium */
 .Subhead {
   font-size: var(--font-size-31);
@@ -52,10 +59,21 @@ body {
   letter-spacing: 0;
 }
 
+/* «Supros Web/Title 28» Medium — шаги How we work */
+.Title--medium {
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
 /* «Supros/Title 40» — названия услуг */
 .Title--xl {
   font-size: var(--font-size-40);
   letter-spacing: 0;
+}
+
+/* «Supros Web/Title 40» — цифры первого экрана услуги, трекинг −1% */
+.Title--tight {
+  letter-spacing: -0.01em;
 }
 
 /* «Supros/Subtitle 20» — лиды секций, подписи цифр, ссылки плашек */
@@ -75,12 +93,37 @@ body {
   text-transform: uppercase;
 }
 
+/* «Supros Web/Caps 20» (в макете теперь 17 / 28, −0.6) — хлебные крошки,
+   метки и пункты внутренних страниц. На главной не используется. */
+.Caps {
+  font-size: var(--font-size-17);
+  line-height: 165%;
+  letter-spacing: -0.035em;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+/* метка раздела подстраниц Social: 16 / 140%, капс, трекинг +2%
+   (в макете Inter Display — на сайте тем же Google Sans) */
+.Overline {
+  font-size: var(--font-size-16);
+  line-height: 140%;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
 /* кнопки, навигация, подписи карточек — 17 / 120% */
 .Lead {
   font-size: var(--font-size-17);
   line-height: 120%;
   letter-spacing: 0;
   font-weight: 400;
+}
+
+/* «Supros Web/Lead 17» Medium — подписи в форме заявки */
+.Lead--medium {
+  font-weight: 500;
 }
 
 /* наборный текст: поля формы, подписи */
@@ -96,6 +139,13 @@ p,
 .Body--l {
   line-height: 150%;
   letter-spacing: 0;
+}
+
+/* «Supros Web/Regular 18» — описания шагов How we work */
+.Body--xl {
+  font-size: var(--font-size-18);
+  line-height: 125%;
+  letter-spacing: 0.015em;
 }
 
 /* «Supros/Body 14» — ярлык, ссылки футера */

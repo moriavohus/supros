@@ -1,0 +1,34 @@
+{#- O_ServiceHero: первый экран услуги (Figma 2816:35019). Слева крошки, название, пункты и цифры;
+    справа фото, бирюзовая карточка со ссылкой и серая с партнёрами.
+    hero: breadcrumbs, title, chipsLabel, chips, facts, image, promo, trust -#}
+{% from "molecules/Breadcrumbs/Breadcrumbs.njk" import Breadcrumbs %}
+{% from "atoms/Chip/Chip.njk" import Chip %}
+{% from "molecules/Fact/Fact.njk" import Fact %}
+{% from "atoms/Image/Image.njk" import Image %}
+{% from "molecules/PromoCard/PromoCard.njk" import PromoCard %}
+{% from "molecules/TrustCard/TrustCard.njk" import TrustCard %}
+{% macro ServiceHero(hero) -%}
+<section class="O_ServiceHero W_Grid">
+  <div class="M_ServiceHeroMain U_BleedStart">
+    {{ Breadcrumbs(hero.breadcrumbs) }}
+    <div class="M_ServiceHeroBody">
+      <h1 class="Display Display--caps mTitle" data-reveal>{{ hero.title }}</h1>
+      <ul class="M_ChipList" aria-label="{{ hero.chipsLabel }}">
+        {% for chip in hero.chips %}
+        {{ Chip(chip) }}
+        {% endfor %}
+      </ul>
+      <ul class="M_FactList">
+        {% for fact in hero.facts %}
+        {{ Fact(fact) }}
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+  <div class="M_ServiceHeroPhoto U_ExtendEnd">
+    {{ Image(hero.image, { priority: true }) }}
+  </div>
+  {{ PromoCard(hero.promo, 'M_ServiceHeroPromo U_BleedSm') }}
+  {{ TrustCard(hero.trust, 'M_ServiceHeroTrust U_BleedEnd') }}
+</section>
+{%- endmacro %}

@@ -1,0 +1,64 @@
+/* ===== O_DeptCards ===== */
+/* Белая полоса с полем 64 снизу (Figma 2816:38361): четыре плитки встык,
+   крайние до краёв окна. */
+
+.O_DeptCards {
+  padding-bottom: var(--space-8);
+  background: var(--color-surface);
+
+  .M_DeptList {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .T_DeptCard:nth-child(4n + 1) {
+    margin-left: calc(-1 * var(--grid-margin));
+    padding-left: var(--grid-margin);
+  }
+
+  .T_DeptCard:nth-child(4n) {
+    margin-right: calc(-1 * var(--grid-margin));
+    padding-right: var(--grid-margin);
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .O_DeptCards {
+    .M_DeptList {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .T_DeptCard:nth-child(n) {
+      margin-inline: 0;
+      padding-inline: var(--tile-pad);
+    }
+
+    .T_DeptCard:nth-child(odd) {
+      margin-left: calc(-1 * var(--grid-margin));
+      padding-left: var(--grid-margin);
+    }
+
+    .T_DeptCard:nth-child(even) {
+      margin-right: calc(-1 * var(--grid-margin));
+      padding-right: var(--grid-margin);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .O_DeptCards {
+    padding-bottom: var(--space-6-25);
+
+    .M_DeptList {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .T_DeptCard:nth-child(n) {
+      min-height: 0;
+      margin-inline: calc(-1 * var(--grid-margin));
+      padding-inline: var(--grid-margin);
+    }
+  }
+}

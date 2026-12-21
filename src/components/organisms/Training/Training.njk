@@ -1,0 +1,22 @@
+{#- O_Training: We train the industry — шапка, текст крупным кеглем со ссылкой,
+    чертёж трубы в изоляции заливкой плитки -#}
+{% from "atoms/Badge/Badge.njk" import Badge %}
+{% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
+{% from "atoms/Image/Image.njk" import Image %}
+{% macro Training(training) -%}
+<section class="O_Training W_Grid" id="{{ training.id }}">
+  <div class="T_Card T_TrainingHead U_BleedStart">
+    {{ Badge(training.badge, 'dark') }}
+    <h2 class="Title Title--l mTitle" data-reveal>{{ training.title | nl2br }}</h2>
+  </div>
+
+  <div class="M_TrainingBody">
+    <p class="Title Title--l mHeading" data-reveal>{{ training.text }}</p>
+    {{ LinkLine(training.link) }}
+  </div>
+
+  <div class="T_TrainingPhoto U_BleedEnd">
+    {{ Image(training.image) }}
+  </div>
+</section>
+{%- endmacro %}

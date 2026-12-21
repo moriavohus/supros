@@ -1,0 +1,13 @@
+{#- O_Quotes: письма-рекомендации (Figma «Letters grid» 2816:36803) — заголовок и плитки отзывов по четыре.
+    quotes: id, title, items [{text, name, role}] -#}
+{% from "molecules/QuoteTile/QuoteTile.njk" import QuoteTile %}
+{% macro Quotes(quotes) -%}
+<section class="O_Quotes W_Grid"{% if quotes.id %} id="{{ quotes.id }}"{% endif %}>
+  <h2 class="Display Display--m mTitle" data-reveal>{{ quotes.title }}</h2>
+  <ul class="M_QuoteList">
+    {% for quote in quotes.items %}
+    {{ QuoteTile(quote) }}
+    {% endfor %}
+  </ul>
+</section>
+{%- endmacro %}

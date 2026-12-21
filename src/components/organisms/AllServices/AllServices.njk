@@ -1,0 +1,18 @@
+{#- O_AllServices: все услуги плитками (Figma «Service disciplines» 2814:30137). Плитка текущей услуги
+    бледная, остальные бирюзовые, последняя — серый призыв.
+    index: title, lead, cta {title, text, href}; services: [{slug, title, text, illustration, href}]; current — slug страницы -#}
+{% from "molecules/InfoTile/InfoTile.njk" import InfoTile %}
+{% macro AllServices(index, services, current) -%}
+<section class="O_AllServices W_Grid">
+  <div class="M_AllServicesHead">
+    <h2 class="Display Display--m mTitle" data-reveal>{{ index.title }}</h2>
+    <p class="Subtitle mBody">{{ index.lead }}</p>
+  </div>
+  <ul class="M_InfoTiles">
+    {% for service in services %}
+    {{ InfoTile(service, 'accent' if service.slug == current else 'strong', ('0' if loop.index < 10 else '') ~ loop.index) }}
+    {% endfor %}
+    {{ InfoTile(index.cta, 'light') }}
+  </ul>
+</section>
+{%- endmacro %}

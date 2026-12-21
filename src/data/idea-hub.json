@@ -1,0 +1,77 @@
+{
+  "title": "Idea Hub — SUPROS",
+  "description": "Ideas that improve processes and bring new technologies into engineering.",
+  "path": "/idea-hub.html",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "hero": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Social Responsibility",
+        "href": "/social-responsibility.html"
+      },
+      {
+        "label": "Idea Hub"
+      }
+    ],
+    "title": "Idea Hub",
+    "lead": "Ideas that improve processes and bring new technologies into engineering.",
+    "background": {
+      "src": "/src/images/pages/trainings-hero.jpg",
+      "alt": "",
+      "width": 1920,
+      "height": 1280
+    },
+    "aside": {
+      "image": {
+        "src": "/src/images/pages/dir-idea-hub.jpg",
+        "alt": "Student engineering team with the SUPROS banner",
+        "width": 753,
+        "height": 394
+      }
+    }
+  },
+  "statement": {
+    "label": "What we teach",
+    "text": "Idea Hub is an open channel for engineers, partners and students. Anyone can suggest an improvement to a process, a material or a site practice. Our engineering team reviews every idea, pilots the best ones on real projects and credits the author."
+  },
+  "pillars": [
+    {
+      "title": "Open",
+      "text": "Ideas from employees, partners and students are equally welcome."
+    },
+    {
+      "title": "Practical",
+      "text": "We test ideas on real industrial projects, not in slides."
+    },
+    {
+      "title": "Credited",
+      "text": "Authors of implemented ideas are recognised and rewarded."
+    }
+  ],
+  "topics": {
+    "label": "Topics",
+    "items": [
+      "Submit an idea",
+      "Engineering review",
+      "Pilot on a project",
+      "Scale and credit"
+    ]
+  },
+  "contact": {
+    "title": "Have an idea?",
+    "lead": "Suggest an improvement, a new material or a technology — our engineers review every idea.",
+    "request": {
+      "label": "Idea",
+      "placeholder": "Describe your idea in a few sentences"
+    },
+    "submit": "Send idea"
+  }
+}

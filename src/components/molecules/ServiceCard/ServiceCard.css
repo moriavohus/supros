@@ -1,0 +1,40 @@
+/* ===== T_Service ===== */
+/* Плашка услуги (Figma 2380:2552): название и описание сверху, ссылка со
+   стрелкой и полоской снизу. Плашка стоит у правого края окна, поэтому
+   справа у неё поле страницы. Заливка — модификатором, цвет полоски и
+   ярлыка — переменными плашки. */
+
+.T_Service {
+  position: relative;
+  min-height: var(--height-block);
+  padding-right: var(--grid-margin);
+  background: var(--color-accent-dark);
+  color: var(--color-text-inverse);
+}
+
+/* светлая: текст тёмной бирюзой, полоска бирюзовая */
+.T_Service--pale {
+  --line-color: var(--color-accent-30);
+
+  background: var(--color-accent-soft);
+  color: var(--color-accent-dark);
+}
+
+/* яркая: ярлык набран цветом заливки */
+.T_Service--bright {
+  --tag-color: var(--color-accent-bright);
+
+  background: var(--color-accent-bright);
+}
+
+
+@media (max-width: 768px) {
+  /* описание плашки — 17/22 на 40% (Figma 1Zd6…:1:1943) */
+  .T_Service {
+    min-height: 0;
+
+    .A_CardLead {
+      opacity: 0.4;
+    }
+  }
+}

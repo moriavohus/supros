@@ -1,0 +1,26 @@
+{#- O_Catalog: каталог групп материалов (Figma «Catalogue» 2816:37632) — шапка раздела, плитки по четыре
+    в ряд и бирюзовый призыв на оставшиеся колонки последнего ряда.
+    catalog: id, eyebrow, title, lead, cards [CatalogCard], cta {title, text, button {label, href}} -#}
+{% from "molecules/CatalogCard/CatalogCard.njk" import CatalogCard %}
+{% from "atoms/Button/Button.njk" import Button %}
+{% macro Catalog(catalog) -%}
+<section class="O_Catalog W_Grid"{% if catalog.id %} id="{{ catalog.id }}"{% endif %}>
+  <div class="M_CatalogHead">
+    <p class="Caps">{{ catalog.eyebrow }}</p>
+    <h2 class="Title Title--xl Title--tight mHeading">{{ catalog.title }}</h2>
+    <p class="Note">{{ catalog.lead }}</p>
+  </div>
+  <ul class="M_CatalogList">
+    {% for card in catalog.cards %}
+    {{ CatalogCard(card, ('0' if loop.index < 10 else '') ~ loop.index) }}
+    {% endfor %}
+    <li class="M_CatalogCta">
+      <div>
+        <h3 class="Title Title--xl Title--tight mHeading">{{ catalog.cta.title }}</h3>
+        <p class="Note">{{ catalog.cta.text }}</p>
+      </div>
+      {{ Button({ label: catalog.cta.button.label, href: catalog.cta.button.href, variant: 'white' }) }}
+    </li>
+  </ul>
+</section>
+{%- endmacro %}

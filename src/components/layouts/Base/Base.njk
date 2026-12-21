@@ -1,0 +1,39 @@
+{#- Каркас любой страницы: <head> из page (title, description, path),
+    экран загрузки (если подключён скрипт loader), шапка, {% block content %}, футер, скрипты page.scripts. -#}
+{% from "organisms/Loader/Loader.njk" import Loader %}
+{% from "organisms/Header/Header.njk" import Header %}
+{% from "organisms/Footer/Footer.njk" import Footer %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ page.title }}</title>
+    <meta name="description" content="{{ page.description }}" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="{{ site.url }}{{ page.path }}" />
+    <link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.path }}" />
+    <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.path }}" />
+
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/google-sans-latin.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin.woff2" crossorigin />
+
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+
+  <body>
+    {% if 'loader' in page.scripts %}{{ Loader() }}{% endif %}
+
+    <div class="W_Page">
+      {{ Header(site) }}
+      <main class="W_Main" id="content">
+        {% block content %}{% endblock %}
+      </main>
+      {{ Footer(site) }}
+    </div>
+
+    {% for script in page.scripts %}
+    <script type="module" src="/src/javascript/{{ script }}.js"></script>
+    {% endfor %}
+  </body>
+</html>

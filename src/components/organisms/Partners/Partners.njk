@@ -1,0 +1,22 @@
+{#- O_Partners: партнёры и членство (Figma «Partners grid v2» 2816:36867) — заголовок, две плитки членства
+    (Web/Info tile, бледная бирюза) и панель производителей. partners: id, title, memberships [{title, text}],
+    manufacturers {title, items [названия]} -#}
+{% from "molecules/InfoTile/InfoTile.njk" import InfoTile %}
+{% macro Partners(partners) -%}
+<section class="O_Partners W_Grid"{% if partners.id %} id="{{ partners.id }}"{% endif %}>
+  <h2 class="Display Display--m mTitle" data-reveal>{{ partners.title }}</h2>
+  <ul class="M_Memberships">
+    {% for item in partners.memberships %}
+    {{ InfoTile(item, 'soft', '', { class: 'U_BleedStart' if loop.first else '' }) }}
+    {% endfor %}
+  </ul>
+  <div class="M_Manufacturers U_ExtendEnd">
+    <h3 class="Title Title--l Title--medium mHeading">{{ partners.manufacturers.title }}</h3>
+    <ul>
+      {% for name in partners.manufacturers.items %}
+      <li class="Subtitle mBody">{{ name }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{%- endmacro %}

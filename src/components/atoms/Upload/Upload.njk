@@ -1,0 +1,9 @@
+{#- A_Upload: поле загрузки файла (Figma «Upload» 2816:38017) — пунктирная рамка, подпись Lead Medium
+    и подсказка Note; сам input скрыт, нажимается вся рамка. upload: name, title, hint, accept -#}
+{% macro Upload(upload) -%}
+<label class="A_Upload">
+  <input class="U_VisuallyHidden" type="file" name="{{ upload.name }}"{% if upload.accept %} accept="{{ upload.accept }}"{% endif %} />
+  <span class="Lead Lead--medium">{{ upload.title }}</span>
+  <span class="Note">{{ upload.hint }}</span>
+</label>
+{%- endmacro %}

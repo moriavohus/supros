@@ -1,0 +1,15 @@
+/* ===== W_Page ===== */
+
+.W_Page {
+  display: flex;
+  flex-direction: column;
+  max-width: var(--container-max);
+  margin-inline: auto;
+}
+
+/* основное содержимое между шапкой и футером: секции стоят так же
+   столбиком, как прямые дети W_Page */
+.W_Main {
+  display: flex;
+  flex-direction: column;
+}

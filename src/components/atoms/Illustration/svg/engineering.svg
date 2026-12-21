@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="120" viewBox="0 0 135 120" fill="none" overflow="visible" aria-hidden="true" focusable="false"><defs><clipPath id="ill-engineering-1"><rect x="14" y="30" width="112" height="84" rx="4" />
+</clipPath></defs><g>
+<rect x="14" y="30" width="112" height="84" rx="4" fill="var(--ill-shape)" />
+<g clip-path="url(#ill-engineering-1)"><rect x="22" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="25" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="28" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="31" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="34" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="37" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="40" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="43" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="46" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="49" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="52" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="55" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="58" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="61" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="64" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="67" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="70" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="73" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="76" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="79" y="70" width="1" height="36" fill="var(--ill-hatch)" />
+<rect x="22" y="44" width="70" height="1.5" fill="var(--ill-arc)" />
+<rect x="22" y="54" width="46" height="1.5" fill="var(--ill-arc)" />
+</g></g>
+<g>
+<rect x="14" y="20" width="44" height="14" rx="3" fill="var(--ill-shape)" />
+</g>
+<circle cx="111" cy="101" r="3" fill="var(--ill-dot)" />
+</svg>

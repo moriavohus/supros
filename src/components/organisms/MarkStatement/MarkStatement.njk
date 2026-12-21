@@ -1,0 +1,15 @@
+{#- O_MarkStatement: заявление с монограммой (Figma «Statement» 2816:37955, 2816:37998) — метка в колонке 1,
+    текст Title 40 в колонках 2–3 (и ссылка со стрелкой), монограмма в колонке 4.
+    statement: label, text, link {label, href} -#}
+{% from "atoms/Mark/Mark.njk" import Mark %}
+{% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
+{% macro MarkStatement(statement) -%}
+<section class="O_MarkStatement W_Grid">
+  <h2 class="Overline">{{ statement.label }}</h2>
+  <div class="M_MarkStatementText">
+    <p class="Title Title--xl Title--tight mHeading" data-reveal>{{ statement.text }}</p>
+    {% if statement.link %}{{ LinkLine({ label: statement.link.label, href: statement.link.href, icon: 'diagonal-glyph', pad: true, wide: true, class: 'M_MarkStatementLink' }) }}{% endif %}
+  </div>
+  {{ Mark('M_MarkStatementMark') }}
+</section>
+{%- endmacro %}

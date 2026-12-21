@@ -1,0 +1,20 @@
+{#- T_StatTile: цифра и подпись на плитке (Figma Web/Stat 2491:6699) — Display 80 сверху,
+    Subtitle 20 снизу, поле 30. stat: value, caption, tone (soft — бледно-бирюзовая,
+    muted — серая, dark — тёмная бирюза с белым текстом), logos [{src, alt, width, height}] — справа от цифры
+    (Figma 2816:37605); class — раскладка снаружи -#}
+{% from "atoms/Image/Image.njk" import Image %}
+{% macro StatTile(stat, class='') -%}
+<div class="T_StatTile T_StatTile--{{ stat.tone or 'soft' }}{% if class %} {{ class }}{% endif %}">
+  {% if stat.logos %}
+  <span class="M_StatTileValue">
+    <span class="Display mTitle">{{ stat.value }}</span>
+    <span class="M_StatTileLogos">
+      {% for logo in stat.logos %}<span>{{ Image(logo) }}</span>{% endfor %}
+    </span>
+  </span>
+  {% else %}
+  <span class="Display mTitle">{{ stat.value }}</span>
+  {% endif %}
+  <span class="Subtitle mBody">{{ stat.caption }}</span>
+</div>
+{%- endmacro %}

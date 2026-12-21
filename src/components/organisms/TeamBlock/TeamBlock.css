@@ -1,0 +1,98 @@
+/* ===== O_TeamBlock ===== */
+/* Белая полоса с полями 60 (Figma 2816:36891), текст тёмной бирюзой.
+   Колонка 1 — заголовок сверху, текст и кнопка через 32 снизу;
+   колонки 2–3 с полями 30 — цитата сверху, автор шириной 300 справа
+   внизу под чертой accent-soft; колонка 4 — монограмма. */
+
+.O_TeamBlock {
+  padding-block: var(--space-7-5);
+  background: var(--color-surface);
+  color: var(--color-accent-dark);
+
+  .M_TeamIntro {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-5);
+  }
+
+  .M_TeamText {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+  }
+
+  .M_TeamQuote {
+    display: flex;
+    grid-column: 2 / 4;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-5);
+    padding-inline: var(--tile-pad);
+
+    blockquote {
+      align-self: stretch;
+    }
+
+    figcaption {
+      display: flex;
+      width: min(100%, var(--size-author));
+      flex-direction: column;
+      gap: var(--stroke);
+
+      &::before {
+        content: '';
+        height: var(--stroke);
+        margin-bottom: var(--space-1-25);
+        background: var(--color-accent-soft);
+      }
+    }
+  }
+
+  .M_TeamMark {
+    align-self: center;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .O_TeamBlock {
+    row-gap: var(--space-5);
+
+    .M_TeamIntro {
+      grid-column: 1 / 3;
+    }
+
+    .M_TeamQuote {
+      grid-column: 1 / -1;
+      grid-row: 2;
+      padding-inline: 0;
+    }
+
+    .M_TeamMark {
+      grid-column: 3 / 5;
+      grid-row: 1;
+      width: 50%;
+      justify-self: end;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .O_TeamBlock {
+    padding-block: var(--space-6-25);
+
+    .M_TeamQuote {
+      grid-row: auto;
+      align-items: flex-start;
+    }
+
+    .M_TeamMark:nth-child(n) {
+      grid-row: auto;
+      width: 50%;
+      justify-self: start;
+    }
+  }
+}

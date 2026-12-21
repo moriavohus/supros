@@ -1,0 +1,20 @@
+{#- M_RequestForm: форма заявки из site.requestForm.
+    opts: buttonVariant, consentClass, fieldClass.
+    TODO: форма без обработчика — приёмник появится вместе с бэком -#}
+{% from "atoms/Field/Field.njk" import Field %}
+{% from "atoms/Button/Button.njk" import Button %}
+{% from "atoms/Consent/Consent.njk" import Consent %}
+{% macro RequestForm(form, class='', opts={}) -%}
+<form class="M_RequestForm{% if class %} {{ class }}{% endif %}" method="post" action="{{ form.action }}">
+  <div class="M_FieldList">
+    {% for field in form.fields %}
+    {{ Field(field, opts.fieldClass or 'Body') }}
+    {% endfor %}
+  </div>
+
+  <div class="M_FormActions">
+    {{ Button({ label: form.submit, type: 'submit', variant: opts.buttonVariant }) }}
+    {{ Consent(form.consent, opts.consentClass or 'Body mInput') }}
+  </div>
+</form>
+{%- endmacro %}

@@ -1,0 +1,7 @@
+{#- M_Fact: цифра и подпись под ней (Figma «Proof» первого экрана услуги). fact: value, caption. Ставится в <ul>. -#}
+{% macro Fact(fact) -%}
+<li class="M_Fact">
+  <span class="Title Title--xl Title--tight mTitleL">{{ fact.value }}</span>
+  <span class="Note">{{ fact.caption }}</span>
+</li>
+{%- endmacro %}

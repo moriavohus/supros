@@ -1,0 +1,8 @@
+{#- T_SupplyFact: стеклянная плитка с цифрой и подписью; caller() — между ними (лента) -#}
+{% macro SupplyFact(fact) -%}
+<article class="T_Card T_SupplyFact">
+  <p class="Title Title--xl mTitleL" data-count>{{ fact.value }}</p>
+  {% if caller %}{{ caller() }}{% endif %}
+  <p class="Body Body--l mCaption">{{ fact.caption }}</p>
+</article>
+{%- endmacro %}

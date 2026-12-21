@@ -1,0 +1,14 @@
+{% extends "layouts/Base/Base.njk" %}
+{% from "organisms/PageHero/PageHero.njk" import PageHero %}
+{% from "organisms/SplitIntro/SplitIntro.njk" import SplitIntro %}
+{% from "organisms/HeadRows/HeadRows.njk" import HeadRows %}
+{% from "organisms/Statement/Statement.njk" import Statement %}
+{% from "organisms/ContactSection/ContactSection.njk" import ContactSection %}
+
+{% block content %}
+{{ PageHero(page.hero) }}
+{{ SplitIntro(page.intro) }}
+{{ HeadRows(page.audience) }}
+{{ Statement(page.statement) }}
+{{ ContactSection(site.contactSection, page.contact) }}
+{% endblock %}

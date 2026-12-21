@@ -1,0 +1,26 @@
+/* ===== T_Card ===== */
+/* Основа всех плиток страницы: колонка, поле --tile-pad, содержимое
+   разнесено к верху и низу. Роль, заливку и высоту задаёт модификатор или
+   собственный класс плитки. */
+
+.T_Card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--tile-pad);
+}
+
+/* Акцентная карточка первого экрана: две правые колонки, прижата к низу
+   секции. Сверху полоса прогресса слайдера, под ней подписи к снимкам
+   (M_HeroCaptions): заголовок и ссылка меняются вместе со слайдом. */
+.T_Card--accent {
+  position: relative;
+  grid-column: 3 / span 2;
+  align-self: end;
+  align-items: flex-start;
+  min-height: var(--height-card);
+  background: var(--color-accent);
+  color: var(--color-text-inverse);
+}

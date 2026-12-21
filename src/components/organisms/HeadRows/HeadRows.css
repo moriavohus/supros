@@ -1,0 +1,65 @@
+/* ===== O_HeadRows ===== */
+/* Две половины (Figma 2816:36516): белая плитка-заголовок и строки на
+   бледной бирюзе до края окна. */
+
+.O_HeadRows {
+  background: var(--color-surface);
+
+  .M_HeadTile {
+    grid-column: 1 / 3;
+  }
+
+  .M_HeadRowsList {
+    grid-column: 3 / 5;
+    background: var(--color-accent-soft);
+  }
+
+  /* строки с метками (миссия, видение) отбиты ещё на 30 сверху и снизу */
+  .M_HeadRowsList:has(.M_NumberedRow--labelled) {
+    padding-block: var(--tile-pad);
+  }
+
+  .M_HeadTile--display {
+    align-self: start;
+  }
+}
+
+/* «Delivery controls» (Figma 2816:37110): плитка-заголовок 330, строки 24 по центру */
+.O_HeadRows--compact {
+  .M_HeadTile {
+    align-self: start;
+    min-height: var(--height-value);
+  }
+
+  .M_HeadRowsList {
+    padding-block: var(--tile-pad);
+  }
+
+  .M_NumberedRow {
+    align-items: center;
+    padding-block: var(--space-3);
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .O_HeadRows {
+    .M_HeadTile,
+    .M_HeadRowsList {
+      grid-column: 1 / -1;
+    }
+
+    .M_HeadTile {
+      margin-right: calc(-1 * var(--grid-margin));
+      padding-block: var(--space-5);
+    }
+
+    .M_HeadRowsList {
+      margin-left: calc(-1 * var(--grid-margin));
+    }
+
+    .M_NumberedRow {
+      padding-left: var(--grid-margin);
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{#- O_ValuesGrid: ценности (Figma «Values grid» 2816:36724) — шапка на две колонки и плитки Web/Info tile
+    на фото: тёмная бирюза, бирюза, серое стекло. values: head (HeadTile), image, tiles [{title, text,
+    illustration, tone, wide (на две колонки), bleed (Start | End)}] -#}
+{% from "molecules/HeadTile/HeadTile.njk" import HeadTile %}
+{% from "molecules/InfoTile/InfoTile.njk" import InfoTile %}
+{% from "atoms/Image/Image.njk" import Image %}
+{% macro ValuesGrid(values) -%}
+<section class="O_ValuesGrid W_Grid">
+  {{ Image(values.image, { class: 'U_Layer' }) }}
+  {{ HeadTile(values.head, 'U_BleedStart') }}
+  <ul class="M_ValuesList">
+    {% for tile in values.tiles %}
+    {{ InfoTile(tile, tile.tone, ('0' if loop.index < 10 else '') ~ loop.index, { numberClass: 'Subtitle', class: ('T_InfoTile--wide' if tile.wide else '') ~ (' U_Bleed' ~ tile.bleed if tile.bleed else '') }) }}
+    {% endfor %}
+  </ul>
+</section>
+{%- endmacro %}

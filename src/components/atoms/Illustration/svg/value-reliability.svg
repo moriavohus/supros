@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none" overflow="visible" aria-hidden="true" focusable="false"><defs><clipPath id="ill-value-reliability-1"><rect x="62" y="26" width="1" height="80" />
+</clipPath></defs><path d="M60 10L104 26V60C104 86 84 104 60 112C36 104 16 86 16 60V26L60 10Z" fill="var(--ill-shape)" stroke-width="1.5" stroke="var(--ill-arc)" />
+<g>
+<rect x="62" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<g clip-path="url(#ill-value-reliability-1)"><rect x="65" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<rect x="68" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<rect x="71" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<rect x="74" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<rect x="77" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<rect x="80" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<rect x="83" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<rect x="86" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<rect x="89" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<rect x="92" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<rect x="95" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<rect x="98" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+<rect x="101" y="26" width="1" height="80" fill="var(--ill-hatch)" />
+</g></g>
+<path d="M30 62C30 58.0603 30.776 54.1593 32.2836 50.5195C33.7913 46.8797 36.001 43.5726 38.7868 40.7868C41.5726 38.001 44.8797 35.7913 48.5195 34.2836C52.1593 32.776 56.0603 32 60 32C63.9397 32 67.8407 32.776 71.4805 34.2836C75.1203 35.7913 78.4274 38.001 81.2132 40.7868C83.999 43.5726 86.2087 46.8797 87.7164 50.5195C89.224 54.1593 90 58.0603 90 62H88.5C88.5 58.2573 87.7628 54.5513 86.3306 51.0935C84.8983 47.6357 82.799 44.4939 80.1525 41.8475C77.5061 39.201 74.3643 37.1017 70.9065 35.6694C67.4487 34.2372 63.7427 33.5 60 33.5C56.2573 33.5 52.5513 34.2372 49.0935 35.6694C45.6357 37.1017 42.4939 39.201 39.8475 41.8475C37.201 44.4939 35.1017 47.6357 33.6694 51.0935C32.2372 54.5513 31.5 58.2573 31.5 62H30Z" fill="var(--ill-arc)" />
+<circle cx="60" cy="63" r="3" fill="var(--ill-dot)" />
+</svg>

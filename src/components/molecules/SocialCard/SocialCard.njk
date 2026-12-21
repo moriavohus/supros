@@ -1,0 +1,11 @@
+{#- T_SocialCard: карточка-ссылка с фото. card: title, lead, image, link, href; bleed -#}
+{% from "molecules/CardHead/CardHead.njk" import CardHead %}
+{% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
+{% from "atoms/Image/Image.njk" import Image %}
+{% macro SocialCard(card, bleed='Sm') -%}
+<a class="T_Card T_SocialCard U_Bleed{{ bleed }}" href="{{ card.href }}">
+  {{ CardHead({ title: card.title, titleClass: 'Title Title--l mHeading', lead: card.lead, leadClass: 'Note mBody' }) }}
+  <span class="A_SocialPhoto">{{ Image(card.image) }}</span>
+  {{ LinkLine({ label: card.link, icon: 'diagonal-glyph', pad: true, wide: true }) }}
+</a>
+{%- endmacro %}

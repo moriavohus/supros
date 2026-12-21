@@ -1,0 +1,16 @@
+/* ===== O_StatBand ===== */
+/* Плитки Web/Stat встык во всю ширину (Figma 2816:36298): две — по
+   половине экрана, крайние дотянуты до краёв окна. */
+
+.O_StatBand {
+  .T_StatTile {
+    grid-column: span calc(var(--grid-columns) / var(--stats));
+  }
+}
+
+
+@media (max-width: 768px) {
+  .O_StatBand .T_StatTile {
+    padding-block: var(--space-3);
+  }
+}

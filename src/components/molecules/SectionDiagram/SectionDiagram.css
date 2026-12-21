@@ -1,0 +1,68 @@
+/* ===== M_SectionDiagram ===== */
+/* Бирюзовая панель 598 (Figma 2755:4388): рисунок 232 по центру высоты,
+   90 от края панели; выноски доходят до подписей, между ними 12. Подписи
+   стоят на высоте своих выносок: первая на 14 ниже верха рисунка, дальше
+   через 20 и 12; пояснение white-72 шириной 280 — через 60, по нижнему
+   краю рисунка. */
+
+.M_SectionDiagram {
+  display: flex;
+  min-height: var(--height-diagram);
+  align-items: center;
+  gap: var(--space-1-5);
+  padding-left: var(--size-diagram-inset);
+  background: var(--color-accent);
+  color: var(--color-text-inverse);
+
+  .M_SectionDiagramText {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-7-5);
+    max-width: var(--size-diagram-caption);
+    padding-top: var(--space-1-75);
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+  }
+
+  li + li {
+    margin-top: var(--space-2-5);
+  }
+
+  li:last-child {
+    margin-top: var(--space-1-5);
+  }
+
+  figcaption {
+    color: var(--color-white-72);
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* рисунок над подписями */
+  .M_SectionDiagram {
+    min-height: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+    padding: var(--space-6) var(--grid-margin);
+
+    .A_Illustration svg {
+      width: auto;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .M_SectionDiagramText {
+      gap: var(--space-3);
+      padding-top: 0;
+    }
+
+    li:nth-child(n) {
+      margin-top: 0;
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "title": "Materials Supply — SUPROS",
+  "description": "Thermal insulation materials from leading international manufacturers, delivered from our own warehouse in Atyrau.",
+  "path": "/materials-supply.html",
+  "slug": "materials-supply",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "hero": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services.html"
+      },
+      {
+        "label": "Materials Supply"
+      }
+    ],
+    "title": "Materials Supply",
+    "chips": [
+      "Own warehouse in Atyrau",
+      "10 manufacturing partners",
+      "100+ products"
+    ],
+    "button": {
+      "label": "View catalog",
+      "href": "#catalog",
+      "variant": "strong"
+    },
+    "background": {
+      "src": "/src/images/pages/materials-hero.jpg",
+      "alt": "",
+      "width": 1920,
+      "height": 1280
+    }
+  },
+  "facts": [
+    {
+      "value": "900 m²",
+      "caption": "Warehouse area"
+    },
+    {
+      "value": "10",
+      "caption": "Production partners",
+      "logos": [
+        {
+          "src": "/src/images/supply/rockwool.png",
+          "alt": "ROCKWOOL",
+          "width": 80,
+          "height": 15
+        },
+        {
+          "src": "/src/images/supply/paroc.png",
+          "alt": "PAROC",
+          "width": 80,
+          "height": 16
+        },
+        {
+          "src": "/src/images/supply/saint-gobain.png",
+          "alt": "Saint-Gobain",
+          "width": 59,
+          "height": 25
+        },
+        {
+          "src": "/src/images/supply/foamglas.png",
+          "alt": "FOAMGLAS",
+          "width": 80,
+          "height": 11
+        }
+      ]
+    }
+  ],
+  "intro": {
+    "label": "What we supply",
+    "paragraphs": [
+      "SUPROS supplies thermal insulation materials from leading international manufacturers, matched to your project specifications and delivered on time from our own warehouse in Atyrau.",
+      "From our warehouse to your workfront. Traceable supply documentation, packing and site coordination."
+    ]
+  },
+  "catalog": {
+    "id": "catalog",
+    "eyebrow": "Catalogue",
+    "title": "Nine material groups",
+    "lead": "Each group has its own page with product types, brands and data sheets.",
+    "cards": [
+      {
+        "title": "Mineral wool",
+        "text": "Pipe sections, wired mats, slabs",
+        "image": {
+          "src": "/src/images/catalog/mineral-wool.jpg",
+          "alt": "Mineral wool",
+          "width": 640,
+          "height": 640
+        }
+      },
+      {
+        "title": "Aerogels",
+        "text": "High-temperature and cryogenic",
+        "image": {
+          "src": "/src/images/catalog/aerogels.jpg",
+          "alt": "Aerogels",
+          "width": 640,
+          "height": 640
+        }
+      },
+      {
+        "title": "PIR insulation",
+        "text": "Cold piping",
+        "image": {
+          "src": "/src/images/catalog/pir.jpg",
+          "alt": "PIR insulation",
+          "width": 640,
+          "height": 640
+        }
+      },
+      {
+        "title": "Elastomeric insulation",
+        "text": "HVAC and cold systems",
+        "image": {
+          "src": "/src/images/catalog/elastomeric.jpg",
+          "alt": "Elastomeric insulation",
+          "width": 640,
+          "height": 640
+        }
+      },
+      {
+        "title": "Fire protection mats",
+        "text": "Fire-rated wraps",
+        "image": {
+          "src": "/src/images/catalog/fire-mats.jpg",
+          "alt": "Fire protection mats",
+          "width": 640,
+          "height": 640
+        }
+      },
+      {
+        "title": "Mastics, coatings & sealants",
+        "text": "Vapour barriers, weather protection",
+        "image": {
+          "src": "/src/images/catalog/mastics.jpg",
+          "alt": "Mastics, coatings & sealants",
+          "width": 640,
+          "height": 640
+        }
+      },
+      {
+        "title": "Cladding & jacketing",
+        "text": "Aluminium, stainless steel, foil",
+        "image": {
+          "src": "/src/images/catalog/cladding.jpg",
+          "alt": "Cladding & jacketing",
+          "width": 640,
+          "height": 640
+        }
+      },
+      {
+        "title": "Technical fabrics",
+        "text": "Glass cloth, silica cloth",
+        "image": {
+          "src": "/src/images/catalog/fabrics.jpg",
+          "alt": "Technical fabrics",
+          "width": 640,
+          "height": 640
+        }
+      },
+      {
+        "title": "Fasteners & accessories",
+        "text": "Bands, springs, rivets, clips",
+        "image": {
+          "src": "/src/images/catalog/fasteners.jpg",
+          "alt": "Fasteners & accessories",
+          "width": 640,
+          "height": 640
+        }
+      }
+    ],
+    "cta": {
+      "title": "Need a product that is not listed?",
+      "text": "Send your specification — we will source it through our manufacturing partners.",
+      "button": {
+        "label": "Send a request",
+        "href": "#request"
+      }
+    }
+  },
+  "contact": {
+    "request": {
+      "label": "Product type",
+      "placeholder": "Facility, scope, deadline"
+    }
+  }
+}

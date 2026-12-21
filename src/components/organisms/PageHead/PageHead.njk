@@ -1,0 +1,23 @@
+{#- O_PageHead: белая шапка страницы без фото (Figma Web/Page head 2636:12682) — крошки, название
+    капсом бирюзой, серый лид. head: breadcrumbs, title, lead, sections [{title, paragraphs}] —
+    текст документа под заголовком (Privacy policy, Figma 2816:38391) -#}
+{% from "molecules/Breadcrumbs/Breadcrumbs.njk" import Breadcrumbs %}
+{% macro PageHead(head) -%}
+<section class="O_PageHead W_Grid">
+  <div class="M_PageHeadText">
+    {{ Breadcrumbs(head.breadcrumbs, 'accent') }}
+    <h1 class="Display Display--caps mTitle" data-reveal>{{ head.title }}</h1>
+    {% if head.lead %}<p class="Subtitle mBody">{{ head.lead }}</p>{% endif %}
+    {% if head.sections %}
+    <div class="M_PageHeadDoc Subtitle mBody">
+      {% for section in head.sections %}
+      <h2>{{ section.title }}</h2>
+      {% for paragraph in section.paragraphs %}
+      <p>{{ paragraph }}</p>
+      {% endfor %}
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+{%- endmacro %}

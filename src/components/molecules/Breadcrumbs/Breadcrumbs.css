@@ -1,0 +1,71 @@
+/* ===== M_Breadcrumbs ===== */
+/* Хлебные крошки (Figma 2816:35021): Caps (17 / 28), пройденные шаги серые,
+   текущая страница тёмная, между ними шеврон 16 на 30% и зазор 4. */
+
+.M_Breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-half);
+  color: var(--color-text-muted);
+
+  li {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-half);
+  }
+
+  a {
+    color: inherit;
+    transition: color var(--transition-fast);
+
+    &:hover,
+    &:focus-visible {
+      color: var(--color-accent-deep);
+    }
+  }
+
+  .A_Icon {
+    color: var(--color-ink-30);
+  }
+
+  [aria-current] {
+    color: var(--color-ink);
+  }
+}
+
+/* на фото (Figma 2816:36284): пройденные шаги и шеврон белые на 50%, текущая белая */
+.M_Breadcrumbs--inverse ol {
+  color: var(--color-white-50);
+
+  a:hover,
+  a:focus-visible {
+    color: var(--color-text-inverse);
+  }
+
+  .A_Icon {
+    color: var(--color-white-50);
+  }
+
+  [aria-current] {
+    color: var(--color-text-inverse);
+  }
+}
+
+/* на белой шапке (Figma 2490:6663): шаги бирюзой на 40%, текущая бирюзой, шаг 8 */
+.M_Breadcrumbs--accent ol {
+  gap: var(--space-1);
+  color: var(--color-accent-40);
+
+  li {
+    gap: var(--space-1);
+  }
+
+  .A_Icon {
+    color: var(--color-accent-40);
+  }
+
+  [aria-current] {
+    color: var(--color-accent-deep);
+  }
+}

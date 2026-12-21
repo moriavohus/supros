@@ -1,0 +1,37 @@
+{
+  "title": "Documents — SUPROS",
+  "description": "SUPROS company profile, certificates and licences, manufacturer technical data sheets and quality documents.",
+  "path": "/documents.html",
+  "scripts": ["reveal", "nav", "footer"],
+  "head": {
+    "breadcrumbs": [
+      { "label": "Home", "href": "/" },
+      { "label": "Documents" }
+    ],
+    "title": "Documents",
+    "lead": "Company profile, certificates and technical data sheets."
+  },
+  "groups": [
+    { "title": "Company", "files": [
+      { "type": "PDF", "title": "Company profile", "meta": "PDF · 8 MB", "href": "/supros-presentation.pdf" }
+    ] },
+    { "title": "Certificates and licences", "files": [
+      { "type": "PDF", "title": "Certificate", "meta": "PDF · file from client", "href": "#" },
+      { "type": "PDF", "title": "Licence", "meta": "PDF · file from client", "href": "#" }
+    ] },
+    { "title": "Manufacturer data sheets", "files": [
+      { "type": "PDF", "title": "Paroc — technical data sheet", "meta": "PDF · file from manufacturer", "href": "#" },
+      { "type": "PDF", "title": "Rockwool ProRox — technical data sheet", "meta": "PDF · file from manufacturer", "href": "#" },
+      { "type": "PDF", "title": "Saint-Gobain ISOTEC — technical data sheet", "meta": "PDF · file from manufacturer", "href": "#" }
+    ] },
+    { "title": "Quality documents", "files": [
+      { "type": "PDF", "title": "Certificate of conformity", "meta": "PDF · file from client", "href": "#" }
+    ] }
+  ],
+  "statement": {
+    "label": "Not listed?",
+    "text": "Need a document that is not listed? Write to",
+    "link": { "label": "info@supros.kz", "href": "mailto:info@supros.kz" },
+    "size": "display"
+  }
+}

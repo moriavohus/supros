@@ -1,0 +1,32 @@
+/* ===== O_FileGroups ===== */
+/* Разделы документов (Figma 2816:38369): заголовок Web/Section head —
+   поля 48 / 16, номер Caps тёмной бирюзой и Title 40 text-deep через 16;
+   под ним строки файлов во всю ширину сетки и поле 16. */
+
+.O_FileGroups {
+  background: var(--color-surface);
+
+  .M_FileGroup {
+    grid-column: 1 / -1;
+    padding-bottom: var(--space-2);
+  }
+
+  .M_SectionHeadline {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding-block: var(--space-6) var(--space-2);
+    color: var(--color-text-deep);
+
+    .Caps {
+      color: var(--color-accent-dark);
+    }
+  }
+}
+
+
+@media (max-width: 768px) {
+  .O_FileGroups .M_SectionHeadline {
+    padding-top: var(--space-5);
+  }
+}

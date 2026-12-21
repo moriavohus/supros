@@ -1,0 +1,56 @@
+/* ===== M_FileRow ===== */
+/* Строка с полями 20 и линией ink-08 снизу (Figma 2635:12675): ярлык
+   типа на бледной бирюзе (поля 4 / 8), через 24 название Subtitle и
+   подпись Note через 4, справа ссылка тёмной бирюзой. */
+
+.M_FileRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding-block: var(--space-2-5);
+  border-bottom: var(--hairline) solid var(--color-ink-08);
+  color: var(--color-ink);
+
+  .M_FileType {
+    flex: none;
+    padding: var(--space-half) var(--space-1);
+    background: var(--color-accent-soft);
+    color: var(--color-accent-dark);
+  }
+
+  .M_FileText {
+    display: flex;
+    min-width: 0;
+    flex: 1;
+    flex-direction: column;
+    gap: var(--space-half);
+
+    .Note {
+      color: var(--color-text-muted);
+    }
+  }
+
+  a {
+    flex: none;
+    color: var(--color-accent-dark);
+    text-decoration: underline transparent;
+    transition: text-decoration-color var(--transition-fast);
+
+    &:hover,
+    &:focus-visible {
+      text-decoration-color: currentcolor;
+    }
+  }
+}
+
+
+@media (max-width: 768px) {
+  .M_FileRow {
+    flex-wrap: wrap;
+    gap: var(--space-2);
+
+    .M_FileText {
+      flex-basis: 60%;
+    }
+  }
+}

@@ -1,0 +1,26 @@
+/* ===== T_TrustCard ===== */
+/* Серая карточка: поля 24 / 30, текст сверху, «Trusted by:» и логотипы
+   через 20 снизу (Figma 2816:35060). Логотипы шире карточки, поэтому
+   бегущей строкой, как партнёры в Materials Supply. */
+
+.T_TrustCard {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--tile-pad);
+  background: var(--color-surface-muted);
+  color: var(--color-ink);
+  overflow: hidden;
+}
+
+.M_TrustLogos {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2-5);
+
+  .W_Marquee--partners {
+    margin-inline: 0;
+  }
+}

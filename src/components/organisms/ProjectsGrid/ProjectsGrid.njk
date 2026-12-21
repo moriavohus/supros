@@ -1,0 +1,21 @@
+{#- O_ProjectsGrid: сетка проектов на общем фото (Figma «Projects grid» 2816:36621). Плитки встают
+    по четыре в ряд, широкая — на две колонки; плитки у краёв окна помечаются при сборке.
+    grid: image, items [ProjectTile] -#}
+{% from "molecules/ProjectTile/ProjectTile.njk" import ProjectTile %}
+{% from "atoms/Image/Image.njk" import Image %}
+{% macro ProjectsGrid(grid) -%}
+<section class="O_ProjectsGrid W_Grid">
+  {{ Image(grid.image, { class: 'U_Layer' }) }}
+  <ul class="M_ProjectList">
+    {% set n = 0 %}
+    {% set col = 0 %}
+    {% for project in grid.items %}
+    {% if not project.figure %}{% set n = n + 1 %}{% endif %}
+    {% set span = 2 if project.wide else 1 %}
+    {% set edge = ('start' if col % 4 == 0 else '') ~ (' end' if (col + span) % 4 == 0 else '') %}
+    {{ ProjectTile(project, ('0' if n < 10 else '') ~ n, edge) }}
+    {% set col = col + span %}
+    {% endfor %}
+  </ul>
+</section>
+{%- endmacro %}

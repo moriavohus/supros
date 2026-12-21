@@ -1,0 +1,104 @@
+/* ===== T_ProjectTile ===== */
+/* Плитка 330 с рамкой white-72 (Figma 2648:14968), поле 30: сверху номер
+   Note и название Body через 4, снизу описание Note и уголок 10 через 16.
+   Тон — светлая, тёмное стекло или прозрачная поверх общего фото. Плитка-
+   цифра: подпись сверху, Display 80 капсом справа снизу, поле снизу 20. */
+
+.T_ProjectTile {
+  display: flex;
+  min-height: var(--height-value);
+  border: var(--hairline) solid var(--color-white-72);
+  background: var(--tile-bg, transparent);
+  color: var(--tile-fg, var(--color-text-inverse));
+  transition: background var(--transition-base);
+
+  a {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding: var(--tile-pad);
+    color: inherit;
+  }
+}
+
+.M_ProjectTileHead {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-half);
+}
+
+.M_ProjectTileFoot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-2);
+
+  /* уголок-стрелка: треугольник в правом нижнем углу */
+  &::after {
+    content: '';
+    flex: none;
+    width: var(--size-corner);
+    height: var(--size-corner);
+    background: currentcolor;
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+    transition: transform var(--transition-fast);
+  }
+}
+
+.T_ProjectTile--solid {
+  --tile-bg: var(--color-surface-soft);
+  --tile-fg: var(--color-ink);
+}
+
+.T_ProjectTile--glass {
+  --tile-bg: var(--color-ink-30);
+
+  -webkit-backdrop-filter: blur(var(--blur-xs));
+  backdrop-filter: blur(var(--blur-xs));
+}
+
+.T_ProjectTile--wide {
+  grid-column: span 2;
+}
+
+/* при наведении плитка бледнеет до бирюзы, уголок уходит в угол */
+.T_ProjectTile:has(a:hover, a:focus-visible) {
+  --tile-bg: var(--color-accent-soft);
+  --tile-fg: var(--color-accent-dark);
+
+  .M_ProjectTileFoot::after {
+    transform: translate(var(--space-half), var(--space-half));
+  }
+}
+
+.T_ProjectTile--figure {
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--tile-pad) var(--tile-pad) var(--space-2-5);
+
+  .Display {
+    align-self: flex-end;
+  }
+}
+
+/* у края окна: плитка шире на поле страницы, текст — на поле от края */
+.T_ProjectTile--start {
+  margin-left: calc(-1 * var(--grid-margin));
+
+  a,
+  &.T_ProjectTile--figure {
+    padding-left: var(--grid-margin);
+  }
+}
+
+.T_ProjectTile--end {
+  margin-right: calc(-1 * var(--grid-margin));
+
+  a,
+  &.T_ProjectTile--figure {
+    padding-right: var(--grid-margin);
+  }
+}

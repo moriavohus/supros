@@ -1,0 +1,79 @@
+{
+  "title": "Company — SUPROS",
+  "description": "SUPROS Engineering & Supply is an Atyrau-based engineering, materials and industrial services company supporting complex facilities in Kazakhstan.",
+  "path": "/about.html",
+  "scripts": ["reveal", "nav", "footer"],
+  "hero": {
+    "breadcrumbs": [
+      { "label": "Home", "href": "/" },
+      { "label": "About", "href": "/about.html" },
+      { "label": "Company" }
+    ],
+    "title": "Company",
+    "badge": "Only NIA member in Kazakhstan",
+    "lead": "SUPROS Engineering & Supply is an Atyrau-based engineering, materials and industrial services company supporting complex facilities in Kazakhstan.",
+    "leadStyle": "body",
+    "button": { "label": "Download presentation", "href": "/supros-presentation.pdf", "variant": "white", "download": true },
+    "background": { "src": "/src/images/pages/company-hero.jpg", "alt": "", "width": 1272, "height": 1144 }
+  },
+  "about": {
+    "head": { "title": "About", "size": "display", "tone": "strong" },
+    "rows": [
+      { "label": "mission", "text": "Help businesses thrive through sustainability, energy efficiency, and innovation, all while safeguarding our planet for future generations." },
+      { "label": "vision", "text": "Be the global leader  in sustainable industrial solutions." }
+    ]
+  },
+  "values": {
+    "head": {
+      "title": "Our core values",
+      "lead": "The principles behind the way we work with \ncustomers, colleagues and communities",
+      "size": "display"
+    },
+    "image": { "src": "/src/images/pages/company-values.jpg", "alt": "", "width": 1440, "height": 960 },
+    "tiles": [
+      { "title": "LIFT", "text": "Our collective strength comes from collaboration, diverse expertise and respect for individual contributions.", "illustration": "value-team", "tone": "deep" },
+      { "title": "LEARN", "text": "We welcome challenges as opportunities to learn, develop and continually improve.", "illustration": "value-growth", "tone": "glass", "bleed": "End" },
+      { "title": "SERVE", "text": "We aim to exceed client expectations by building lasting, transparent partnerships and delivering meaningful value.", "illustration": "value-client", "tone": "strong", "bleed": "Start" },
+      { "title": "DELIVER", "text": "We build trust through consistency, accountability and dependable delivery in every relationship.", "illustration": "value-reliability", "tone": "glass" },
+      { "title": "GIVE BACK", "text": "We strive to make a positive contribution to society, communities and the environment.", "illustration": "value-social", "tone": "deep", "wide": true, "bleed": "End" }
+    ]
+  },
+  "clients": {
+    "id": "clients",
+    "title": "Trusted by Leading companies in Kazakhstan’s oil and gas, petrochemical and energy sectors.",
+    "listLabel": "Clients"
+  },
+  "letters": {
+    "id": "letters",
+    "title": "Letters of recommendation",
+    "items": [
+      { "text": "SUPROS delivered the insulation scope on schedule and without a single HSE incident. Their engineers were on site whenever we needed them.", "name": "Name Surname", "role": "Project Manager, Client company" },
+      { "text": "The material take-off from our isometrics came back in days, not weeks — and the quantities matched what we actually installed.", "name": "Name Surname", "role": "Engineering Lead, Client company" },
+      { "text": "Materials were shipped from the Atyrau warehouse the same week, which kept our turnaround on track.", "name": "Name Surname", "role": "Procurement Manager, Client company" },
+      { "text": "A reliable partner for hot and cold insulation: clear documentation, a disciplined crew and no surprises at handover.", "name": "Name Surname", "role": "Construction Manager, Client company" }
+    ]
+  },
+  "partners": {
+    "id": "partners",
+    "title": "Partners and memberships",
+    "memberships": [
+      { "title": "NIA", "text": "The only member of the National Insulation Association in Kazakhstan." },
+      { "title": "Kazakhstan content", "text": "Member of KazService and Petrocouncil." }
+    ],
+    "manufacturers": {
+      "title": "Manufacturers",
+      "items": ["Rockwool", "Paroc", "Saint-Gobain", "Foamglas", "IPS"]
+    }
+  },
+  "team": {
+    "id": "team",
+    "title": "Our team",
+    "text": "40+ qualified specialists. Engineers, supply specialists and site teams in Atyrau.",
+    "button": { "label": "Join team", "href": "/careers.html", "variant": "strong" },
+    "quote": {
+      "text": "Behind every one of our achievements stand people. We create an environment where the team grows and bold ideas turn into results.",
+      "name": "Name Surname",
+      "role": "SUPROS CEO"
+    }
+  }
+}

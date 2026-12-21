@@ -1,0 +1,13 @@
+{#- O_Solutions: Service disciplines — слева липкая шапка, справа плашки услуг -#}
+{% from "molecules/SectionHead/SectionHead.njk" import SectionHead %}
+{% from "molecules/ServiceCard/ServiceCard.njk" import ServiceCard %}
+{% macro Disciplines(section) -%}
+<section class="O_Solutions W_Grid">
+  {{ SectionHead({ class: 'M_SolutionsIntro', badge: section.badge, badgeTone: 'accent', title: section.title, lead: section.lead }) }}
+  <div class="M_SolutionCards U_ExtendEnd">
+    {% for card in section.cards %}
+    {{ ServiceCard(card, section.linkLabel) }}
+    {% endfor %}
+  </div>
+</section>
+{%- endmacro %}

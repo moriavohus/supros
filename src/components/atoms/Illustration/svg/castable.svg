@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" fill="none" overflow="visible" aria-hidden="true" focusable="false"><defs><clipPath id="ill-castable-1"><rect x="22.75" y="22.75" width="94.5" height="94.5" rx="9.25" stroke="white" stroke-opacity="0.3" stroke-width="1.5" />
+</clipPath><clipPath id="ill-castable-2"><rect width="96" height="56" transform="translate(22 62)" />
+</clipPath></defs><g>
+<rect x="22.75" y="22.75" width="94.5" height="94.5" rx="9.25" stroke="var(--ill-arc)" stroke-width="1.5" />
+<g clip-path="url(#ill-castable-1)"><g>
+<rect width="96" height="56" transform="translate(22 62)" fill="var(--ill-shape)" />
+<g clip-path="url(#ill-castable-2)"><rect x="22" y="62" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="65" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="68" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="71" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="74" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="77" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="80" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="83" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="86" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="89" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="92" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="95" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="98" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="101" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="104" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="107" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="110" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="113" width="96" height="1" fill="var(--ill-hatch)" />
+<rect x="22" y="116" width="96" height="1" fill="var(--ill-hatch)" />
+</g></g>
+</g></g>
+<circle cx="70" cy="51" r="3" fill="var(--ill-dot)" />
+</svg>

@@ -1,0 +1,153 @@
+/* ===== O_Footer ===== */
+/* Футер (Figma 2392:2786): бирюзовая плашка, сверху разделы сайта, под
+   ними логотип SUPROS во всю ширину бледной подложкой, поверх его низа —
+   копирайт. Разделы — тот же компонент M_MenuSections, что в меню шапки, с
+   тем же содержимым. Вариант десктопа — колонки, все разделы открыты;
+   вариант уже 1280 — аккордеон раскрытого меню (responsive.css). */
+
+.O_Footer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  overflow: hidden;
+  padding: var(--space-2-5) var(--grid-margin) 0;
+  background: var(--color-accent-deep);
+  color: var(--color-text-inverse);
+
+  a {
+    color: inherit;
+    transition: opacity var(--transition-fast);
+
+    &:hover,
+    &:focus-visible {
+      opacity: 0.7;
+    }
+  }
+
+  /* разделы в ряд колонками; Projects — колонка из одной строки */
+  .M_MenuSections {
+    display: grid;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    column-gap: var(--space-3);
+    padding-block: var(--tile-pad);
+  }
+
+  /* раздел всегда открыт и стоит колонкой: строка-заголовок не кликается,
+     стрелки выпадающей панели нет, подпункты — в потоке, без панели */
+  .M_MenuGroup {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+
+  .A_MenuSummary {
+    height: auto;
+    align-self: flex-start;
+    padding-inline: 0;
+    color: inherit;
+    white-space: normal;
+  }
+
+  summary.A_MenuSummary {
+    pointer-events: none;
+  }
+
+  .A_Chevron {
+    display: none;
+  }
+
+  .M_MenuLinks {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-half);
+    width: auto;
+    max-width: none;
+    padding: 0;
+    background: none;
+    border-radius: 0;
+    backdrop-filter: none;
+  }
+
+  .A_MenuLink {
+    min-height: 0;
+  }
+
+  /* логотип — та же маска, что в шапке, растянутая на всю ширину */
+  .A_FooterMark {
+    display: block;
+    margin-inline: calc(-1 * var(--grid-margin));
+    aspect-ratio: 120 / 25;
+    background: var(--color-footer-mark);
+    mask: url('/src/images/logos/supros.svg') no-repeat center / 100% 100%;
+  }
+
+  /* нижняя строка поверх низа логотипа: ссылки и копирайт */
+  .M_FooterBottom {
+    position: absolute;
+    right: var(--grid-margin);
+    bottom: var(--space-2-5);
+    left: var(--grid-margin);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-3);
+  }
+
+  .M_FooterLinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
+
+
+
+@media (max-width: 1279px) {
+  /* футер: разделы одной колонкой, как в меню */
+  .O_Footer {
+    .M_MenuSections {
+      grid-auto-flow: row;
+      row-gap: 0;
+    }
+
+    /* строка раздела снова кликается — десктоп её выключает */
+    summary.A_MenuSummary {
+      pointer-events: auto;
+    }
+
+    .M_MenuGroup {
+      gap: 0;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  /* ----- O_Footer (1Zd6…:1:2183): аккордеон меню, ниже логотип и
+     политика с шагом 16 ----- */
+  .O_Footer {
+    gap: var(--space-2);
+    padding: var(--space-6-25) 0 var(--space-2);
+
+    .M_MenuSections {
+      padding: 0 var(--grid-margin);
+    }
+
+    .A_FooterMark {
+      margin-inline: 0;
+    }
+
+    .M_FooterBottom {
+      position: static;
+      flex-direction: column;
+      align-items: stretch;
+      padding-inline: var(--grid-margin);
+    }
+  }
+}

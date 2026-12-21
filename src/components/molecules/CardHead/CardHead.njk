@@ -1,0 +1,9 @@
+{#- M_CardHead: название и описание карточки.
+    props: title, titleClass, lead, leadClass; caller() — после описания (ярлык) -#}
+{% macro CardHead(props) -%}
+<div class="M_CardHead">
+  <h3 class="{{ props.titleClass }}">{{ props.title }}</h3>
+  {% if props.lead %}<p class="A_CardLead {{ props.leadClass }}">{{ props.lead }}</p>{% endif %}
+  {% if caller %}{{ caller() }}{% endif %}
+</div>
+{%- endmacro %}

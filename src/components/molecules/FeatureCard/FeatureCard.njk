@@ -1,0 +1,8 @@
+{#- T_FeatureCard: белая карточка возможности (Figma «card · Mineral wool» 2816:36309) —
+    название Title 40 сверху, описание Subtitle 20 снизу. card: title, text. Ставится в <ul>. -#}
+{% macro FeatureCard(card) -%}
+<li class="T_FeatureCard">
+  <h3 class="Title Title--xl Title--tight mHeading">{{ card.title }}</h3>
+  <p class="Subtitle mBody">{{ card.text }}</p>
+</li>
+{%- endmacro %}

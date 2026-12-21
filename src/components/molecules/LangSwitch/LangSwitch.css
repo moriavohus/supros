@@ -1,0 +1,26 @@
+/* ===== M_LangSwitch ===== */
+/* Переключатель языка в полноэкранном меню — сегменты на дорожке, текущий
+   язык белой плашкой. В шапке на десктопе язык — выпадающий M_MenuGroup. */
+
+.M_LangSwitch {
+  display: flex;
+  background: var(--color-segment);
+  border-radius: var(--radius-s);
+
+  .A_LangOption {
+    display: flex;
+    flex: 1;
+    min-height: var(--height-accordion);
+    align-items: center;
+    justify-content: center;
+    padding-inline: var(--space-1-5);
+    color: inherit;
+    border-radius: var(--radius-s);
+    transition: color var(--transition-fast);
+
+    &[aria-current] {
+      background: var(--color-surface);
+      color: var(--color-accent-deep);
+    }
+  }
+}

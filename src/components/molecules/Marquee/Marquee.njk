@@ -1,0 +1,18 @@
+{#- W_Marquee: бегущая строка логотипов. Первый список читается
+    скринридером, копии (copies − 1) нужны для бесшовной склейки и скрыты.
+    props: logos [{src, alt, width, height}], variant (clients | partners),
+           itemClass (A_ClientLogo | A_PartnerChip), label, copies -#}
+{% from "atoms/Image/Image.njk" import Image %}
+{% macro Marquee(props) -%}
+<div class="W_Marquee W_Marquee--{{ props.variant }}">
+  {% for copy in range(0, props.copies or 2) %}
+  <ul class="M_MarqueeList"{% if loop.first %} aria-label="{{ props.label }}"{% else %} aria-hidden="true"{% endif %}>
+    {% for logo in props.logos %}
+    <li class="{{ props.itemClass }}">
+      {{ Image({ src: logo.src, alt: (logo.alt if copy == 0 else ''), width: logo.width or 100, height: logo.height or 100 }) }}
+    </li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+</div>
+{%- endmacro %}

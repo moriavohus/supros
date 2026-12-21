@@ -1,0 +1,17 @@
+{#- T_Products: плитка «100+ products» со стопкой карточек продуктов и ссылкой -#}
+{% from "atoms/Image/Image.njk" import Image %}
+{% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
+{% macro ProductStack(products) -%}
+<article class="T_Card T_Products">
+  <h3 class="Title Title--xl mTitleL" data-count>{{ products.title }}</h3>
+  <ul class="M_ProductStack" tabindex="0" aria-label="{{ products.listLabel }}">
+    {% for item in products.items %}
+    <li class="A_Product" style="--i: {{ loop.index0 }}">
+      {{ Image(item) }}
+    </li>
+    {% endfor %}
+    <li class="A_Icon A_Icon--plus A_StackMore" aria-hidden="true"></li>
+  </ul>
+  {{ LinkLine({ label: products.link.label, href: products.link.href, icon: 'diagonal-s', wide: true }) }}
+</article>
+{%- endmacro %}

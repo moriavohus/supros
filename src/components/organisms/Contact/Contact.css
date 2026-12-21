@@ -1,0 +1,114 @@
+/* ===== O_Contact ===== */
+/* Contact (Figma 2373:24494): слева заголовок, справа форма — поля в две
+   колонки, под ними кнопка и согласие. Форма дотянута до края окна и держит
+   от него 80, как в макете. */
+
+.O_Contact {
+  background: var(--color-surface);
+  color: var(--color-ink);
+
+  .M_ContactLabel {
+    display: flex;
+    grid-column: span 2;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding-block: var(--space-10);
+    padding-right: var(--grid-margin);
+    color: var(--color-accent-deep);
+
+    p {
+      max-width: var(--size-measure);
+    }
+  }
+
+  .M_RequestForm {
+    display: flex;
+    grid-column: span 2;
+    flex-direction: column;
+    gap: var(--space-3-75);
+    padding-block: var(--space-10);
+    padding-right: var(--space-10);
+  }
+
+  .M_FieldList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2-5);
+  }
+
+  /* почта и тип запроса — во всю ширину формы */
+  .A_Field--wide {
+    grid-column: 1 / -1;
+  }
+
+  .M_FormActions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2-5);
+  }
+
+  /* контакты строкой из четырёх плиток до краёв окна */
+  .M_ContactInfo {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-inline: calc(-1 * var(--grid-margin));
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* ----- O_Contact (2414:4085): заголовок над формой, всё в столбик ----- */
+  .O_Contact {
+    row-gap: var(--space-5);
+    padding-block: var(--space-6-25) 0;
+
+    .M_ContactLabel {
+      padding-block: 0;
+      padding-right: 0;
+    }
+
+    .M_RequestForm {
+      gap: var(--space-5);
+      padding: 0 var(--grid-margin);
+    }
+
+    .M_FieldList {
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-2);
+    }
+
+    .A_Field {
+      gap: 0;
+      color: var(--color-ink-strong);
+    }
+
+    .M_FormActions {
+      flex-direction: column;
+      align-items: stretch;
+      gap: var(--space-1);
+    }
+
+    /* поле ввода ниже, чем в макете: 8 + строка + 8, нижняя линия — внутри
+       нижнего поля */
+    .A_Input {
+      padding-block: var(--space-1) calc(var(--space-1) - var(--stroke));
+    }
+
+    .A_Consent {
+      padding-block: var(--space-0-75) var(--space-0-875);
+    }
+
+    /* контакты столбиком, плитки по 100, в 16 от формы (Figma 1Zd6…:1:2168) */
+    .M_ContactInfo {
+      grid-template-columns: minmax(0, 1fr);
+      margin-top: calc(var(--space-2) - var(--space-5));
+    }
+
+    .T_ContactCard {
+      min-height: var(--height-stat-m);
+      padding-block: var(--tile-pad);
+    }
+  }
+}

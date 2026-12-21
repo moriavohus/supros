@@ -1,0 +1,32 @@
+/* ===== T_ScopeCard ===== */
+/* Белая карточка 200, поле 30: номер сверху, подпись внизу. Подпись —
+   A_LinkLine без ссылки, полоска chip-on-light. */
+
+.T_ScopeCard {
+  --line-color: var(--color-accent-mid-15);
+
+  display: flex;
+  min-height: var(--height-scope);
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--tile-pad);
+  background: var(--color-surface);
+  color: var(--color-accent-deep);
+}
+
+/* полоска между номером и подписью, все три разведены по высоте */
+.T_ScopeCard--rule {
+  align-items: stretch;
+
+  .M_ScopeRule {
+    height: var(--stroke);
+    background: var(--line-color);
+    border-radius: var(--radius-pill);
+  }
+
+  .Subtitle {
+    padding-inline: var(--space-1-5);
+  }
+}

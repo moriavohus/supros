@@ -1,0 +1,147 @@
+{
+  "title": "Refractory Services — SUPROS",
+  "description": "High-temperature lining work for fired process equipment.",
+  "path": "/refractory-services.html",
+  "slug": "refractory-services",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "hero": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services.html"
+      },
+      {
+        "label": "Refractory services"
+      }
+    ],
+    "title": "Refractory services",
+    "chipsLabel": "Scope",
+    "chips": [
+      "Castable",
+      "Gunning",
+      "Brick & shapes",
+      "Ceramic fibre"
+    ],
+    "facts": [
+      {
+        "value": "NIA",
+        "caption": "Only member in Kazakhstan"
+      },
+      {
+        "value": "500+",
+        "caption": "Completed projects"
+      },
+      {
+        "value": "826 m²",
+        "caption": "Own warehouse in Atyrau"
+      }
+    ],
+    "image": {
+      "src": "/src/images/services/kiln-lining.jpg",
+      "alt": "Refractory lining of a fired process unit",
+      "width": 1440,
+      "height": 667
+    },
+    "promo": {
+      "text": "High-temperature lining work for fired process equipment.",
+      "link": {
+        "label": "Request a proposal",
+        "href": "#request"
+      }
+    },
+    "trust": {
+      "text": "Same values. The same SUPROS. Additional capabilities in the field.",
+      "label": "Trusted by:",
+      "listLabel": "Manufacturing partners",
+      "logos": [
+        {
+          "src": "/src/images/supply/rockwool.png",
+          "alt": "ROCKWOOL",
+          "width": 80,
+          "height": 15
+        },
+        {
+          "src": "/src/images/supply/paroc.png",
+          "alt": "PAROC",
+          "width": 80,
+          "height": 16
+        },
+        {
+          "src": "/src/images/supply/saint-gobain.png",
+          "alt": "Saint-Gobain",
+          "width": 59,
+          "height": 25
+        },
+        {
+          "src": "/src/images/supply/foamglas.png",
+          "alt": "FOAMGLAS",
+          "width": 80,
+          "height": 11
+        }
+      ]
+    }
+  },
+  "intro": {
+    "label": "What are refractory services by SUPROS",
+    "paragraphs": [
+      "Industrial insulation is like a “heat blanket” for factories, plants, and facilities. It involves wrapping or coating equipment—such as pipes, tanks, boilers, ovens, or even walls—with specialized materials that control heat flow. In simple terms, it keeps hot things hot, cold things cold, and prevents unwanted heat loss or gain.",
+      "This simple idea delivers powerful results. Insulating equipment reduces energy waste, lowers operating costs, and protects workers by keeping surfaces cooler and safer to touch. It also helps machinery run more reliably and extends its lifespan. Industrial insulation materials are designed to handle extreme conditions—whether very high or low temperatures, moisture, or chemicals—making them essential in industrial environments. For example, a steam pipe at a power plant might be wrapped in mineral wool or foam, much like putting on a warm coat, to trap heat, save money, and prevent dangerous surface temperatures.",
+      "At Northern Insulation AK, we specialize in protecting facilities across Alaska with high-performance industrial insulation. In a region where harsh weather and high energy costs are everyday challenges, insulation isn’t optional—it’s essential. By choosing the right insulation, businesses ensure their operations stay efficient, safe, and cost-effective."
+    ]
+  },
+  "scope": {
+    "title": "Scope of work",
+    "items": [
+      "Anchors",
+      "Placement",
+      "Curing",
+      "Dry-out records"
+    ]
+  },
+  "systems": {
+    "eyebrow": "Installation methods",
+    "titleLines": [
+      {
+        "text": "HIGH-"
+      },
+      {
+        "text": "TEMPERATURE",
+        "end": true
+      },
+      {
+        "text": "LINING"
+      }
+    ],
+    "lead": "Fired heaters and furnaces, sulphur recovery equipment, waste heat boilers, stacks, ducts and incinerators.",
+    "button": {
+      "label": "Talk to an engineer",
+      "href": "#request"
+    },
+    "rows": [
+      {
+        "title": "Castable",
+        "illustration": "castable"
+      },
+      {
+        "title": "Gunning",
+        "illustration": "gunning"
+      },
+      {
+        "title": "Brick & shapes",
+        "illustration": "brick-shapes"
+      },
+      {
+        "title": "Ceramic fibre",
+        "illustration": "ceramic-fibre"
+      }
+    ]
+  }
+}

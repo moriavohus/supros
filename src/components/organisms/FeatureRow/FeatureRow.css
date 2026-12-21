@@ -1,0 +1,62 @@
+/* ===== O_FeatureRow ===== */
+/* Белая полоса (Figma 2816:36301): заголовок Title 28 Medium в колонке 1
+   с полем 30 сверху, карточки в колонках 2–4, крайняя дотянута до окна. */
+
+.O_FeatureRow {
+  background: var(--color-surface);
+  color: var(--color-ink);
+
+  h2 {
+    padding-block: var(--tile-pad);
+    padding-right: var(--tile-pad);
+  }
+
+  .M_FeatureList {
+    display: grid;
+    grid-column: 2 / 5;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .T_FeatureCard:last-child {
+    margin-right: calc(-1 * var(--grid-margin));
+    padding-right: var(--grid-margin);
+  }
+}
+
+
+@media (max-width: 1024px) {
+  /* заголовок над карточками */
+  .O_FeatureRow {
+    h2 {
+      grid-column: 1 / -1;
+      padding-block: var(--space-5) 0;
+    }
+
+    .M_FeatureList {
+      grid-column: 1 / -1;
+    }
+
+    .T_FeatureCard:first-child {
+      margin-left: calc(-1 * var(--grid-margin));
+      padding-left: var(--grid-margin);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  /* карточки в столбик */
+  .O_FeatureRow {
+    h2 {
+      padding-top: var(--space-6-25);
+    }
+
+    .M_FeatureList {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .T_FeatureCard:nth-child(n) {
+      margin-inline: calc(-1 * var(--grid-margin));
+      padding-inline: var(--grid-margin);
+    }
+  }
+}

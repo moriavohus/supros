@@ -1,0 +1,12 @@
+{#- T_TrustCard: светлая карточка первого экрана — текст и бегущая строка логотипов партнёров
+    (Figma «Bright card» 2816:35060). card: text, label, logos -#}
+{% from "molecules/Marquee/Marquee.njk" import Marquee %}
+{% macro TrustCard(card, class='') -%}
+<div class="T_TrustCard{% if class %} {{ class }}{% endif %}">
+  <p class="Subtitle mBody">{{ card.text }}</p>
+  <div class="M_TrustLogos">
+    <p class="Subtitle mBody">{{ card.label }}</p>
+    {{ Marquee({ logos: card.logos, variant: 'partners', itemClass: 'A_PartnerChip', label: card.listLabel, copies: 3 }) }}
+  </div>
+</div>
+{%- endmacro %}

@@ -1,0 +1,11 @@
+{#- O_ServiceIntro: «что это» (Figma 2816:35079) — слева метка на сером, справа абзацы. intro: label, paragraphs -#}
+{% macro ServiceIntro(intro) -%}
+<section class="O_ServiceIntro W_Grid">
+  <h2 class="M_ServiceIntroLabel Caps U_BleedStart">{{ intro.label }}</h2>
+  <div class="M_ServiceIntroText U_BleedEnd">
+    {% for paragraph in intro.paragraphs %}
+    <p class="Subtitle mBody">{{ paragraph }}</p>
+    {% endfor %}
+  </div>
+</section>
+{%- endmacro %}

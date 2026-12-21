@@ -1,0 +1,129 @@
+/* ===== O_Catalog ===== */
+/* Серая полоса (Figma 2816:37632): шапка — метка бирюзой, Title 40 и
+   подводка Note, поля 60 / 30; плитки 400 по четыре в ряд, крайние до
+   краёв окна; призыв занимает оставшиеся колонки последнего ряда. */
+
+.O_Catalog {
+  background: var(--color-surface-muted);
+  color: var(--color-ink);
+
+  .M_CatalogHead {
+    display: flex;
+    grid-column: 1 / -1;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding-block: var(--space-7-5) var(--space-5);
+
+    .Caps {
+      color: var(--color-accent-deep);
+    }
+
+    .Note {
+      color: var(--color-text-muted);
+    }
+  }
+
+  .M_CatalogList {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .T_CatalogCard:nth-child(4n + 1) {
+    margin-left: calc(-1 * var(--grid-margin));
+
+    .M_CatalogBody {
+      padding-left: var(--grid-margin);
+    }
+  }
+
+  .T_CatalogCard:nth-child(4n) {
+    margin-right: calc(-1 * var(--grid-margin));
+
+    .M_CatalogBody {
+      padding-right: var(--grid-margin);
+    }
+  }
+
+  /* призыв: бирюза, заголовок и подпись сверху, белая кнопка снизу */
+  .M_CatalogCta {
+    display: flex;
+    grid-column: span 3;
+    min-height: var(--height-block);
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--space-5);
+    margin-right: calc(-1 * var(--grid-margin));
+    padding: var(--tile-pad) var(--grid-margin) var(--tile-pad) var(--tile-pad);
+    border: var(--hairline) solid var(--color-surface);
+    background: var(--color-accent-strong);
+    color: var(--color-text-inverse);
+
+    div {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+    }
+
+    .Note {
+      color: var(--color-white-72);
+    }
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .O_Catalog {
+    .M_CatalogList {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .T_CatalogCard:nth-child(n) {
+      margin-inline: 0;
+
+      .M_CatalogBody {
+        padding-inline: var(--tile-pad);
+      }
+    }
+
+    .T_CatalogCard:nth-child(odd) {
+      margin-left: calc(-1 * var(--grid-margin));
+
+      .M_CatalogBody {
+        padding-left: var(--grid-margin);
+      }
+    }
+
+    .T_CatalogCard:nth-child(even) {
+      margin-right: calc(-1 * var(--grid-margin));
+
+      .M_CatalogBody {
+        padding-right: var(--grid-margin);
+      }
+    }
+
+    .M_CatalogCta {
+      grid-column: span 1;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .O_Catalog {
+    .M_CatalogHead {
+      padding-top: var(--space-6-25);
+    }
+
+    .T_CatalogCard:nth-child(n),
+    .M_CatalogCta {
+      min-height: var(--height-scope);
+    }
+
+    .M_CatalogCta {
+      grid-column: 1 / -1;
+      margin-left: calc(-1 * var(--grid-margin));
+      padding-left: var(--grid-margin);
+    }
+  }
+}

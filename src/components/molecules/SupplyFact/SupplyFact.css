@@ -1,0 +1,35 @@
+/* ===== T_SupplyFact / T_Products ===== */
+/* Плитки Materials Supply без скруглений. Стеклянная — серо-бирюзовая на
+   30% с размытием 40 (Figma 1Zd6…:163:805): значение сверху, подпись снизу,
+   у партнёров между ними бегущая строка логотипов. Акцентная — яркая
+   бирюза со стопкой продуктов. */
+
+/* в макете содержимое разнесено по высоте без промежутков — шаг минимальный,
+   иначе значение, лента и подпись не помещаются в плитку */
+.T_SupplyFact {
+  gap: var(--space-1);
+  height: var(--height-fact);
+  background: var(--color-glass-supply);
+  color: var(--color-text-inverse);
+  backdrop-filter: blur(var(--blur-xl));
+}
+
+
+@media (max-width: 768px) {
+  /* плитка с цифрой — строкой: значение и подпись рядом по нижнему краю,
+     лента логотипов партнёров — под ними на всю ширину плитки */
+  .T_SupplyFact {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: end;
+    gap: var(--space-2-5) var(--space-1);
+    height: auto;
+    overflow: hidden;
+    padding-inline: var(--grid-margin);
+
+    .W_Marquee {
+      grid-row: 2;
+      grid-column: 1 / -1;
+    }
+  }
+}

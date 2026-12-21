@@ -1,0 +1,63 @@
+{
+  "title": "TCO FGP Project — SUPROS",
+  "description": "TCO FGP Project: material take-off, material selection and material supply by SUPROS.",
+  "path": "/project-tco-fgp.html",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "head": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Projects",
+        "href": "/projects.html"
+      },
+      {
+        "label": "TCO FGP Project"
+      }
+    ],
+    "title": "TCO FGP Project"
+  },
+  "project": {
+    "contributionLabel": "What SUPROS contributed",
+    "contribution": [
+      "Material Take-off. Quantities prepared using project isometrics.",
+      "Material Selection. Specification-based selection and approval support.",
+      "Material Supply. Procurement aligned to approved project requirements."
+    ],
+    "facts": [
+      {
+        "label": "Client",
+        "value": "Denholm Zholdas"
+      },
+      {
+        "label": "Disciplines",
+        "value": "Engineering · Materials Supply"
+      },
+      {
+        "label": "Status",
+        "value": "Pending client approval"
+      }
+    ],
+    "image": {
+      "src": "/src/images/pages/projects-grid.jpg",
+      "alt": "Insulated process piping with aluminium cladding",
+      "width": 1376,
+      "height": 768
+    }
+  },
+  "contact": {
+    "title": "Need a reference for a tender?",
+    "lead": "We share case details on request.",
+    "request": {
+      "label": "Request",
+      "placeholder": "Facility, scope, deadline"
+    },
+    "submit": "Request references"
+  }
+}

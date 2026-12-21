@@ -388,6 +388,20 @@
     }
   }
 
+  /* ----- O_Chain: шапка, под ней шаги столбиком ----- */
+  .O_Chain .M_ChainHead {
+    padding-block: var(--space-6-25) var(--tile-pad);
+  }
+
+  .O_Chain .M_ChainSteps {
+    grid-template-columns: 1fr;
+  }
+
+  .T_ChainStep {
+    min-height: 0;
+    gap: var(--space-5);
+  }
+
   /* ----- O_Training (Figma 1Zd6…:23:823): в одну колонку — шапка, текст
      со ссылкой во всю ширину, ниже полоса чертежа ----- */
   .O_Training {

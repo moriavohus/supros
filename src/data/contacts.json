@@ -1,0 +1,31 @@
+{
+  "title": "Contact Us — SUPROS",
+  "description": "Contact SUPROS in Atyrau: sales department, general inquiries, business development and partnerships, office at Atyrau Plaza.",
+  "path": "/contacts.html",
+  "scripts": ["reveal", "nav", "footer"],
+  "head": {
+    "breadcrumbs": [
+      { "label": "Home", "href": "/" },
+      { "label": "Contact" }
+    ],
+    "title": "Contact us",
+    "lead": "Tell us about your project. Our team will help you identify the right engineering solution, estimate material quantities or prepare a supply proposal."
+  },
+  "departments": [
+    { "title": "Sales department", "tone": "soft", "lines": [ { "text": "+7 701 054 07 18", "href": "tel:+77010540718" }, { "text": "sales@supros.kz", "href": "mailto:sales@supros.kz" } ] },
+    { "title": "General inquiries", "tone": "accent", "lines": [ { "text": "+7 775 393 93 25", "href": "tel:+77753939325" }, { "text": "info@supros.kz", "href": "mailto:info@supros.kz" } ] },
+    { "title": "Business development & partnerships", "tone": "soft", "lines": [ { "text": "+7 777 611 85 96", "href": "tel:+77776118596" }, { "text": "bd@supros.kz", "href": "mailto:bd@supros.kz" } ] },
+    { "title": "Office", "tone": "accent", "lines": [ { "text": "Atyrau Plaza Business Center, 17B K. Office 511 Satpayev Avenue, Atyrau, Kazakhstan" } ] }
+  ],
+  "map": {
+    "place": "SUPROS office",
+    "address": "Atyrau Plaza, office 511",
+    "action": { "label": "Open in maps", "href": "https://www.google.com/maps/search/?api=1&query=Atyrau+Plaza+17B+Satpayev+Avenue+Atyrau" }
+  },
+  "contact": {
+    "title": "Tell us about your project",
+    "lead": "Request type: engineering services, materials supply, fabrication, trainings or partnership.",
+    "request": { "label": "Message", "placeholder": "Facility, scope, deadline" },
+    "submit": "Send request"
+  }
+}

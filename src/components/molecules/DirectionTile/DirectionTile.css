@@ -1,0 +1,106 @@
+/* ===== T_DirectionTile ===== */
+/* Плитка 560 (Figma 2671:15449): фото 300, под ним панель с полями
+   24 / 60 / 30 / 30 — номер Note, заголовок Title 28 и текст Body через
+   12, внизу ссылка со стрелкой. Тон панели: тёмная бирюза, бледная
+   бирюза (текст тёмный, подложка стрелки белая), бирюза. */
+
+.T_DirectionTile {
+  display: flex;
+  min-height: var(--height-direction);
+  background: var(--dir-bg);
+  color: var(--dir-fg);
+  transition: background var(--transition-base);
+}
+
+.M_DirectionBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  color: inherit;
+}
+
+.M_DirectionPhoto {
+  width: 100%;
+  height: var(--height-direction-photo);
+  object-fit: cover;
+}
+
+.M_DirectionPanel {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: var(--space-3) var(--grid-margin) var(--tile-pad) var(--tile-pad);
+}
+
+.M_DirectionCopy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+
+  .Note,
+  .Body {
+    color: var(--dir-muted);
+  }
+}
+
+.T_DirectionTile--dark {
+  --dir-bg: var(--color-accent-dark);
+  --dir-fg: var(--color-text-inverse);
+  --dir-muted: var(--color-white-72);
+}
+
+.T_DirectionTile--strong {
+  --dir-bg: var(--color-accent-strong);
+  --dir-fg: var(--color-text-inverse);
+  --dir-muted: var(--color-white-72);
+}
+
+.T_DirectionTile--soft {
+  --dir-bg: var(--color-accent-soft);
+  --dir-fg: var(--color-accent-dark);
+  --dir-muted: var(--color-accent-dark);
+  --line-color: var(--color-ink-30);
+
+  .A_LinkLine {
+    color: var(--color-text-deep);
+  }
+
+  /* подложка стрелки на бледной плитке — белая (Web/Link arrow On soft) */
+  .A_IconPad {
+    background: var(--color-surface);
+  }
+}
+
+/* стрелка 32 в подложке 44 (Figma Web/Link arrow 2490:6655) */
+.T_DirectionTile .A_IconPad {
+  display: grid;
+  width: var(--size-icon-l);
+  height: var(--size-icon-l);
+  place-items: center;
+  background: var(--color-white-10);
+  border-radius: var(--radius-s);
+}
+
+/* под курсором полоска ссылки набирает цвет, фото чуть приближается */
+.T_DirectionTile:has(a:hover, a:focus-visible) {
+  .A_LinkLine::after {
+    background: currentcolor;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .T_DirectionTile {
+    min-height: 0;
+  }
+
+  .M_DirectionPhoto {
+    height: var(--height-social-photo);
+  }
+
+  .M_DirectionPanel {
+    gap: var(--space-5);
+    padding-inline: var(--grid-margin);
+  }
+}

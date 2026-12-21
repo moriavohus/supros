@@ -1,0 +1,6 @@
+{#- M_ContactChip: строка контакта на серой плашке (Figma 2734:3845). line: text, href -#}
+{% macro ContactChip(line) -%}
+<li class="M_ContactChip Body Body--l">
+  {% if line.href %}<a href="{{ line.href }}">{{ line.text }}</a>{% else %}{{ line.text }}{% endif %}
+</li>
+{%- endmacro %}

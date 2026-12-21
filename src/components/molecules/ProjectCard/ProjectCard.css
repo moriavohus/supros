@@ -1,0 +1,22 @@
+/* ===== A_Fact ===== */
+/* Пара «метка → значение» в кейсах. */
+
+.A_Fact {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-half);
+
+  dt {
+    color: var(--color-text-muted);
+  }
+}
+
+
+/* ===== T_Project ===== */
+
+.T_Project {
+  justify-content: flex-start;
+  gap: var(--space-4);
+  background: var(--color-surface);
+  color: var(--color-text);
+}

@@ -1,0 +1,10 @@
+{% extends "layouts/Base/Base.njk" %}
+{% from "organisms/PageHead/PageHead.njk" import PageHead %}
+{% from "organisms/CaseSplit/CaseSplit.njk" import CaseSplit %}
+{% from "organisms/ContactSection/ContactSection.njk" import ContactSection %}
+
+{% block content %}
+{{ PageHead(page.head) }}
+{{ CaseSplit(page.project) }}
+{{ ContactSection(site.contactSection, page.contact) }}
+{% endblock %}

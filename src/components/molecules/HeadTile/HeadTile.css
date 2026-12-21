@@ -1,0 +1,57 @@
+/* ===== M_HeadTile ===== */
+/* Поля 30, у края окна 60 (Figma 2665:15623): заголовок Title 40 и серая
+   подводка через 16; кнопка, если есть, прижата к низу. */
+
+.M_HeadTile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding: var(--tile-pad);
+  background: var(--color-surface);
+  color: var(--color-ink);
+
+  .M_HeadTileText {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .Body,
+  .Note {
+    color: var(--color-text-muted);
+  }
+}
+
+/* шапка раздела Display 64 цветом accent-deep, подводка тёмная внизу (Figma 2816:36726) */
+.M_HeadTile--display {
+  min-height: var(--height-value);
+
+  .M_HeadTileText {
+    flex: 1;
+    justify-content: space-between;
+  }
+
+  h2 {
+    color: var(--color-accent-deep);
+  }
+
+  .Body {
+    color: var(--color-ink);
+  }
+}
+
+/* «About» на Company — заголовок цветом accent-strong (Figma 2816:36712) */
+.M_HeadTile--strong h2 {
+  color: var(--color-accent-strong);
+}
+
+
+@media (max-width: 1024px) {
+  /* в столбик высота шапки — по содержимому */
+  .M_HeadTile--display {
+    min-height: 0;
+    gap: var(--space-5);
+  }
+}

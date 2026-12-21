@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="137" height="120" viewBox="0 0 137 120" fill="none" overflow="visible" aria-hidden="true" focusable="false"><defs><clipPath id="ill-fabrication-1"><rect x="10" y="72" width="120" height="10" rx="5" />
+</clipPath></defs><path d="M20 74C20 67.4339 21.2933 60.9321 23.806 54.8658C26.3188 48.7995 30.0017 43.2876 34.6447 38.6447C39.2876 34.0017 44.7996 30.3188 50.8658 27.806C56.9321 25.2933 63.4339 24 70 24C76.5661 24 83.0679 25.2933 89.1342 27.806C95.2005 30.3188 100.712 34.0017 105.355 38.6447C109.998 43.2876 113.681 48.7996 116.194 54.8658C118.707 60.9321 120 67.4339 120 74L70 74L20 74Z" fill="var(--ill-shape)" />
+<g>
+<rect x="10" y="72" width="120" height="10" rx="5" fill="var(--ill-shape)" />
+<g clip-path="url(#ill-fabrication-1)"><rect x="10" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="13" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="16" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="19" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="22" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="25" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="28" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="31" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="34" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="37" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="40" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="43" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="46" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="49" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="52" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="55" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="58" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="61" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="64" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="67" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="70" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="73" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="76" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="79" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="82" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="85" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="88" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="91" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="94" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="97" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="100" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="103" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="106" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="109" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="112" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="115" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="118" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="121" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="124" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+<rect x="127" y="72" width="1" height="10" fill="var(--ill-hatch)" />
+</g></g>
+<rect x="69" y="26" width="2" height="46" fill="var(--ill-arc)" />
+<circle cx="70" cy="53" r="3" fill="var(--ill-dot)" />
+</svg>

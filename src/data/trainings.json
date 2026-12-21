@@ -1,0 +1,47 @@
+{
+  "title": "Trainings — SUPROS",
+  "description": "Industrial thermal insulation training for industry professionals and technical university students.",
+  "path": "/trainings.html",
+  "scripts": ["reveal", "nav", "footer"],
+  "hero": {
+    "breadcrumbs": [
+      { "label": "Home", "href": "/" },
+      { "label": "About", "href": "/about.html" },
+      { "label": "Trainings" }
+    ],
+    "title": "Trainings",
+    "lead": "Industrial thermal insulation training for industry professionals and technical university students.",
+    "background": { "src": "/src/images/pages/trainings-hero.jpg", "alt": "", "width": 1920, "height": 1280 },
+    "aside": {
+      "image": { "src": "/src/images/pages/trainings-photo.jpg", "alt": "SUPROS engineer in a hard hat and safety vest in the Atyrau workshop", "width": 1440, "height": 960 },
+      "stats": [
+        { "value": "2", "caption": "Formats: companies and universities", "tone": "muted" },
+        { "value": "NIA", "caption": "Only member in Kazakhstan", "tone": "dark" }
+      ]
+    }
+  },
+  "intro": {
+    "title": "What we teach",
+    "lead": "Two formats — for operating companies and contractors, \nand for technical universities.",
+    "paragraphs": [
+      "SUPROS trains industry professionals and technical university students in industrial thermal insulation — from thermal calculations and material selection to system design and installation."
+    ]
+  },
+  "audience": {
+    "head": {
+      "title": "Who we train",
+      "lead": "Two formats — for operating companies and contractors, \nand for technical universities."
+    },
+    "rows": [
+      "Industry professionals — engineers, supervisors and installers of operating companies and contractors.",
+      "Technical university students — practical courses together with universities and student engineering teams."
+    ]
+  },
+  "statement": "As Kazakhstan’s only member of the National Insulation Association (NIA), we bring international best practices to local industry.",
+  "contact": {
+    "title": "Plan a training for your team or university",
+    "lead": "Number of participants, topics, preferred dates.",
+    "request": { "label": "Group", "placeholder": "Number of participants, topics, preferred dates" },
+    "submit": "Request a training"
+  }
+}

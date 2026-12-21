@@ -1,0 +1,102 @@
+/* ===== A_Icon ===== */
+/* Иконка — svg из макета маской, красится текущим цветом текста. Подложку
+   на 10% svg несёт сам (прямоугольник с прозрачностью), поэтому один файл
+   работает на любой заливке. Модификатор задаёт файл и размер; у
+   неквадратной иконки — ещё пропорцию --icon-ratio. */
+
+.A_Icon {
+  flex: none;
+  width: calc(var(--icon-size) * var(--icon-ratio, 1));
+  height: var(--icon-size);
+  background: currentcolor;
+  mask: var(--icon) no-repeat center / contain;
+  transition: transform var(--transition-fast);
+}
+
+.A_Icon--plus {
+  --icon: url('/src/images/icons/plus.svg');
+  --icon-size: var(--size-icon-s);
+}
+
+.A_Icon--diagonal-s {
+  --icon: url('/src/images/icons/arrow-diagonal-s.svg');
+  --icon-size: var(--size-icon-xs);
+}
+
+.A_Icon--diagonal-l {
+  --icon: url('/src/images/icons/arrow-diagonal-l.svg');
+  --icon-size: var(--size-icon-l);
+}
+
+/* та же стрелка без подложки — подложку даёт A_IconPad */
+.A_Icon--diagonal-glyph {
+  --icon: url('/src/images/icons/arrow-diagonal-glyph.svg');
+  --icon-size: var(--size-icon-xs);
+}
+
+.A_Icon--check {
+  --icon: url('/src/images/icons/check.svg');
+  --icon-size: var(--size-icon-xxs);
+}
+
+.A_Icon--chevron-right {
+  --icon: url('/src/images/icons/chevron-right.svg');
+  --icon-size: var(--size-icon-xxs);
+}
+
+.A_Icon--download {
+  --icon: url('/src/images/icons/download.svg');
+  --icon-size: var(--size-icon-glyph);
+}
+
+/* Рисунки плашек услуг (Figma 1Zd6…:1:2320): линейная графика из макета,
+   прозрачный PNG маской — линии берут цвет текста плашки, поэтому на тёмной
+   плашке светлые, на бледной тёмные, как в макете. 125 × 112. */
+.A_Icon--thermal,
+.A_Icon--audit,
+.A_Icon--mto {
+  --icon-size: var(--size-service-icon);
+  --icon-ratio: calc(125 / 112);
+}
+
+.A_Icon--thermal {
+  --icon: url('/src/images/services/thermal.png');
+}
+
+.A_Icon--audit {
+  --icon: url('/src/images/services/audit.png');
+}
+
+.A_Icon--mto {
+  --icon: url('/src/images/services/mto.png');
+}
+
+/* иконки шагов How we work (Figma Deck v2/Icon/*): линии 2px, 34 × 34 */
+.A_Icon--chain-list,
+.A_Icon--chain-search,
+.A_Icon--chain-truck {
+  --icon-size: var(--size-icon-chain);
+}
+
+.A_Icon--chain-list {
+  --icon: url('/src/images/icons/chain-list.svg');
+}
+
+.A_Icon--chain-search {
+  --icon: url('/src/images/icons/chain-search.svg');
+}
+
+.A_Icon--chain-truck {
+  --icon: url('/src/images/icons/chain-truck.svg');
+}
+
+/* раздел меню и колонка футера на телефоне: плюс и минус в одинаковом
+   квадрате 32; пока раздел сворачивается (data-closing), уже показан плюс */
+.A_Icon--menu-toggle {
+  --icon: url('/src/images/icons/plus-box.svg');
+  --icon-size: var(--size-icon-xs);
+
+  [open]:not([data-closing]) > summary > & {
+    --icon: url('/src/images/icons/minus-box.svg');
+  }
+}

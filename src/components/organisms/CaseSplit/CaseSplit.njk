@@ -1,0 +1,26 @@
+{#- O_CaseSplit: кейс (Figma «Case split» 2816:36546) — слева вклад SUPROS и факты, справа фото.
+    project: contributionLabel, contribution [строки], facts [{label, value}], image -#}
+{% from "molecules/SpecRow/SpecRow.njk" import SpecRow %}
+{% from "atoms/Image/Image.njk" import Image %}
+{% macro CaseSplit(project) -%}
+<section class="O_CaseSplit W_Grid">
+  <div class="M_CaseText U_BleedStart">
+    <div class="M_CaseContribution">
+      <h2 class="Caps">{{ project.contributionLabel }}</h2>
+      <div class="Subtitle mBody">
+        {% for line in project.contribution %}
+        <p>{{ line }}</p>
+        {% endfor %}
+      </div>
+    </div>
+    <dl class="M_CaseFacts">
+      {% for fact in project.facts %}
+      {{ SpecRow(fact) }}
+      {% endfor %}
+    </dl>
+  </div>
+  <div class="M_CasePhoto U_ExtendEnd">
+    {{ Image(project.image, { priority: true }) }}
+  </div>
+</section>
+{%- endmacro %}

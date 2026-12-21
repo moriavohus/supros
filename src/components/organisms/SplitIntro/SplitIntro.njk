@@ -1,0 +1,15 @@
+{#- O_SplitIntro: вводка в две половины (Figma «What we teach» 2816:36502) — слева заголовок Title 40
+    и серая подводка, справа текст Subtitle 20. intro: title, lead, paragraphs -#}
+{% macro SplitIntro(intro) -%}
+<section class="O_SplitIntro W_Grid">
+  <div class="M_SplitIntroHead U_BleedStart">
+    <h2 class="Title Title--xl Title--tight mHeading">{{ intro.title }}</h2>
+    {% if intro.lead %}<p class="Body Body--l">{{ intro.lead | nl2br }}</p>{% endif %}
+  </div>
+  <div class="M_SplitIntroText U_BleedEnd">
+    {% for paragraph in intro.paragraphs %}
+    <p class="Subtitle mBody">{{ paragraph }}</p>
+    {% endfor %}
+  </div>
+</section>
+{%- endmacro %}

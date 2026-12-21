@@ -1,0 +1,171 @@
+{
+  "title": "Industrial Insulation — SUPROS",
+  "description": "Thermal and acoustic protection for piping, vessels and equipment: hot, cold and acoustic insulation systems and removable solutions.",
+  "path": "/industrial-insulation.html",
+  "slug": "industrial-insulation",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "hero": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services.html"
+      },
+      {
+        "label": "Industrial insulation"
+      }
+    ],
+    "title": "Industrial insulation",
+    "chipsLabel": "Scope",
+    "chips": [
+      "Hot insulation",
+      "Cold insulation",
+      "Acoustic systems",
+      "Removable solutions"
+    ],
+    "facts": [
+      {
+        "value": "NIA",
+        "caption": "Only member in Kazakhstan"
+      },
+      {
+        "value": "500+",
+        "caption": "Completed projects"
+      },
+      {
+        "value": "826 m²",
+        "caption": "Own warehouse in Atyrau"
+      }
+    ],
+    "image": {
+      "src": "/src/images/services/insulation-plant.jpg",
+      "alt": "Insulated process piping at an industrial plant",
+      "width": 1440,
+      "height": 667
+    },
+    "promo": {
+      "text": "Thermal and acoustic protection for piping, vessels and equipment.",
+      "link": {
+        "label": "Request a proposal",
+        "href": "#request"
+      }
+    },
+    "trust": {
+      "text": "Same values. The same SUPROS. Additional capabilities in the field.",
+      "label": "Trusted by:",
+      "listLabel": "Manufacturing partners",
+      "logos": [
+        {
+          "src": "/src/images/supply/rockwool.png",
+          "alt": "ROCKWOOL",
+          "width": 80,
+          "height": 15
+        },
+        {
+          "src": "/src/images/supply/paroc.png",
+          "alt": "PAROC",
+          "width": 80,
+          "height": 16
+        },
+        {
+          "src": "/src/images/supply/saint-gobain.png",
+          "alt": "Saint-Gobain",
+          "width": 59,
+          "height": 25
+        },
+        {
+          "src": "/src/images/supply/foamglas.png",
+          "alt": "FOAMGLAS",
+          "width": 80,
+          "height": 11
+        }
+      ]
+    }
+  },
+  "intro": {
+    "label": "WHAT IS INDUSTRIAL INSULATION BY SUPROS",
+    "paragraphs": [
+      "Industrial insulation is like a “heat blanket” for factories, plants, and facilities. It involves wrapping or coating equipment—such as pipes, tanks, boilers, ovens, or even walls—with specialized materials that control heat flow. In simple terms, it keeps hot things hot, cold things cold, and prevents unwanted heat loss or gain.",
+      "This simple idea delivers powerful results. Insulating equipment reduces energy waste, lowers operating costs, and protects workers by keeping surfaces cooler and safer to touch. It also helps machinery run more reliably and extends its lifespan. Industrial insulation materials are designed to handle extreme conditions—whether very high or low temperatures, moisture, or chemicals—making them essential in industrial environments. For example, a steam pipe at a power plant might be wrapped in mineral wool or foam, much like putting on a warm coat, to trap heat, save money, and prevent dangerous surface temperatures.",
+      "At Northern Insulation AK, we specialize in protecting facilities across Alaska with high-performance industrial insulation. In a region where harsh weather and high energy costs are everyday challenges, insulation isn’t optional—it’s essential. By choosing the right insulation, businesses ensure their operations stay efficient, safe, and cost-effective."
+    ]
+  },
+  "scope": {
+    "title": "Scope of work",
+    "items": [
+      "Insulation audit",
+      "Thermal calculations",
+      "Material take-off (MTO)",
+      "CUI risk mitigation",
+      "Metal jacketing",
+      "Project-specific fittings"
+    ]
+  },
+  "systems": {
+    "eyebrow": "Types of industrial insulation",
+    "titleLines": [
+      {
+        "text": "HOT, COLD"
+      },
+      {
+        "text": "AND ACOUSTIC",
+        "end": true
+      },
+      {
+        "text": "SYSTEMS"
+      }
+    ],
+    "lead": "Each system is selected for the operating temperature, the environment and access for maintenance — plus metal jacketing, CUI risk mitigation and project-specific fittings.",
+    "button": {
+      "label": "Talk to an engineer",
+      "href": "#request"
+    },
+    "rows": [
+      {
+        "title": "Hot insulation",
+        "illustration": "hot-insulation",
+        "text": "Heat conservation, temperature control and personnel protection.",
+        "bullets": [
+          "Heat conservation",
+          "Temperature control",
+          "Personnel protection"
+        ]
+      },
+      {
+        "title": "Cold insulation",
+        "illustration": "cold-insulation",
+        "text": "Condensation control and continuous vapour barriers.",
+        "bullets": [
+          "Condensation control",
+          "Continuous vapour barriers"
+        ]
+      },
+      {
+        "title": "Acoustic systems",
+        "illustration": "acoustic-systems",
+        "text": "Noise control on process piping and equipment.",
+        "bullets": [
+          "Process piping",
+          "Equipment"
+        ]
+      },
+      {
+        "title": "Removable solutions",
+        "illustration": "removable-solutions",
+        "text": "Access-oriented jackets for valves, flanges and instruments.",
+        "bullets": [
+          "Valves",
+          "Flanges",
+          "Instruments"
+        ]
+      }
+    ]
+  }
+}

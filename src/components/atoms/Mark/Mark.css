@@ -1,0 +1,10 @@
+/* ===== A_Mark ===== */
+/* Монограмма маской, цвет surface-soft, квадрат по ширине места. */
+
+.A_Mark {
+  display: block;
+  width: 100%;
+  aspect-ratio: 475.7 / 474.3;
+  background: var(--color-surface-soft);
+  mask: url('/src/images/logos/monogram.svg') no-repeat center / contain;
+}

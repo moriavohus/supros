@@ -1,0 +1,12 @@
+{% extends "layouts/Base/Base.njk" %}
+{% from "organisms/PageHead/PageHead.njk" import PageHead %}
+{% from "organisms/DeptCards/DeptCards.njk" import DeptCards %}
+{% from "organisms/MapBlock/MapBlock.njk" import MapBlock %}
+{% from "organisms/ContactSection/ContactSection.njk" import ContactSection %}
+
+{% block content %}
+{{ PageHead(page.head) }}
+{{ DeptCards(page.departments) }}
+{{ MapBlock(page.map) }}
+{{ ContactSection(site.contactSection, page.contact) }}
+{% endblock %}

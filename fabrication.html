@@ -1,0 +1,18 @@
+{% extends "layouts/Base/Base.njk" %}
+{% from "organisms/PageHero/PageHero.njk" import PageHero %}
+{% from "organisms/StatBand/StatBand.njk" import StatBand %}
+{% from "organisms/FeatureRow/FeatureRow.njk" import FeatureRow %}
+{% from "organisms/PhotoPair/PhotoPair.njk" import PhotoPair %}
+{% from "organisms/CaseExample/CaseExample.njk" import CaseExample %}
+{% from "organisms/ContactSection/ContactSection.njk" import ContactSection %}
+{% from "organisms/AllServices/AllServices.njk" import AllServices %}
+
+{% block content %}
+{{ PageHero(page.hero) }}
+{{ StatBand(page.facts) }}
+{{ FeatureRow(page.capabilities) }}
+{{ PhotoPair(page.photos) }}
+{{ CaseExample(page.example) }}
+{{ ContactSection(site.contactSection, page.contact) }}
+{{ AllServices(site.serviceIndex, site.services, page.slug) }}
+{% endblock %}

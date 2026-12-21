@@ -1,0 +1,20 @@
+{#- O_Footer: разделы сайта — тот же M_MenuSections, что в шапке: на десктопе
+    колонками, уже 1280 — аккордеоном (footer.js). Ниже логотип-подложка,
+    файлы, политика и копирайт. -#}
+{% from "molecules/MenuSections/MenuSections.njk" import MenuSections %}
+{% macro Footer(site) -%}
+<footer class="O_Footer">
+  {{ MenuSections(site.nav, 'footer', 'Footer navigation') }}
+
+  <span class="A_FooterMark" aria-hidden="true"></span>
+
+  <div class="M_FooterBottom">
+    <ul class="M_FooterLinks">
+      {% for link in site.footer.links %}
+      <li><a class="Note mBody" href="{{ link.href }}"{% if link.download %} download{% endif %}>{{ link.label }}</a></li>
+      {% endfor %}
+    </ul>
+    <p class="A_Copyright Note Inter mBody">{{ site.footer.copyright }}</p>
+  </div>
+</footer>
+{%- endmacro %}

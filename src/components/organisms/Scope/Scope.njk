@@ -1,0 +1,13 @@
+{#- O_Scope: объём работ (Figma 2816:35088) — заголовок в первой колонке, пункты по три в ряд. scope: title, items,
+    variant (values — ценности Careers 2816:37192: поля 30 сверху и снизу, полоска над подписью) -#}
+{% from "molecules/ScopeCard/ScopeCard.njk" import ScopeCard %}
+{% macro Scope(scope) -%}
+<section class="O_Scope W_Grid{% if scope.variant %} O_Scope--{{ scope.variant }}{% endif %}">
+  <h2 class="Title Title--l Title--medium mHeading">{{ scope.title }}</h2>
+  <ol class="M_ScopeList">
+    {% for item in scope.items %}
+    {{ ScopeCard(item, loop.index, 'rule' if scope.variant == 'values' else '') }}
+    {% endfor %}
+  </ol>
+</section>
+{%- endmacro %}

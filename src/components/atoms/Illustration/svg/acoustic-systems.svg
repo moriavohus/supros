@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" fill="none" overflow="visible" aria-hidden="true" focusable="false"><defs><clipPath id="ill-acoustic-systems-1"><rect x="6" y="50" width="84" height="40" rx="20" />
+</clipPath></defs><g>
+<rect x="6" y="50" width="84" height="40" rx="20" fill="var(--ill-shape)" />
+<g clip-path="url(#ill-acoustic-systems-1)"><rect x="14" y="50" width="1" height="40" fill="var(--ill-hatch)" />
+<rect x="18" y="50" width="1" height="40" fill="var(--ill-hatch)" />
+<rect x="22" y="50" width="1" height="40" fill="var(--ill-hatch)" />
+<rect x="26" y="50" width="1" height="40" fill="var(--ill-hatch)" />
+<rect x="30" y="50" width="1" height="40" fill="var(--ill-hatch)" />
+<rect x="34" y="50" width="1" height="40" fill="var(--ill-hatch)" />
+<rect x="38" y="50" width="1" height="40" fill="var(--ill-hatch)" />
+<rect x="42" y="50" width="1" height="40" fill="var(--ill-hatch)" />
+<rect x="46" y="50" width="1" height="40" fill="var(--ill-hatch)" />
+<rect x="50" y="50" width="1" height="40" fill="var(--ill-hatch)" />
+</g></g>
+<path d="M119.284 47.0187C122.639 49.8345 125.338 53.3512 127.189 57.3215C129.041 61.2917 130 65.6193 130 70C130 74.3807 129.041 78.7083 127.189 82.6785C125.338 86.6488 122.639 90.1655 119.284 92.9813L118.319 91.8323C121.507 89.1572 124.071 85.8164 125.83 82.0446C127.589 78.2729 128.5 74.1617 128.5 70C128.5 65.8383 127.589 61.7271 125.83 57.9554C124.071 54.1836 121.507 50.8428 118.319 48.1677L119.284 47.0187Z" fill="var(--ill-arc)" />
+<path d="M137.113 38.8873C141.198 42.9731 144.439 47.8236 146.651 53.1619C148.862 58.5003 150 64.2218 150 70C150 75.7782 148.862 81.4997 146.651 86.8381C144.439 92.1764 141.198 97.0269 137.113 101.113L136.052 100.052C139.999 96.1056 143.129 91.4204 145.265 86.264C147.401 81.1077 148.5 75.5812 148.5 70C148.5 64.4188 147.401 58.8923 145.265 53.736C143.129 48.5796 139.999 43.8945 136.052 39.948L137.113 38.8873Z" fill="var(--ill-arc)" />
+<path d="M156.431 32.7183C165.196 43.1641 170 56.364 170 70C170 83.636 165.196 96.8359 156.431 107.282L155.665 106.639C164.278 96.3732 169 83.4008 169 70C169 56.5992 164.278 43.6268 155.665 33.3611L156.431 32.7183Z" fill="var(--ill-hatch)" />
+<circle cx="85" cy="70" r="3" fill="var(--ill-dot)" />
+</svg>

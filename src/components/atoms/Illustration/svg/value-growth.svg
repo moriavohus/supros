@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none" overflow="visible" aria-hidden="true" focusable="false"><defs><clipPath id="ill-value-growth-1"><rect x="42" y="58" width="20" height="48" rx="2" />
+</clipPath><clipPath id="ill-value-growth-2"><rect x="98" y="24" width="10" height="82" rx="2" />
+</clipPath></defs><g>
+<rect x="14" y="74" width="20" height="32" rx="2" fill="var(--ill-shape)" />
+</g>
+<g>
+<rect x="42" y="58" width="20" height="48" rx="2" fill="var(--ill-shape)" />
+<g clip-path="url(#ill-value-growth-1)"><rect x="42" y="60" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="63" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="66" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="69" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="72" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="75" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="78" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="81" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="84" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="87" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="90" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="93" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="96" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="99" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="102" width="20" height="1" fill="var(--ill-hatch)" />
+<rect x="42" y="105" width="20" height="1" fill="var(--ill-hatch)" />
+</g></g>
+<g>
+<rect x="70" y="42" width="20" height="64" rx="2" fill="var(--ill-shape)" />
+</g>
+<g>
+<rect x="98" y="24" width="10" height="82" rx="2" fill="var(--ill-shape)" />
+<g clip-path="url(#ill-value-growth-2)"><rect x="98" y="26" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="29" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="32" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="35" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="38" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="41" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="44" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="47" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="50" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="53" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="56" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="59" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="62" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="65" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="68" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="71" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="74" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="77" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="80" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="83" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="86" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="89" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="92" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="95" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="98" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="101" width="10" height="1" fill="var(--ill-hatch)" />
+<rect x="98" y="104" width="10" height="1" fill="var(--ill-hatch)" />
+</g></g>
+<path d="M11.136 44.215C13.733 37.0796 17.8612 30.5997 23.2304 25.2304C28.5997 19.8612 35.0796 15.733 42.215 13.136C49.3503 10.5389 56.9678 9.53608 64.5321 10.1979C72.0964 10.8597 79.4241 13.1701 86 16.9667L85.25 18.2657C78.8638 14.5786 71.7475 12.3349 64.4014 11.6922C57.0552 11.0495 49.6575 12.0234 42.728 14.5455C35.7985 17.0676 29.5055 21.0768 24.2911 26.2911C19.0768 31.5055 15.0676 37.7985 12.5455 44.728L11.136 44.215Z" fill="var(--ill-arc)" />
+<circle cx="103" cy="17" r="3" fill="var(--ill-dot)" />
+</svg>

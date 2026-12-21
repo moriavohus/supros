@@ -1,0 +1,16 @@
+<svg width="1440" height="480" viewBox="0 0 1440 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Streets (placeholder)" clip-path="url(#clip0_0_18)">
+<path id="Vector" d="M0 360C300 330 520 400 760 300C1000 200 1180 160 1440 210" stroke-width="10" stroke="white"/>
+<path id="Vector_2" d="M380 0L460 480" stroke-width="10" stroke="white"/>
+<path id="Vector_3" d="M980 0L900 480" stroke-width="10" stroke="white"/>
+<path id="Vector_4" d="M0 120L1440 90" stroke-width="6" stroke="white"/>
+<path id="Vector_5" d="M640 0L700 480" stroke-width="4" stroke="white"/>
+<path id="Vector_6" d="M1180 0L1240 480" stroke-width="4" stroke="white"/>
+<path id="Vector_7" d="M0 250L1440 270" stroke-width="4" stroke="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_18">
+<rect width="1440" height="480" fill="white"/>
+</clipPath>
+</defs>
+</svg>

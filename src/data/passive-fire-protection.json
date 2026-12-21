@@ -1,0 +1,146 @@
+{
+  "title": "Passive Fire Protection — SUPROS",
+  "description": "Protection of critical steel and equipment against specified fire scenarios.",
+  "path": "/passive-fire-protection.html",
+  "slug": "passive-fire-protection",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "hero": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services.html"
+      },
+      {
+        "label": "Passive fire protection"
+      }
+    ],
+    "title": "Passive fire protection",
+    "chipsLabel": "Scope",
+    "chips": [
+      "Epoxy intumescent",
+      "Cementitious fireproofing",
+      "Fire-rated enclosures"
+    ],
+    "facts": [
+      {
+        "value": "NIA",
+        "caption": "Only member in Kazakhstan"
+      },
+      {
+        "value": "500+",
+        "caption": "Completed projects"
+      },
+      {
+        "value": "826 m²",
+        "caption": "Own warehouse in Atyrau"
+      }
+    ],
+    "image": {
+      "src": "/src/images/services/fireproofing.jpg",
+      "alt": "Fireproofed structural steel at an industrial facility",
+      "width": 1440,
+      "height": 667
+    },
+    "promo": {
+      "text": "Protection of critical steel and equipment against specified fire scenarios.",
+      "link": {
+        "label": "Request a proposal",
+        "href": "#request"
+      }
+    },
+    "trust": {
+      "text": "Same values. The same SUPROS. Additional capabilities in the field.",
+      "label": "Trusted by:",
+      "listLabel": "Manufacturing partners",
+      "logos": [
+        {
+          "src": "/src/images/supply/rockwool.png",
+          "alt": "ROCKWOOL",
+          "width": 80,
+          "height": 15
+        },
+        {
+          "src": "/src/images/supply/paroc.png",
+          "alt": "PAROC",
+          "width": 80,
+          "height": 16
+        },
+        {
+          "src": "/src/images/supply/saint-gobain.png",
+          "alt": "Saint-Gobain",
+          "width": 59,
+          "height": 25
+        },
+        {
+          "src": "/src/images/supply/foamglas.png",
+          "alt": "FOAMGLAS",
+          "width": 80,
+          "height": 11
+        }
+      ]
+    }
+  },
+  "intro": {
+    "label": "What is passive fire protection by SUPROS",
+    "paragraphs": [
+      "Industrial insulation is like a “heat blanket” for factories, plants, and facilities. It involves wrapping or coating equipment—such as pipes, tanks, boilers, ovens, or even walls—with specialized materials that control heat flow. In simple terms, it keeps hot things hot, cold things cold, and prevents unwanted heat loss or gain.",
+      "This simple idea delivers powerful results. Insulating equipment reduces energy waste, lowers operating costs, and protects workers by keeping surfaces cooler and safer to touch. It also helps machinery run more reliably and extends its lifespan. Industrial insulation materials are designed to handle extreme conditions—whether very high or low temperatures, moisture, or chemicals—making them essential in industrial environments. For example, a steam pipe at a power plant might be wrapped in mineral wool or foam, much like putting on a warm coat, to trap heat, save money, and prevent dangerous surface temperatures.",
+      "At Northern Insulation AK, we specialize in protecting facilities across Alaska with high-performance industrial insulation. In a region where harsh weather and high energy costs are everyday challenges, insulation isn’t optional—it’s essential. By choosing the right insulation, businesses ensure their operations stay efficient, safe, and cost-effective."
+    ]
+  },
+  "scope": {
+    "title": "Scope of work",
+    "items": [
+      "System compliance",
+      "Surface preparation",
+      "Thickness",
+      "Cure",
+      "Inspection"
+    ]
+  },
+  "systems": {
+    "eyebrow": "Types of passive fire protection",
+    "titleLines": [
+      {
+        "text": "PFP"
+      },
+      {
+        "text": "SYSTEM",
+        "end": true
+      },
+      {
+        "text": "SELECTION"
+      }
+    ],
+    "lead": "The system is matched to the specified fire scenario and the steel it protects.",
+    "button": {
+      "label": "Talk to an engineer",
+      "href": "#request"
+    },
+    "rows": [
+      {
+        "title": "Epoxy intumescent",
+        "illustration": "epoxy-intumescent",
+        "text": "Approved coating system matched to the specified fire rating."
+      },
+      {
+        "title": "Cementitious fireproofing",
+        "illustration": "cementitious-fireproofing",
+        "text": "Sprayed/applied system with reinforcement where required."
+      },
+      {
+        "title": "Fire-rated enclosures",
+        "illustration": "fire-rated-enclosures",
+        "text": "Protective boxes and jackets for selected components."
+      }
+    ]
+  }
+}

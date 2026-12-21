@@ -1,0 +1,48 @@
+/* ===== T_QuoteTile ===== */
+/* Плитка 330 на белом 10% (Figma 2737:4384): кавычка Display 80 цветом
+   accent-soft, текст заходит под неё на 30; внизу черта 24 × 2, через 12
+   имя и должность white-72. */
+
+.T_QuoteTile {
+  display: flex;
+  min-height: var(--height-value);
+  padding: var(--tile-pad);
+  background: var(--color-white-10);
+  color: var(--color-text-inverse);
+
+  figure {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-3);
+  }
+
+  blockquote {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .Display {
+    margin-bottom: calc(-1 * var(--size-quote-overlap));
+    color: var(--color-accent-soft);
+  }
+
+  figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: var(--stroke);
+
+    &::before {
+      content: '';
+      width: var(--size-rule);
+      height: var(--stroke);
+      margin-bottom: var(--space-1-25);
+      background: var(--color-accent-soft);
+    }
+
+    .Note {
+      color: var(--color-white-72);
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{#- O_FileList: документы в две половины (Figma «Documents» 2816:37148) — заголовок на сером слева,
+    строки файлов справа. list: title, files [FileRow] -#}
+{% from "molecules/FileRow/FileRow.njk" import FileRow %}
+{% macro FileList(list) -%}
+<section class="O_FileList W_Grid">
+  <h2 class="Title Title--xl Title--tight mHeading U_BleedStart">{{ list.title }}</h2>
+  <ul class="U_BleedEnd">
+    {% for file in list.files %}
+    {{ FileRow(file) }}
+    {% endfor %}
+  </ul>
+</section>
+{%- endmacro %}

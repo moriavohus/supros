@@ -1,0 +1,21 @@
+{#- T_DirectionTile: направление (Figma Web/Direction tile 2671:15449) — фото 300 сверху, цветная панель
+    с номером, заголовком Title 28, текстом и ссылкой со стрелкой; вся плитка — ссылка, если есть href.
+    tile: title, text, image, href, link (подпись ссылки), tone (dark | soft | strong); number — «01». Ставится в <ul>. -#}
+{% from "atoms/Image/Image.njk" import Image %}
+{% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
+{% macro DirectionTile(tile, number='') -%}
+{% set tag = 'a' if tile.href else 'div' %}
+<li class="T_DirectionTile T_DirectionTile--{{ tile.tone or 'dark' }}">
+  <{{ tag }} class="M_DirectionBody"{% if tile.href %} href="{{ tile.href }}"{% endif %}>
+    {{ Image(tile.image, { class: 'M_DirectionPhoto' }) }}
+    <span class="M_DirectionPanel">
+      <span class="M_DirectionCopy">
+        <span class="Note">{{ number }}</span>
+        <span class="Title Title--l Title--medium mHeading">{{ tile.title }}</span>
+        <span class="Body Body--l">{{ tile.text }}</span>
+      </span>
+      {% if tile.link %}{{ LinkLine({ label: tile.link, icon: 'diagonal-glyph', pad: true, wide: true }) }}{% endif %}
+    </span>
+  </{{ tag }}>
+</li>
+{%- endmacro %}

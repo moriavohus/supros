@@ -1,0 +1,128 @@
+/* ===== O_ServiceHero ===== */
+/* Первый экран услуги 667 (Figma 2816:35019): левая половина — белая
+   панель на две колонки, правая — фото над двумя карточками. Карточки
+   стоят в колонках 3 и 4, крайняя дотянута до края окна. */
+
+.O_ServiceHero {
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  min-height: var(--height-page-hero);
+  margin-top: var(--hero-top); /* шапка фиксированная — экран начинается под ней */
+
+  .M_ServiceHeroMain {
+    display: flex;
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-6);
+    padding-block: var(--space-4) var(--space-6);
+    padding-right: var(--grid-margin);
+    background: var(--color-surface);
+    color: var(--color-accent-deep);
+  }
+
+  .M_ServiceHeroBody {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+  }
+
+  .M_ChipList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1);
+  }
+
+  .M_FactList {
+    display: flex;
+    gap: var(--space-2);
+    color: var(--color-accent-dark);
+  }
+
+  .M_ServiceHeroPhoto {
+    position: relative;
+    grid-column: 3 / 5;
+    grid-row: 1;
+    background: var(--color-surface-muted);
+
+    img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .M_ServiceHeroPromo {
+    grid-column: 3;
+    grid-row: 2;
+  }
+
+  .M_ServiceHeroTrust {
+    grid-column: 4;
+    grid-row: 2;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  /* белая панель во всю ширину, под ней фото, карточки в две половины */
+  .O_ServiceHero {
+    grid-template-rows: none;
+    min-height: 0;
+
+    .M_ServiceHeroMain {
+      grid-column: 1 / -1;
+      grid-row: auto;
+      gap: var(--space-10);
+      margin-right: calc(-1 * var(--grid-margin));
+    }
+
+    .M_ServiceHeroPhoto {
+      grid-column: 1 / -1;
+      grid-row: auto;
+      aspect-ratio: 2;
+      margin-left: calc(-1 * var(--grid-margin));
+    }
+
+    .M_ServiceHeroPromo,
+    .M_ServiceHeroTrust {
+      grid-row: auto;
+      gap: var(--space-6);
+    }
+
+    .M_ServiceHeroPromo {
+      grid-column: 1 / 3;
+      margin-left: calc(-1 * var(--grid-margin));
+      padding-left: var(--grid-margin);
+    }
+
+    .M_ServiceHeroTrust {
+      grid-column: 3 / 5;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .O_ServiceHero {
+    .M_ServiceHeroMain {
+      gap: var(--space-6);
+      padding-block: var(--space-3) var(--space-6-25);
+    }
+
+    .M_ServiceHeroBody {
+      gap: var(--space-4);
+    }
+
+    .M_ServiceHeroPhoto {
+      margin-inline: calc(-1 * var(--grid-margin));
+    }
+
+    /* карточки друг под другом, каждая во всю ширину */
+    .M_ServiceHeroPromo,
+    .M_ServiceHeroTrust {
+      grid-column: 1 / -1;
+    }
+  }
+}

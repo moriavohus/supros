@@ -1,0 +1,15 @@
+{#- O_HeadRows: плитка-заголовок на левой половине и нумерованные строки на бледной бирюзе справа
+    (Figma «Who we train» 2816:36516, «Controls» 2816:37110). section: head (HeadTile), rows [text],
+    compact — короткие строки по центру с полями 24 и список с полями 30 («Delivery controls») -#}
+{% from "molecules/HeadTile/HeadTile.njk" import HeadTile %}
+{% from "molecules/NumberedRow/NumberedRow.njk" import NumberedRow %}
+{% macro HeadRows(section) -%}
+<section class="O_HeadRows W_Grid{% if section.compact %} O_HeadRows--compact{% endif %}">
+  {{ HeadTile(section.head, 'U_BleedStart') }}
+  <ol class="M_HeadRowsList U_ExtendEnd">
+    {% for row in section.rows %}
+    {{ NumberedRow(row, ('0' if loop.index < 10 else '') ~ loop.index) }}
+    {% endfor %}
+  </ol>
+</section>
+{%- endmacro %}

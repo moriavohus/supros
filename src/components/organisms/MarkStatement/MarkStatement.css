@@ -1,0 +1,75 @@
+/* ===== O_MarkStatement ===== */
+/* Белая полоса с полями 80 (Figma 2816:37955): метка Overline серым с
+   полем 12 сверху; текст Title 40 text-deep шириной 620, под ним через 32
+   ссылка 320 со стрелкой на серой подложке; монограмма высотой 226. */
+
+.O_MarkStatement {
+  --line-color: var(--color-ink-30);
+
+  padding-block: var(--space-10);
+  background: var(--color-surface);
+  color: var(--color-text-deep);
+
+  h2 {
+    padding-top: var(--space-1-5);
+    padding-right: var(--tile-pad);
+    color: var(--color-text-muted);
+  }
+
+  .M_MarkStatementText {
+    display: flex;
+    grid-column: 2 / 4;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+
+    > p {
+      max-width: var(--size-statement);
+    }
+  }
+
+  .M_MarkStatementLink {
+    width: min(100%, var(--size-link-arrow));
+    padding-top: 0;
+    color: var(--color-ink);
+
+    .A_IconPad {
+      display: grid;
+      width: var(--size-icon-l);
+      height: var(--size-icon-l);
+      place-items: center;
+      background: var(--color-surface-soft);
+      border-radius: var(--radius-s);
+    }
+  }
+
+  .M_MarkStatementMark {
+    width: auto;
+    height: var(--size-mark-h);
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .O_MarkStatement {
+    row-gap: var(--space-3);
+
+    h2 {
+      grid-column: 1 / -1;
+    }
+
+    .M_MarkStatementText {
+      grid-column: 1 / 4;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .O_MarkStatement {
+    padding-block: var(--space-6-25);
+
+    .M_MarkStatementMark {
+      display: none;
+    }
+  }
+}

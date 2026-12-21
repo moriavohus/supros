@@ -1,0 +1,60 @@
+/* ===== O_Numbers ===== */
+/* Цифры (Figma 2373:24356 + 2373:24376). Карточки стоят лесенкой: первая —
+   в самом верху секции, вторая вровень с белой меткой, третья — у нижнего
+   края. Все прилипают под шапкой и при прокрутке съезжаются к низу секции.
+   Высота секции — карточка плюс метка, запаса сверх этого нет. */
+
+.O_Numbers {
+  align-items: start;
+  background: var(--color-surface-muted);
+
+  .T_Stat--mid {
+    margin-top: var(--height-stat);
+  }
+
+  .T_Stat--low {
+    margin-top: var(--height-block);
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* ----- O_Numbers (2414:3693): метка и сетка 2 × 2 во всю ширину ----- */
+  .O_Numbers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    padding: var(--space-6-25) 0;
+    background: var(--color-surface-soft);
+
+    /* метка — строка 58: поля 16 сверху и снизу */
+    .T_NumberLabel {
+      height: auto;
+      margin: 0;
+      padding: var(--space-2) var(--grid-margin);
+      background: none;
+      color: var(--color-text-strong);
+
+      /* в одну строку: «SUPROS in Numbers» */
+      br {
+        display: none;
+      }
+    }
+
+    > .T_Stat {
+      position: static;
+      grid-column: auto;
+      height: var(--height-stat-m);
+      min-height: 0;
+      justify-content: space-between;
+      gap: 0;
+      margin: 0;
+      padding: var(--space-2);
+      color: var(--color-accent-dark);
+    }
+
+    /* шахматный порядок: бледная карточка десктопа на телефоне белая */
+    .T_Stat--m-white {
+      background: var(--color-surface);
+    }
+  }
+}

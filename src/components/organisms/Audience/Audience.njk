@@ -1,0 +1,16 @@
+{#- O_Audience: две фото-плитки «для кого» (Figma «For whom» 2816:37989) — фото под градиентом
+    тёмной бирюзы, внизу заголовок Title 40 и текст. items: [{title, text, image}] -#}
+{% from "atoms/Image/Image.njk" import Image %}
+{% macro Audience(items) -%}
+<section class="O_Audience W_Grid">
+  <ul class="M_AudienceList">
+    {% for item in items %}
+    <li class="T_AudienceTile">
+      {{ Image(item.image) }}
+      <h3 class="Title Title--xl Title--tight mHeading">{{ item.title }}</h3>
+      <p class="Body Body--l">{{ item.text }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{%- endmacro %}

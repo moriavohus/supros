@@ -1,0 +1,57 @@
+/* ===== T_StatTile ===== */
+/* Web/Stat (2491:6699): число и подпись через 8, поле 30. Цвет текста —
+   accent-dark (подпись 20 проходит 4.5:1), на тёмной плитке белый. Если
+   плитке задана высота, число и подпись разводятся по краям. */
+
+.T_StatTile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-1);
+  padding: var(--tile-pad);
+  background: var(--stat-bg);
+  color: var(--stat-fg);
+}
+
+.T_StatTile--soft {
+  --stat-bg: var(--color-accent-soft);
+  --stat-fg: var(--color-accent-dark);
+}
+
+.T_StatTile--muted {
+  --stat-bg: var(--color-surface-muted);
+  --stat-fg: var(--color-accent-dark);
+}
+
+.T_StatTile--dark {
+  --stat-bg: var(--color-accent-dark);
+  --stat-fg: var(--color-text-inverse);
+}
+
+/* цифра и логотипы партнёров в ряд на белых плашках (Figma 2816:37606) */
+.M_StatTileValue {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2-5);
+}
+
+.M_StatTileLogos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-half);
+
+  span {
+    display: grid;
+    place-items: center;
+    height: var(--size-icon-s);
+    padding-inline: var(--space-1);
+    background: var(--color-surface);
+    border-radius: var(--radius-xs);
+  }
+
+  img {
+    width: auto;
+    max-height: var(--size-icon-xxs);
+  }
+}

@@ -1,0 +1,24 @@
+{#- T_ProjectTile: плитка проекта 330 (Figma Web/Project tile 2648:14968) — номер и название сверху,
+    описание и уголок-стрелка снизу; вся плитка — ссылка. tone: solid (светлая) | glass (тёмное стекло
+    на фото) | clear (прозрачная). Плитка-цифра (Web/Number tile 2648:14969): project.figure.
+    project: title, text, href, tone, wide, figure {value, caption}; number — «01»;
+    edge — start | end | start end: плитка у края окна. Ставится в <ul>. -#}
+{% macro ProjectTile(project, number='', edge='') -%}
+{% set edges %}{% for e in edge.split(' ') %}{% if e %} T_ProjectTile--{{ e }}{% endif %}{% endfor %}{% endset %}
+{% if project.figure %}
+<li class="T_ProjectTile T_ProjectTile--figure{{ edges }}">
+  <span class="Note">{{ project.figure.caption }}</span>
+  <span class="Display Display--caps mTitle">{{ project.figure.value }}</span>
+</li>
+{% else %}
+<li class="T_ProjectTile T_ProjectTile--{{ project.tone or 'solid' }}{% if project.wide %} T_ProjectTile--wide{% endif %}{{ edges }}">
+  <a href="{{ project.href }}">
+    <span class="M_ProjectTileHead">
+      <span class="Note">{{ number }}</span>
+      <span class="Body Body--l">{{ project.title }}</span>
+    </span>
+    <span class="M_ProjectTileFoot Note">{{ project.text }}</span>
+  </a>
+</li>
+{% endif %}
+{%- endmacro %}

@@ -1,0 +1,49 @@
+/* ===== O_Statement ===== */
+/* Бледно-бирюзовая полоса, поля 60, текст тёмной бирюзой на три колонки
+   (Figma 2637:12723). Метка серо-голубым Caps над текстом через 24;
+   в крупном варианте текст Display 64, поля 64, ссылка подчёркнута. */
+
+.O_Statement {
+  padding-block: var(--space-7-5);
+  background: var(--color-accent-soft);
+  color: var(--color-text-deep);
+
+  .M_StatementText {
+    display: flex;
+    grid-column: 1 / 4;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .Caps {
+    color: var(--color-text-label);
+  }
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: from-font;
+    text-underline-offset: from-font;
+  }
+}
+
+.O_Statement--display {
+  padding-block: var(--space-8);
+}
+
+
+@media (max-width: 1024px) {
+  .O_Statement .M_StatementText {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .O_Statement {
+    padding-block: var(--space-6-25);
+  }
+
+  .O_Statement a {
+    overflow-wrap: anywhere;
+  }
+}

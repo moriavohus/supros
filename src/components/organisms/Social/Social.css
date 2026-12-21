@@ -1,0 +1,35 @@
+/* ===== O_Social ===== */
+/* Social responsibility (Figma 2399:3329): белая полоса заголовка, под ней
+   четыре карточки направлений по колонкам. */
+
+.O_Social {
+  background: var(--color-surface);
+
+  .M_SectionHead {
+    padding: var(--grid-margin);
+    color: var(--color-accent-deep);
+
+    /* лид — до середины экрана: половина ширины секции без левого поля,
+       то есть половина полосы между полями. Заголовок в две строки, перенос
+       после «work,» стоит в разметке, поэтому он шире лида */
+    p {
+      max-width: 50%;
+    }
+  }
+}
+
+
+@media (max-width: 768px) {
+  .O_Social .M_SectionHead {
+    padding-top: var(--space-6-25);
+
+    p {
+      max-width: none;
+    }
+
+    /* на узком экране заголовок переносится сам */
+    h2 br {
+      display: none;
+    }
+  }
+}

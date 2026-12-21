@@ -1,0 +1,31 @@
+/* ===== A_RevealLine ===== */
+/* Строка текста, которая появляется при прокрутке (reveal.js): маска во всю
+   строку и строка внутри неё. Маска режет только снизу и сверху и отпущена
+   на 0.25em, чтобы не обрезать выносные элементы букв. До показа строка
+   опущена на свою высоту и прозрачна. */
+
+.A_RevealLine {
+  display: block;
+  clip-path: inset(-0.25em 0);
+}
+
+.A_RevealLineText {
+  display: block;
+  opacity: 0;
+  transform: translateY(100%);
+}
+
+/* ===== счётчик: [data-count] ===== */
+/* Число, которое набегает от нуля (counter.js). Цифры одной ширины, чтобы
+   во время счёта строка не дрожала. */
+
+[data-count] {
+  font-variant-numeric: tabular-nums;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}

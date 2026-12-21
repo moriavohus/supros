@@ -1,0 +1,17 @@
+{#- O_Directions: направления социальной ответственности (Figma «Directions» 2816:37281) — слева
+    плитка-заголовок, она остаётся на месте, пока справа проходят плитки направлений.
+    directions: head (HeadTile), tiles [DirectionTile] -#}
+{% from "molecules/HeadTile/HeadTile.njk" import HeadTile %}
+{% from "molecules/DirectionTile/DirectionTile.njk" import DirectionTile %}
+{% macro Directions(directions) -%}
+<section class="O_Directions W_Grid">
+  <div class="M_DirectionsHead U_BleedStart">
+    {{ HeadTile(directions.head) }}
+  </div>
+  <ul class="M_DirectionList U_ExtendEnd">
+    {% for tile in directions.tiles %}
+    {{ DirectionTile(tile, ('0' if loop.index < 10 else '') ~ loop.index) }}
+    {% endfor %}
+  </ul>
+</section>
+{%- endmacro %}

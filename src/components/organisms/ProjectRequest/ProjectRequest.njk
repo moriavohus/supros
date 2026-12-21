@@ -1,0 +1,35 @@
+{#- O_ProjectRequest: заявка с файлами (Figma «Request» 2816:38006) — слева заголовок Display 64 и контакты
+    отдела внизу, справа форма: имя и почта в ряд, компания, загрузка документов, кнопка и согласие.
+    request: id, title, contact {title, lines [{text, href}]}, form {action, fields, upload, submit, consent} -#}
+{% from "atoms/Field/Field.njk" import Field %}
+{% from "atoms/Upload/Upload.njk" import Upload %}
+{% from "atoms/Button/Button.njk" import Button %}
+{% from "atoms/Consent/Consent.njk" import Consent %}
+{% macro ProjectRequest(request) -%}
+<section class="O_ProjectRequest W_Grid" id="{{ request.id }}">
+  <div class="M_RequestIntro U_BleedStart">
+    <h2 class="Display Display--m mTitle" data-reveal>{{ request.title }}</h2>
+    <div class="M_RequestContact">
+      <p class="Lead Lead--medium">{{ request.contact.title }}</p>
+      <p class="Body Body--l">
+        {% for line in request.contact.lines %}
+        <a href="{{ line.href }}">{{ line.text }}</a>{% if not loop.last %}<br />{% endif %}
+
+        {% endfor %}
+      </p>
+    </div>
+  </div>
+  <form class="M_RequestForm U_BleedEnd" method="post" action="{{ request.form.action }}" enctype="multipart/form-data">
+    <div class="M_FieldList">
+      {% for field in request.form.fields %}
+      {{ Field(field, 'Body Body--l') }}
+      {% endfor %}
+    </div>
+    {{ Upload(request.form.upload) }}
+    <div class="M_FormActions">
+      {{ Button({ label: request.form.submit, type: 'submit', variant: 'strong' }) }}
+      {{ Consent(request.form.consent, 'Note') }}
+    </div>
+  </form>
+</section>
+{%- endmacro %}

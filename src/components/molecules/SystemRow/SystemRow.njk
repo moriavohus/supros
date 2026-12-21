@@ -1,0 +1,24 @@
+{#- T_SystemRow: строка системы на бирюзе — номер, название, иллюстрация, описание, пункты
+    (Figma 2816:35120). row: title, illustration, text?, bullets? (у части услуг только название и иллюстрация); number — «01» -#}
+{% from "atoms/Illustration/Illustration.njk" import Illustration %}
+{% macro SystemRow(row, number) -%}
+<li class="T_SystemRow">
+  <h3 class="M_SystemHead">
+    <span class="Note">{{ number }}</span>
+    <span class="Title Title--l Title--medium mHeading">{{ row.title }}</span>
+  </h3>
+  {% if row.illustration %}{{ Illustration(row.illustration) }}{% endif %}
+  {% if row.text or row.bullets %}
+  <div class="M_SystemText">
+    {% if row.text %}<p class="Body Body--l">{{ row.text }}</p>{% endif %}
+    {% if row.bullets %}
+    <ul class="M_Bullets">
+      {% for item in row.bullets %}
+      <li class="Caps">{{ item }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+  {% endif %}
+</li>
+{%- endmacro %}

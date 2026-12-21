@@ -1,0 +1,29 @@
+/* ===== T_FeatureCard ===== */
+/* Белая карточка 308, поле 30: название и описание разведены по краям,
+   текст бирюзой. Описание в макете отбито ещё на 12 внутрь. */
+
+.T_FeatureCard {
+  display: flex;
+  min-height: var(--height-feature);
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--tile-pad);
+  background: var(--color-surface);
+  color: var(--color-accent-deep);
+
+  p {
+    padding-inline: var(--space-1-5);
+  }
+}
+
+
+@media (max-width: 768px) {
+  .T_FeatureCard {
+    min-height: 0;
+
+    p {
+      padding-inline: 0;
+    }
+  }
+}

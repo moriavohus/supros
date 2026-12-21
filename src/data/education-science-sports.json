@@ -1,0 +1,167 @@
+{
+  "title": "Education, science & sports — SUPROS",
+  "description": "Long-term support for universities, student engineering teams, science and local sports.",
+  "path": "/education-science-sports.html",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "hero": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Social Responsibility",
+        "href": "/social-responsibility.html"
+      },
+      {
+        "label": "Education, science & sports"
+      }
+    ],
+    "title": "Education, science & sports",
+    "lead": "Long-term support for universities, student engineering teams, science and local sports.",
+    "background": {
+      "src": "/src/images/pages/trainings-hero.jpg",
+      "alt": "",
+      "width": 1920,
+      "height": 1280
+    },
+    "aside": {
+      "image": {
+        "src": "/src/images/pages/dir-science-sports.jpg",
+        "alt": "Student-built robot with SUPROS branding",
+        "width": 810,
+        "height": 540
+      },
+      "promo": {
+        "title": "Propose a partnership with SUPROS",
+        "link": {
+          "label": "Get in touch",
+          "href": "#request"
+        }
+      }
+    }
+  },
+  "statement": {
+    "label": "What we teach",
+    "text": "Kazakhstan’s industry needs engineers who have seen real projects. We work with technical universities and student teams, support applied research and invest in local sport — the community we live and work in."
+  },
+  "pillars": [
+    {
+      "title": "Universities",
+      "text": "Guest lectures, practical courses and internships for technical university students."
+    },
+    {
+      "title": "Science",
+      "text": "Applied research in thermal insulation and materials together with academic partners."
+    },
+    {
+      "title": "Sport",
+      "text": "Long-term support of local sports clubs, youth teams and events in Atyrau."
+    }
+  ],
+  "topics": {
+    "label": "Topics",
+    "items": [
+      "Practical courses",
+      "Student engineering teams",
+      "Research projects",
+      "Sports sponsorship"
+    ]
+  },
+  "audience": [
+    {
+      "title": "Universities and colleges",
+      "text": "Joint courses, internships and graduation projects on real industrial scopes.",
+      "image": {
+        "src": "/src/images/pages/company-values.jpg",
+        "alt": "SUPROS hard hats and safety vests",
+        "width": 1440,
+        "height": 960
+      }
+    },
+    {
+      "title": "Sports clubs and schools",
+      "text": "Sponsorship and long-term partnership programmes for young athletes.",
+      "image": {
+        "src": "/src/images/pages/sustainability-epc.jpg",
+        "alt": "Student-built robot with SUPROS branding",
+        "width": 1094,
+        "height": 730
+      }
+    }
+  ],
+  "nia": {
+    "label": "NIA",
+    "text": "As Kazakhstan’s only member of the National Insulation Association (NIA), we bring international best practices to local industry.",
+    "link": {
+      "label": "Partners and memberships",
+      "href": "/about.html#partners"
+    }
+  },
+  "request": {
+    "id": "request",
+    "title": "Propose a partnership",
+    "contact": {
+      "title": "General inquiries",
+      "lines": [
+        {
+          "text": "+7 775 393 93 25",
+          "href": "tel:+77753939325"
+        },
+        {
+          "text": "info@supros.kz",
+          "href": "mailto:info@supros.kz"
+        }
+      ]
+    },
+    "form": {
+      "action": "/contacts.html",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "autocomplete": "name",
+          "placeholder": "Your name",
+          "required": true,
+          "marked": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "autocomplete": "email",
+          "placeholder": "name@company.kz",
+          "required": true,
+          "marked": true
+        },
+        {
+          "name": "organisation",
+          "label": "Organisation",
+          "autocomplete": "organization",
+          "placeholder": "University, club or foundation",
+          "type": "text",
+          "wide": true
+        }
+      ],
+      "upload": {
+        "name": "proposal",
+        "title": "Attach your proposal — PDF or DOCX, up to 10 MB",
+        "hint": "Drag the file here or choose it from your computer",
+        "accept": ".pdf,.docx"
+      },
+      "submit": "Send proposal",
+      "consent": {
+        "text": "I consent to the processing of my personal data in accordance with the",
+        "link": {
+          "label": "Privacy Policy",
+          "href": "/privacy.html"
+        }
+      }
+    }
+  }
+}

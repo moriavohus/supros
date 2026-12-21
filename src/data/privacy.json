@@ -1,0 +1,75 @@
+{
+  "title": "Privacy Policy — SUPROS",
+  "description": "SUPROS personal data processing policy.",
+  "path": "/privacy.html",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "head": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Privacy policy"
+      }
+    ],
+    "title": "Privacy policy",
+    "sections": [
+      {
+        "title": "General Provisions",
+        "paragraphs": [
+          "This Personal Data Processing Policy (the \"Policy\") has been prepared in accordance with Clause 2, Article 18.1 of Federal Law No. 152-FZ \"On Personal Data\" of 27 July 2006 and other regulatory legal acts of the Russian Federation on the protection and processing of personal data. It applies to all personal data (the \"data\") that the Organisation (the \"Operator\" or the \"Company\") may receive from a data subject who is a party to a civil-law contract; from an Internet user (the \"User\") while they use any of the websites, services, programs, products or offerings of LLC \"___\"; and from a data subject whose relationship with the Operator is governed by labour law (the \"Employee\").",
+          "The Operator protects the personal data it processes against unauthorised access and disclosure, misuse or loss, in accordance with Federal Law No. 152-FZ \"On Personal Data\" of 27 July 2006.",
+          "The Operator may amend this Policy. When it is amended, the date of the latest revision is shown in the title of the Policy. A new revision takes effect when it is published on the website, unless the new revision provides otherwise."
+        ]
+      },
+      {
+        "title": "Terms and Abbreviations",
+        "paragraphs": [
+          "Personal data means any information relating to a directly or indirectly identified or identifiable natural person (the data subject).",
+          "Processing of personal data means any action (operation) or set of actions (operations) performed on personal data, with or without automation. This includes collection, recording, systematisation, accumulation, storage, clarification (updating, modification), retrieval, use, transfer (dissemination, provision, access), depersonalisation, blocking, deletion and destruction of personal data.",
+          "Automated processing of personal data means processing of personal data by means of computer technology.",
+          "Personal data information system (PDIS) means the personal data held in databases together with the information technologies and technical means that process it.",
+          "Personal data made publicly available by the data subject means personal data to which the data subject, or someone acting at the data subject's request, has given access to an unlimited number of persons.",
+          "Blocking of personal data means the temporary suspension of processing of personal data, except where processing is needed to clarify the personal data.",
+          "Destruction of personal data means actions that make it impossible to restore the content of personal data in the personal data information system, and/or that destroy the physical media containing personal data.",
+          "Operator means an organisation that, alone or jointly with others, organises the processing of personal data and determines the purposes of processing, the personal data to be processed and the actions (operations) performed on it."
+        ]
+      },
+      {
+        "title": "Processing of Personal Data",
+        "paragraphs": [
+          "Collection of personal data. All personal data should be obtained from the data subject. If a data subject's personal data can only be obtained from a third party, the data subject must be notified or must give consent. The Operator must inform the data subject of the purposes, intended sources and methods of obtaining the personal data; the nature of the personal data to be obtained; the list of actions to be performed with it; how long the consent is valid and how to withdraw it; and the consequences of refusing to give written consent. Documents containing personal data are created by copying original documents (passport, education certificate, taxpayer identification certificate, pension certificate, etc.), by entering information into record forms, and by obtaining the originals of required documents (employment record book, medical certificate, reference letter, etc.).",
+          "Processing of personal data. Personal data is processed with the data subject's consent; where processing is needed to perform the functions, powers and duties assigned by the laws of the Russian Federation; and where the personal data has been made publicly available by the data subject, or by someone acting at the data subject's request.",
+          "Personal data is processed for the following purposes: managing employment relationships; managing civil-law relationships; contacting the User after they submit the feedback form on the website, including sending notifications, requests and information about use of the website, processing, confirmation and delivery of orders, and performance of agreements and contracts; and depersonalising personal data to produce anonymised statistics, which are passed to a third party to carry out research, perform work or provide services on the Company's behalf.",
+          "Personal data is processed for the following categories of data subjects: individuals employed by the Company; individuals who have left the Company; job candidates; individuals in civil-law relationships with the Company; and Users of the Website.",
+          "The Operator processes data obtained in the course of employment relationships, data obtained to select job candidates, data obtained in the course of civil-law relationships, and data obtained from Users of the Website. Processing is carried out both with and without automation.",
+          "Storage of personal data. Data subjects' personal data may be obtained, further processed and stored on paper or in electronic form. Personal data recorded on paper is kept in lockable cabinets or lockable rooms with restricted access. Personal data processed with automation for different purposes is stored in separate folders. Documents containing personal data must not be stored or placed in open electronic directories (file-sharing services) within the PDIS. Personal data is stored in a form that identifies the data subject for no longer than the purposes of processing require. It is destroyed once those purposes are achieved or are no longer needed.",
+          "Destruction of personal data. Documents (media) containing personal data are destroyed by burning, crushing (shredding), chemical decomposition, or reduction to a shapeless mass or powder. A shredder may be used to destroy paper documents. Personal data on electronic media is destroyed by erasing or formatting the media. Destruction of personal data is confirmed by a media destruction report.",
+          "Transfer of personal data. The Operator transfers personal data to third parties where the data subject has consented, or where the transfer is required by Russian or other applicable law under the procedure the law establishes. Personal data is transferred to the following recipients: the Pension Fund of the Russian Federation, for record-keeping (on legal grounds); the tax authorities of the Russian Federation (on legal grounds); the Social Insurance Fund of the Russian Federation (on legal grounds); the territorial compulsory medical insurance fund (on legal grounds); compulsory and voluntary medical insurance companies (on legal grounds); banks, for payroll (under contract); and the bodies of the Ministry of Internal Affairs of Russia, in cases established by law. Depersonalised personal data of Website Users is transferred to the Company's counterparties."
+        ]
+      },
+      {
+        "title": "Protection of Personal Data",
+        "paragraphs": [
+          "In accordance with regulatory requirements, the Operator has set up a personal data protection system (PDPS) made up of legal, organisational and technical protection subsystems.",
+          "The legal protection subsystem is a set of legal, administrative and regulatory documents that ensure the PDPS is created, operates and is improved.",
+          "The organisational protection subsystem covers the PDPS management structure, the access authorisation system, and information protection when working with employees, partners and third parties.",
+          "The technical protection subsystem is a set of hardware, software and combined hardware-software tools that protect personal data.",
+          "The Operator's main personal data protection measures are as follows. A person is appointed to be responsible for processing personal data. They organise processing, run training and briefings, and monitor internally whether the organisation and its employees comply with personal data protection requirements. The Operator also identifies current threats to the security of personal data processed in the PDIS and develops protection measures. It has developed a policy on processing personal data. It sets rules for access to personal data processed in the PDIS and registers and records all actions performed with personal data in the PDIS. Employees get individual passwords to the information system according to their job duties. The Operator uses information security tools that have passed conformity assessment under the established procedure, and certified antivirus software with regularly updated databases. It maintains conditions that keep personal data safe and prevent unauthorised access to it. It detects unauthorised access to personal data and takes action, and restores personal data modified or destroyed as a result of such access. Employees who process personal data directly are trained in Russian personal data law, including data protection requirements, the documents that set out the Operator's personal data policy, and local regulations on personal data processing. The Operator also carries out internal control and audit."
+        ]
+      },
+      {
+        "title": "Main Rights of the Data Subject and Obligations of the Operator",
+        "paragraphs": [
+          "Main rights of the data subject. The data subject has the right to access their personal data and the following information: confirmation that the Operator processes their personal data; the legal grounds and purposes of processing; the purposes and methods of processing the Operator uses; the name and location of the Operator, and information about persons (other than the Operator's employees) who have access to the personal data or to whom it may be disclosed under a contract with the Operator or under federal law; the processing periods, including retention periods; the procedure for exercising the data subject's rights under the Federal Law; and the name or full name and address of any person processing personal data on the Operator's behalf, if processing has been or will be entrusted to such a person. The data subject also has the right to contact the Operator and send it requests, and to appeal against the Operator's actions or failure to act.",
+          "Obligations of the Operator. The Operator must: provide information about the processing of personal data when collecting it; notify the data subject if the personal data was not obtained from them; explain to the data subject the consequences of refusing to provide personal data; publish, or otherwise give unrestricted access to, the document setting out its personal data processing policy and information on the protection requirements it applies; take, or ensure that others take, the legal, organisational and technical measures needed to protect personal data against unlawful or accidental access, destruction, modification, blocking, copying, provision or dissemination, and against other unlawful actions; and respond to requests and enquiries from data subjects, their representatives and the authorised body for the protection of the rights of data subjects."
+        ]
+      }
+    ]
+  }
+}

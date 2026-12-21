@@ -1,0 +1,32 @@
+{#- M_MenuSections: разделы сайта из site.nav. Один и тот же список —
+    в шапке (variant 'header': пункты Lead, разделы строкой / бургер) и в
+    футере (variant 'footer': пункты Note, колонки / аккордеон).
+    headerOnly / footerOnly у пункта — где он показывается. -#}
+{% macro MenuSections(nav, variant='header', label='Main navigation') -%}
+{% set summaryClass = 'A_MenuSummary Lead mSubtitle' if variant == 'header' else 'A_MenuSummary Subtitle' %}
+{% set linkClass = 'A_MenuLink Lead mBody' if variant == 'header' else 'A_MenuLink Note mBody' %}
+<nav class="M_MenuSections" aria-label="{{ label }}">
+  {% for group in nav %}
+  {% if not (group.headerOnly and variant != 'header') and not (group.footerOnly and variant != 'footer') %}
+  {% if group.items %}
+  <details class="M_MenuGroup{% if group.contact %} M_MenuGroup--contact{% endif %}">
+    <summary class="{{ summaryClass }}">
+      {{ group.label }}
+      <span class="A_Chevron U_WideOnly" aria-hidden="true"></span>
+      <span class="A_Icon A_Icon--menu-toggle U_NarrowOnly" aria-hidden="true"></span>
+    </summary>
+    <ul class="M_MenuLinks">
+      {% for item in group.items %}
+      {% if not (item.headerOnly and variant != 'header') and not (item.footerOnly and variant != 'footer') %}
+      <li><a class="{{ linkClass }}" href="{{ item.href }}">{{ item.label }}</a></li>
+      {% endif %}
+      {% endfor %}
+    </ul>
+  </details>
+  {% else %}
+  <a class="{{ summaryClass }}" href="{{ group.href }}">{{ group.label }}</a>
+  {% endif %}
+  {% endif %}
+  {% endfor %}
+</nav>
+{%- endmacro %}

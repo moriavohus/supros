@@ -1,0 +1,63 @@
+/* ===== O_SplitIntro ===== */
+/* Белая полоса (Figma 2816:36502): слева поле 60, заголовок и подводка
+   через 12; справа поля 60 / 60 / 60 / 24, абзацы через 28. */
+
+.O_SplitIntro {
+  background: var(--color-surface);
+  color: var(--color-ink);
+
+  .M_SplitIntroHead {
+    display: flex;
+    grid-column: 1 / 3;
+    flex-direction: column;
+    gap: var(--space-1-5);
+    padding-block: var(--space-7-5);
+    padding-right: var(--space-7-5);
+
+    .Body {
+      color: var(--color-text-muted);
+    }
+  }
+
+  .M_SplitIntroText {
+    grid-column: 3 / 5;
+    padding-block: var(--space-7-5);
+    padding-left: var(--space-3);
+
+    p + p {
+      margin-top: var(--space-3-5);
+    }
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .O_SplitIntro {
+    .M_SplitIntroHead,
+    .M_SplitIntroText {
+      grid-column: 1 / -1;
+      margin-inline: calc(-1 * var(--grid-margin));
+      padding-inline: var(--grid-margin);
+    }
+
+    .M_SplitIntroHead {
+      padding-bottom: 0;
+    }
+
+    .M_SplitIntroText {
+      padding-top: var(--space-3);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .O_SplitIntro {
+    .M_SplitIntroHead {
+      padding-top: var(--space-6-25);
+    }
+
+    .M_SplitIntroText {
+      padding-bottom: var(--space-6-25);
+    }
+  }
+}

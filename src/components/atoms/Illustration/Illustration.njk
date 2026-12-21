@@ -1,0 +1,7 @@
+{#- A_Illustration: линейная иллюстрация 140 × 140 (Figma Web/Illustration/*).
+    name — файл из svg/, tone — цвета под фон плитки:
+    пусто — на бирюзе (силуэт white-10, штриховка white-72, дуги white-30, точка белая),
+    light — на бледно-бирюзовой плитке. Рисунок выходит за рамку, как в макете. -#}
+{% macro Illustration(name, tone='') -%}
+<span class="A_Illustration{% if tone %} A_Illustration--{{ tone }}{% endif %}">{% include "atoms/Illustration/svg/" ~ name ~ ".svg" %}</span>
+{%- endmacro %}

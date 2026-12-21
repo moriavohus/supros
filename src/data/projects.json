@@ -1,0 +1,84 @@
+{
+  "title": "Projects — SUPROS",
+  "description": "Completed SUPROS projects: engineering, materials supply and installation for industrial facilities in Kazakhstan.",
+  "path": "/projects.html",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "head": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Projects"
+      }
+    ],
+    "title": "Projects"
+  },
+  "grid": {
+    "image": {
+      "src": "/src/images/pages/projects-grid.jpg",
+      "alt": "",
+      "width": 1376,
+      "height": 768
+    },
+    "items": [
+      {
+        "title": "TCO FGP Project",
+        "text": "Quantities prepared using project isometrics.",
+        "href": "/project-tco-fgp.html",
+        "tone": "solid"
+      },
+      {
+        "title": "TCO FGP Project",
+        "text": "Quantities prepared using project isometrics.",
+        "href": "/project-tco-fgp.html",
+        "tone": "glass"
+      },
+      {
+        "figure": {
+          "value": "300+",
+          "caption": "Completed projects"
+        }
+      },
+      {
+        "title": "TCO FGP Project",
+        "text": "Quantities prepared using project isometrics.",
+        "href": "/project-tco-fgp.html",
+        "tone": "solid"
+      },
+      {
+        "title": "TCO FGP Project",
+        "text": "Quantities prepared using project isometrics.",
+        "href": "/project-tco-fgp.html",
+        "tone": "clear",
+        "wide": true
+      },
+      {
+        "title": "TCO FGP Project",
+        "text": "Quantities prepared using project isometrics.",
+        "href": "/project-tco-fgp.html",
+        "tone": "solid"
+      },
+      {
+        "title": "TCO FGP Project",
+        "text": "Quantities prepared using project isometrics.",
+        "href": "/project-tco-fgp.html",
+        "tone": "clear"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Need a reference for a tender?",
+    "lead": "We share case details on request.",
+    "request": {
+      "label": "Request",
+      "placeholder": "Facility, scope, deadline"
+    },
+    "submit": "Request references"
+  }
+}

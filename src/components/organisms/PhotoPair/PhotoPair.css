@@ -1,0 +1,29 @@
+/* ===== O_PhotoPair ===== */
+/* Два фото встык высотой 330 (Figma 2816:36325), крайние дотянуты до
+   краёв окна. На телефоне — друг под другом в пропорции макета. */
+
+.O_PhotoPair img {
+  grid-column: span 2;
+  justify-self: stretch;
+  width: auto;
+  min-width: 0;
+  height: var(--height-photo);
+  object-fit: cover;
+
+  &:first-child {
+    margin-left: calc(-1 * var(--grid-margin));
+  }
+
+  &:last-child {
+    margin-right: calc(-1 * var(--grid-margin));
+  }
+}
+
+
+@media (max-width: 768px) {
+  .O_PhotoPair img:nth-child(n) {
+    height: auto;
+    margin-inline: calc(-1 * var(--grid-margin));
+    aspect-ratio: 720 / 330;
+  }
+}

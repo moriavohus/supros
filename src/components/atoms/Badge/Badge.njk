@@ -1,0 +1,4 @@
+{#- A_Badge: номер раздела. tone: accent | dark | пусто (стекло) -#}
+{% macro Badge(value, tone='') -%}
+<span class="A_Badge{% if tone %} A_Badge--{{ tone }}{% endif %} Subtitle">{{ value }}</span>
+{%- endmacro %}

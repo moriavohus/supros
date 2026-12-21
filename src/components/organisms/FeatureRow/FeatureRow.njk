@@ -1,0 +1,13 @@
+{#- O_FeatureRow: заголовок в первой колонке и карточки возможностей в колонках 2–4
+    (Figma 2816:36301). row: title, cards [{title, text}] -#}
+{% from "molecules/FeatureCard/FeatureCard.njk" import FeatureCard %}
+{% macro FeatureRow(row) -%}
+<section class="O_FeatureRow W_Grid">
+  <h2 class="Title Title--l Title--medium mHeading U_BleedStart">{{ row.title }}</h2>
+  <ul class="M_FeatureList">
+    {% for card in row.cards %}
+    {{ FeatureCard(card) }}
+    {% endfor %}
+  </ul>
+</section>
+{%- endmacro %}

@@ -1,0 +1,5 @@
+{#- Картинка с размерами (без сдвига вёрстки) и ленивой загрузкой.
+    img: src, alt, width, height; opts: eager, priority, class, active -#}
+{% macro Image(img, opts={}) -%}
+<img{% if opts.class %} class="{{ opts.class }}"{% endif %} src="{{ img.src }}" alt="{{ img.alt or '' }}" width="{{ img.width }}" height="{{ img.height }}"{% if opts.priority %} fetchpriority="high"{% elif not opts.eager %} loading="lazy"{% endif %} decoding="async"{% if opts.active %} data-active{% endif %} />
+{%- endmacro %}

@@ -1,0 +1,39 @@
+{
+  "title": "Social Responsibility — SUPROS",
+  "description": "Sustainable development and contribution to local content: internships, Idea Hub, sustainability and cooperation with academic and sports institutions.",
+  "path": "/social-responsibility.html",
+  "scripts": ["reveal", "nav", "footer"],
+  "hero": {
+    "breadcrumbs": [
+      { "label": "Home", "href": "/" },
+      { "label": "About", "href": "/about.html" },
+      { "label": "Social responsibility" }
+    ],
+    "title": "Social responsibility",
+    "lead": "Sustainable development and contribution to local content.",
+    "background": { "src": "/src/images/pages/social-hero.jpg", "alt": "", "width": 1920, "height": 1280 }
+  },
+  "directions": {
+    "head": {
+      "title": "Social responsibility is our work, not a programme",
+      "lead": "At SUPROS, social responsibility is part of how we operate: we invest in education, support engineering innovation, create opportunities for young professionals and help local communities grow.",
+      "leadSize": "note"
+    },
+    "tiles": [
+      { "title": "Internships", "text": "Practical experience and mentorship for students on real industrial projects.", "link": "See careers", "href": "/internships.html", "tone": "dark",
+        "image": { "src": "/src/images/pages/dir-internships.jpg", "alt": "SUPROS engineers with interns at the Atyrau workshop", "width": 810, "height": 540 } },
+      { "title": "Idea Hub", "text": "Ideas that improve processes and bring new technologies into engineering.", "link": "Have an idea?", "href": "/idea-hub.html", "tone": "soft",
+        "image": { "src": "/src/images/pages/dir-idea-hub.jpg", "alt": "Student engineering team with the SUPROS banner after a technical inspection", "width": 753, "height": 394 } },
+      { "title": "Sustainability", "text": "Energy efficiency and responsible use of resources through engineering and advanced insulation.", "href": "/sustainability.html", "tone": "strong",
+        "image": { "src": "/src/images/pages/sustainability-photo.jpg", "alt": "Insulated pipelines with turquoise jacketing", "width": 810, "height": 540 } },
+      { "title": "Cooperation with academic and sports institutions", "text": "Long-term support for universities, student engineering teams, science and local sports.", "link": "Propose a partnership", "href": "/education-science-sports.html", "tone": "dark",
+        "image": { "src": "/src/images/pages/dir-science-sports.jpg", "alt": "Student-built robot with SUPROS branding", "width": 810, "height": 540 } }
+    ]
+  },
+  "contact": {
+    "title": "Have an idea?",
+    "lead": "Ideas that improve processes and bring new technologies into engineering — from employees, students and partners.",
+    "request": { "label": "Your idea", "placeholder": "What would you improve and how" },
+    "submit": "Request references"
+  }
+}

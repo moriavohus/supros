@@ -1,0 +1,13 @@
+{#- T_DeptCard: контакт отдела (Figma Web/Contact card 2635:12682) — название Caps сверху,
+    телефон и почта (или адрес) Subtitle снизу. card: title, tone (soft | accent), lines [{text, href}]. Ставится в <ul>. -#}
+{% macro DeptCard(card) -%}
+<li class="T_DeptCard T_DeptCard--{{ card.tone or 'soft' }}">
+  <h2 class="Caps">{{ card.title }}</h2>
+  <p class="Subtitle mBody">
+    {% for line in card.lines %}
+    {% if line.href %}<a href="{{ line.href }}">{{ line.text }}</a>{% else %}{{ line.text }}{% endif %}{% if not loop.last %}<br />{% endif %}
+
+    {% endfor %}
+  </p>
+</li>
+{%- endmacro %}

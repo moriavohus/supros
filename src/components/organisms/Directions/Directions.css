@@ -1,0 +1,45 @@
+/* ===== O_Directions ===== */
+/* Две половины (Figma 2816:37281): слева белая плитка-заголовок с полем
+   64 сверху (Title 40 и подводка Note), справа стопка плиток направлений
+   до края окна. Заголовок прилипает под шапкой, пока идёт стопка. */
+
+.O_Directions {
+  background: var(--color-surface);
+
+  .M_DirectionsHead {
+    grid-column: 1 / 3;
+
+    .M_HeadTile {
+      position: sticky;
+      top: var(--pin-top);
+      padding: var(--space-8) var(--tile-pad) var(--tile-pad) 0;
+    }
+  }
+
+  .M_DirectionList {
+    grid-column: 3 / 5;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .O_Directions {
+    .M_DirectionsHead,
+    .M_DirectionList {
+      grid-column: 1 / -1;
+    }
+
+    .M_DirectionsHead .M_HeadTile {
+      position: static;
+      padding: var(--space-6) 0 var(--space-5);
+    }
+
+    .M_DirectionList {
+      margin-left: calc(-1 * var(--grid-margin));
+    }
+
+    .M_DirectionPanel {
+      padding-left: var(--grid-margin);
+    }
+  }
+}

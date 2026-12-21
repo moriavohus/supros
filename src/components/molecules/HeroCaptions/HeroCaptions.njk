@@ -1,0 +1,15 @@
+{#- M_HeroCaptions: подписи к снимкам слайдера первого экрана, по одной на
+    снимок, в том же порядке (hero.js переключает data-active) -#}
+{% from "atoms/Tag/Tag.njk" import Tag %}
+{% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
+{% macro HeroCaptions(captions) -%}
+<div class="M_HeroCaptions">
+  {% for caption in captions %}
+  <div class="M_HeroCaption"{% if loop.first %} data-active{% endif %}>
+    <h3 class="Title Title--l" data-reveal>{{ caption.title }}</h3>
+    {% if caption.tag %}{{ Tag(caption.tag) }}{% endif %}
+    {{ LinkLine(caption.link) }}
+  </div>
+  {% endfor %}
+</div>
+{%- endmacro %}

@@ -1,0 +1,16 @@
+/* ===== A_Eyebrow ===== */
+/* Квадрат 8 цвета accent-strong и подпись Caps через 8 (Figma 2659:15380). */
+
+.A_Eyebrow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+
+  &::before {
+    content: '';
+    flex: none;
+    width: var(--size-mark);
+    height: var(--size-mark);
+    background: var(--color-accent-strong);
+  }
+}

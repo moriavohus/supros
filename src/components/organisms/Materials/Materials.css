@@ -1,0 +1,71 @@
+/* ===== O_Materials ===== */
+/* Materials Supply (Figma 1Zd6…:163:805). Слева на две колонки бокс с
+   текстом, его фон — видеообзор склада от края окна до середины секции.
+   Справа на две колонки, до края окна, столбиком стоят плитки: две
+   стеклянные с цифрами и бирюзовая с продуктами; под стеклом — снимок
+   склада с высоты. Высоту секции задают плитки, бокс с текстом
+   тянется на неё же. */
+
+.O_Materials {
+  position: relative;
+  isolation: isolate;
+  align-items: start;
+  overflow: clip;
+  color: var(--color-text-inverse);
+
+  .M_SectionHead {
+    position: relative;
+    isolation: isolate;
+    grid-column: span 2;
+    align-self: stretch;
+    padding-block: var(--grid-margin);
+    padding-right: var(--grid-margin);
+  }
+
+  /* видео — от края окна (поле страницы слева) до конца бокса; притемнено
+     на 20%, чтобы белый текст поверх читался */
+  .A_SupplyVideo {
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: calc(-1 * var(--grid-margin));
+    width: calc(100% + var(--grid-margin));
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.8);
+  }
+
+  .M_SupplyTiles {
+    display: flex;
+    grid-column: span 2;
+    flex-direction: column;
+    background: url('/src/images/supply/aerial.jpg') center / cover;
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* ----- O_Materials (Figma 1Zd6…:1:2000): бокс с видео высотой 300, под
+     ним плитки во всю ширину одна под другой ----- */
+  .O_Materials .M_SectionHead {
+    min-height: var(--height-supply-head-m);
+    padding-block: var(--space-6-25) var(--tile-pad);
+    padding-right: 0;
+
+    /* бокс во всю ширину — видео до краёв окна с обеих сторон */
+    .A_SupplyVideo {
+      width: calc(100% + 2 * var(--grid-margin));
+    }
+
+    /* лид прижат к заголовку: в макете они парой с шагом 8 */
+    h2 + p {
+      margin-top: calc(var(--space-1) - var(--space-3));
+    }
+  }
+
+  .O_Materials .M_SupplyTiles {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

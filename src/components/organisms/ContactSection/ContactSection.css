@@ -1,0 +1,96 @@
+/* ===== O_ContactSection ===== */
+/* Белая полоса (Figma 2637:12645): слева заголовок Display 64 сверху и
+   плашки контактов снизу (две в ряд, адрес во всю ширину, зазор 4); справа
+   форма с полями 60 / 80 / 60 / 30 от края окна. Подписи полей Body 16,
+   подсказки серые, согласие Note 14 с чекбоксом 20. */
+
+.O_ContactSection {
+  background: var(--color-surface);
+  color: var(--color-ink);
+
+  .M_ContactIntro {
+    display: flex;
+    grid-column: 1 / 3;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-5);
+    padding-block: var(--space-7-5);
+    padding-right: var(--tile-pad);
+  }
+
+  /* заголовок и лид через 24 (Figma «Head» 2734:3842) */
+  .M_ContactHead {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .M_ContactChips {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-half);
+
+    .M_ContactChip:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
+  }
+
+  .M_RequestForm {
+    grid-column: 3 / 5;
+    padding: var(--space-7-5) var(--space-10) var(--space-7-5) var(--tile-pad);
+  }
+
+  .A_Input::placeholder {
+    color: var(--color-text-muted);
+  }
+
+  .A_Consent {
+    --size-control: var(--size-checkbox-l);
+
+    flex: 1;
+    align-items: flex-start;
+    gap: var(--space-1-5);
+    padding-inline: 0;
+
+    a {
+      color: var(--color-accent-dark);
+    }
+  }
+}
+
+
+@media (max-width: 1024px) {
+  /* контакты над формой */
+  .O_ContactSection {
+    .M_ContactIntro,
+    .M_RequestForm {
+      grid-column: 1 / -1;
+    }
+
+    .M_ContactIntro {
+      padding-right: 0;
+      padding-bottom: 0;
+    }
+
+    .M_RequestForm {
+      margin-left: calc(-1 * var(--grid-margin));
+      padding-inline: var(--grid-margin);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .O_ContactSection {
+    .M_ContactIntro {
+      padding-top: var(--space-6-25);
+    }
+
+    .M_ContactChips {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .M_RequestForm {
+      padding-block: var(--space-5) var(--space-6-25);
+    }
+  }
+}

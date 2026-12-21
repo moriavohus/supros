@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" fill="none" overflow="visible" aria-hidden="true" focusable="false"><path d="M31.1091 108.891C23.4172 101.199 18.179 91.3989 16.0568 80.73C13.9346 70.061 15.0238 59.0023 19.1866 48.9524C23.3494 38.9025 30.3989 30.3126 39.4436 24.2692C48.4883 18.2257 59.122 15 70 15C80.878 15 91.5117 18.2257 100.556 24.2692C109.601 30.3126 116.651 38.9025 120.813 48.9524C124.976 59.0023 126.065 70.061 123.943 80.73C121.821 91.3989 116.583 101.199 108.891 108.891L107.83 107.83C115.312 100.348 120.408 90.8153 122.472 80.4373C124.536 70.0593 123.477 59.3023 119.428 49.5264C115.378 39.7506 108.521 31.395 99.723 25.5164C90.925 19.6377 80.5813 16.5 70 16.5C59.4187 16.5 49.075 19.6377 40.277 25.5164C31.479 31.395 24.6217 39.7506 20.5724 49.5264C16.5232 59.3023 15.4637 70.0593 17.528 80.4373C19.5923 90.8153 24.6877 100.348 32.1698 107.83L31.1091 108.891Z" fill="var(--ill-arc)" />
+<circle cx="70" cy="70" r="40" fill="var(--ill-shape)" />
+<circle cx="36.7656" cy="103.234" r="2" fill="var(--ill-hatch)" />
+<circle cx="26.5781" cy="87.9863" r="1" fill="var(--ill-hatch)" />
+<circle cx="23" cy="70" r="1" fill="var(--ill-hatch)" />
+<circle cx="26.5781" cy="52.0137" r="2" fill="var(--ill-hatch)" />
+<circle cx="36.7656" cy="36.7656" r="1" fill="var(--ill-hatch)" />
+<circle cx="52.0137" cy="26.5781" r="1" fill="var(--ill-hatch)" />
+<circle cx="70" cy="23" r="2" fill="var(--ill-hatch)" />
+<circle cx="87.9863" cy="26.5781" r="1" fill="var(--ill-hatch)" />
+<circle cx="103.234" cy="36.7656" r="1" fill="var(--ill-hatch)" />
+<circle cx="113.422" cy="52.0137" r="2" fill="var(--ill-hatch)" />
+<circle cx="117" cy="70" r="1" fill="var(--ill-hatch)" />
+<circle cx="113.422" cy="87.9863" r="1" fill="var(--ill-hatch)" />
+<circle cx="103.234" cy="103.234" r="2" fill="var(--ill-hatch)" />
+<rect x="70" y="70" width="38" height="1.5" transform="rotate(-40 70 70)" fill="var(--ill-dot)" />
+<circle cx="70" cy="70" r="4" fill="var(--ill-dot)" />
+</svg>

@@ -1,0 +1,423 @@
+{
+  "title": "SUPROS — engineering and insulation for industry",
+  "description": "Specification review, thermal calculations and quantity take-off from drawings. Insulation materials supplied from stock in Atyrau.",
+  "path": "/index.html",
+  "scripts": [
+    "loader",
+    "reveal",
+    "counter",
+    "video",
+    "nav",
+    "hero",
+    "footer"
+  ],
+  "hero": {
+    "slides": [
+      {
+        "src": "/src/images/hero/pipe-closeup.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      {
+        "src": "/src/images/hero/plant-pipes.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      {
+        "src": "/src/images/hero/air-ducts.jpg",
+        "width": 975,
+        "height": 648
+      }
+    ],
+    "title": "Smarter engineering \nfor industry",
+    "lead": "Engineering, digital technologies and advanced insulation solutions for safer, more energy-efficient industrial operations.",
+    "button": {
+      "label": "Explore Solutions",
+      "href": "/solutions.html"
+    },
+    "captions": [
+      {
+        "title": "Efficiency begins with calculations",
+        "tag": "AI-powered",
+        "link": {
+          "label": "Explore AI-powered MTO",
+          "href": "/solutions.html#material-take-off"
+        }
+      },
+      {
+        "title": "The right insulation for every line",
+        "link": {
+          "label": "Explore Thermal Calculations",
+          "href": "/solutions.html#thermal-calculations"
+        }
+      },
+      {
+        "title": "Insulation from our own warehouse in Atyrau",
+        "link": {
+          "label": "Explore Materials Supply",
+          "href": "/solutions.html#materials-supply"
+        }
+      }
+    ]
+  },
+  "about": {
+    "label": "About SUPROS",
+    "lead": "SUPROS is a Kazakhstan-based engineering and supply company specializing in industrial thermal insulation and energy efficiency.",
+    "paragraphs": [
+      "We combine engineering expertise, digital technologies and advanced insulation materials to help industrial companies reduce heat loss, optimize resource consumption and improve operational efficiency.",
+      "Our solutions support major projects across Kazakhstan's oil and gas, petrochemical and other industrial sectors."
+    ],
+    "link": {
+      "label": "Read More",
+      "href": "/about.html"
+    }
+  },
+  "numbers": {
+    "label": "SUPROS \nin numbers",
+    "stats": [
+      {
+        "value": "NIA",
+        "caption": "Only NIA member in Kazakhstan",
+        "mods": [
+          "pale"
+        ],
+        "mobileOnly": true,
+        "count": false
+      },
+      {
+        "value": "500+",
+        "caption": "Completed projects",
+        "mods": [
+          "pale",
+          "m-white"
+        ],
+        "bleed": "Sm"
+      },
+      {
+        "value": "50+",
+        "caption": "Qualified specialists",
+        "mods": [
+          "mid"
+        ],
+        "bleed": "Sm"
+      },
+      {
+        "value": "826 m²",
+        "caption": "Warehouse in Atyrau",
+        "mods": [
+          "pale",
+          "low"
+        ],
+        "bleed": "End"
+      }
+    ]
+  },
+  "clients": {
+    "id": "clients",
+    "title": "Trusted by",
+    "lead": "Leading companies in Kazakhstan's oil and gas, petrochemical and energy sectors.",
+    "link": {
+      "label": "View Our Clients",
+      "href": "/about.html#clients"
+    },
+    "listLabel": "Clients"
+  },
+  "band": {
+    "title": "Our service areas"
+  },
+  "disciplines": {
+    "badge": "1",
+    "title": "Service \ndisciplines",
+    "lead": "Three directions — one chain: engineering produces an accurate materials list, our warehouse supplies it, and training confirms our expertise.",
+    "cards": [
+      {
+        "title": "Industrial insulation",
+        "lead": "Thermal and acoustic protection for piping, vessels and equipment.",
+        "icon": "thermal",
+        "href": "/industrial-insulation.html"
+      },
+      {
+        "title": "Refractory services",
+        "lead": "High-temperature lining work for fired process equipment.",
+        "tone": "pale",
+        "href": "/refractory-services.html"
+      },
+      {
+        "title": "Passive fire protection",
+        "lead": "Protection of critical steel and equipment against specified fire scenarios.",
+        "tone": "bright",
+        "href": "/passive-fire-protection.html"
+      },
+      {
+        "title": "Protective coatings",
+        "lead": "Surface protection for industrial steelwork, piping, tanks and pipeline joints.",
+        "href": "/protective-coatings.html"
+      }
+    ],
+    "linkLabel": "Learn More"
+  },
+  "chain": {
+    "title": "How we work",
+    "lead": "Three directions — one chain",
+    "steps": [
+      {
+        "icon": "chain-list",
+        "title": "Material Take-off",
+        "text": "Quantities prepared using project isometrics."
+      },
+      {
+        "icon": "chain-search",
+        "title": "Material Selection",
+        "text": "Specification-based selection and approval support.",
+        "tone": "white"
+      },
+      {
+        "icon": "chain-truck",
+        "title": "Material Supply",
+        "text": "Procurement aligned to approved project requirements."
+      }
+    ]
+  },
+  "training": {
+    "id": "training",
+    "badge": "2",
+    "title": "We train \nthe industry",
+    "text": "SUPROS trains industry professionals and technical university students in industrial thermal insulation — from thermal calculations and material selection to system design and installation. As Kazakhstan's only member of the National Insulation Association (NIA), we bring international best practices to local industry.",
+    "link": {
+      "label": "Explore Training Programs",
+      "href": "/solutions.html#training"
+    },
+    "image": {
+      "src": "/src/images/training/pipe-insulation.svg",
+      "alt": "Isometric drawing of an insulated pipe",
+      "width": 393,
+      "height": 450
+    }
+  },
+  "materials": {
+    "id": "materials",
+    "badge": "3",
+    "title": "Materials supply",
+    "lead": "SUPROS supplies thermal insulation materials from leading international manufacturers, matched to your project specifications and delivered on time from our own warehouse in Atyrau.",
+    "video": {
+      "poster": "/video/warehouse-poster.jpg",
+      "width": 720,
+      "height": 1280,
+      "sources": [
+        {
+          "src": "/video/warehouse.webm",
+          "type": "video/webm"
+        },
+        {
+          "src": "/video/warehouse.mp4",
+          "type": "video/mp4"
+        }
+      ]
+    },
+    "warehouse": {
+      "value": "826 m²",
+      "caption": "Warehouse in Atyrau"
+    },
+    "partners": {
+      "value": "10",
+      "caption": "Manufacturing partners",
+      "listLabel": "Our Manufacturing Partners",
+      "copies": 3,
+      "logos": [
+        {
+          "src": "/src/images/supply/rockwool.png",
+          "alt": "ROCKWOOL",
+          "width": 80,
+          "height": 15
+        },
+        {
+          "src": "/src/images/supply/paroc.png",
+          "alt": "PAROC",
+          "width": 80,
+          "height": 16
+        },
+        {
+          "src": "/src/images/supply/saint-gobain.png",
+          "alt": "Saint-Gobain",
+          "width": 59,
+          "height": 25
+        },
+        {
+          "src": "/src/images/supply/foamglas.png",
+          "alt": "FOAMGLAS",
+          "width": 80,
+          "height": 11
+        }
+      ]
+    },
+    "products": {
+      "title": "100+ products",
+      "listLabel": "Explore Our Materials",
+      "items": [
+        {
+          "src": "/src/images/supply/mineral-wool.png",
+          "width": 70,
+          "height": 67
+        },
+        {
+          "src": "/src/images/supply/mineral-wool.png",
+          "width": 70,
+          "height": 67
+        },
+        {
+          "src": "/src/images/supply/mineral-wool.png",
+          "width": 70,
+          "height": 67
+        },
+        {
+          "src": "/src/images/supply/mineral-wool.png",
+          "width": 70,
+          "height": 67
+        },
+        {
+          "src": "/src/images/supply/mineral-wool.png",
+          "width": 70,
+          "height": 67
+        },
+        {
+          "src": "/src/images/supply/mineral-wool.png",
+          "width": 70,
+          "height": 67
+        },
+        {
+          "src": "/src/images/supply/mineral-wool.png",
+          "width": 70,
+          "height": 67
+        },
+        {
+          "src": "/src/images/supply/mineral-wool.png",
+          "width": 70,
+          "height": 67
+        },
+        {
+          "src": "/src/images/supply/mineral-wool.png",
+          "width": 70,
+          "height": 67
+        }
+      ],
+      "link": {
+        "label": "Explore Materials",
+        "href": "/solutions.html#materials-supply"
+      }
+    }
+  },
+  "social": {
+    "id": "social",
+    "title": "Social responsibility is our work, \nnot a programme",
+    "lead": "At SUPROS, social responsibility is part of how we operate: we invest in education, support engineering innovation, create opportunities for young professionals and help local communities grow.",
+    "cards": [
+      {
+        "title": "Sustainability",
+        "lead": "Energy efficiency and responsible use of resources through engineering and advanced insulation.",
+        "image": {
+          "src": "/src/images/social/sustainability.jpg",
+          "width": 810,
+          "height": 540
+        },
+        "link": "Learn More",
+        "href": "/sustainability.html"
+      },
+      {
+        "title": "Internships",
+        "lead": "Practical experience and mentorship for students on real industrial projects.",
+        "image": {
+          "src": "/src/images/social/internships.jpg",
+          "width": 810,
+          "height": 540
+        },
+        "link": "Learn More",
+        "href": "/internships.html"
+      },
+      {
+        "title": "Idea Hub",
+        "lead": "Ideas that improve processes and bring new technologies into engineering.",
+        "image": {
+          "src": "/src/images/social/idea-hub.jpg",
+          "width": 753,
+          "height": 394
+        },
+        "link": "Learn More",
+        "href": "/idea-hub.html"
+      },
+      {
+        "title": "Education, science & sports",
+        "lead": "Long-term support for universities, student engineering teams, science and local sports.",
+        "image": {
+          "src": "/src/images/social/science-sports.jpg",
+          "width": 810,
+          "height": 540
+        },
+        "link": "Explore Partnerships",
+        "href": "/education-science-sports.html"
+      }
+    ]
+  },
+  "projects": {
+    "hidden": true,
+    "title": "Projects",
+    "lead": "Selected cases: what the client asked for, what we did and what came out of it.",
+    "items": [
+      {
+        "title": "Gas processing plant, Atyrau region",
+        "facts": [
+          [
+            "Task",
+            "Thermal calculation and take-off for steam tracing lines."
+          ],
+          [
+            "Scope",
+            "12 km of piping, hot insulation with aluminium cladding."
+          ],
+          [
+            "Result",
+            "Heat loss cut by a quarter, materials shipped from stock."
+          ]
+        ]
+      },
+      {
+        "title": "Cryogenic storage, Caspian coast",
+        "facts": [
+          [
+            "Task",
+            "Cold service insulation for LNG receiving equipment."
+          ],
+          [
+            "Scope",
+            "Cellular glass with vapour barrier, 1 800 m² of surface."
+          ],
+          [
+            "Result",
+            "No condensation on the cold bridges after the first winter."
+          ]
+        ]
+      },
+      {
+        "title": "Refinery furnace section, West Kazakhstan",
+        "facts": [
+          [
+            "Task",
+            "Insulation audit and replacement schedule under revamp."
+          ],
+          [
+            "Scope",
+            "Survey of 340 positions, take-off and procurement package."
+          ],
+          [
+            "Result",
+            "Repair scope planned without stopping the neighbouring unit."
+          ]
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "id": "request",
+    "title": "Contact us",
+    "lead": "Tell us about your project. Our team will help you identify the right engineering solution, estimate material quantities or prepare a supply proposal."
+  }
+}

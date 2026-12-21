@@ -1,0 +1,28 @@
+.T_ChainStep {
+  min-height: var(--height-block);
+  background: var(--color-accent-soft);
+
+  .A_Icon {
+    color: var(--color-accent-light);
+  }
+
+  .M_CardHead {
+    gap: var(--space-1-5);
+  }
+
+  .A_CardLead {
+    color: var(--color-accent-light);
+  }
+}
+
+.T_ChainStep--white {
+  background: var(--color-surface);
+}
+
+
+@media (max-width: 768px) {
+  .T_ChainStep {
+    min-height: 0;
+    gap: var(--space-5);
+  }
+}

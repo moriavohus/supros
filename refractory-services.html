@@ -1,0 +1,16 @@
+{% extends "layouts/Base/Base.njk" %}
+{% from "organisms/ServiceHero/ServiceHero.njk" import ServiceHero %}
+{% from "organisms/ServiceIntro/ServiceIntro.njk" import ServiceIntro %}
+{% from "organisms/Scope/Scope.njk" import Scope %}
+{% from "organisms/Systems/Systems.njk" import Systems %}
+{% from "organisms/AllServices/AllServices.njk" import AllServices %}
+{% from "organisms/ContactSection/ContactSection.njk" import ContactSection %}
+
+{% block content %}
+{{ ServiceHero(page.hero) }}
+{{ ServiceIntro(page.intro) }}
+{{ Scope(page.scope) }}
+{{ Systems(page.systems) }}
+{{ AllServices(site.serviceIndex, site.services, page.slug) }}
+{{ ContactSection(site.contactSection) }}
+{% endblock %}

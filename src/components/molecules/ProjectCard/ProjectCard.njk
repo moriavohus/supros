@@ -1,0 +1,14 @@
+{#- T_Project: кейс — название и факты (задача, объём, результат) -#}
+{% macro ProjectCard(project) -%}
+<article class="T_Card T_Project">
+  <h3 class="Title">{{ project.title }}</h3>
+  <dl class="M_ProjectFacts">
+    {% for fact in project.facts %}
+    <div class="A_Fact">
+      <dt class="Small">{{ fact[0] }}</dt>
+      <dd class="Body">{{ fact[1] }}</dd>
+    </div>
+    {% endfor %}
+  </dl>
+</article>
+{%- endmacro %}

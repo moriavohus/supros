@@ -1,0 +1,26 @@
+/* ===== O_Projects ===== */
+/* Тёмная панель кейсов; сейчас скрыта — в макете главной её нет. */
+
+.O_Projects {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding: var(--space-8) var(--grid-margin);
+  background: var(--color-bg-inverse);
+  color: var(--color-text-inverse);
+
+  .M_SectionHead p {
+    color: var(--color-text-inverse-muted);
+  }
+
+  .M_ProjectList {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .M_ProjectFacts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
+}

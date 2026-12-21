@@ -1,0 +1,8 @@
+{#- O_ClientStrip: заголовок и лента логотипов клиентов (Figma 2816:36799). strip: id, title, listLabel; logos — site.clientLogos -#}
+{% from "molecules/Marquee/Marquee.njk" import Marquee %}
+{% macro ClientStrip(strip, logos) -%}
+<section class="O_ClientStrip" id="{{ strip.id }}">
+  <h2 class="Title Title--l Title--medium mHeading" data-reveal>{{ strip.title }}</h2>
+  {{ Marquee({ logos: logos, variant: 'clients', itemClass: 'A_ClientLogo', label: strip.listLabel, copies: 2 }) }}
+</section>
+{%- endmacro %}

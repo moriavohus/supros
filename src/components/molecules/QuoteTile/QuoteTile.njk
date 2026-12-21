@@ -1,0 +1,16 @@
+{#- T_QuoteTile: отзыв из письма (Figma Web/Quote tile 2737:4384) — кавычка, текст, черта, автор и должность.
+    quote: text, name, role; class — раскладка снаружи. Ставится в <ul>. -#}
+{% macro QuoteTile(quote, class='') -%}
+<li class="T_QuoteTile{% if class %} {{ class }}{% endif %}">
+  <figure>
+    <blockquote>
+      <span class="Display" aria-hidden="true">“</span>
+      <p class="Body Body--l">{{ quote.text }}</p>
+    </blockquote>
+    <figcaption>
+      <span class="Body Body--l">{{ quote.name }}</span>
+      <span class="Note">{{ quote.role }}</span>
+    </figcaption>
+  </figure>
+</li>
+{%- endmacro %}

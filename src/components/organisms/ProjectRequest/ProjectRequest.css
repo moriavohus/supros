@@ -1,0 +1,113 @@
+/* ===== O_ProjectRequest ===== */
+/* Белая полоса (Figma 2816:38006): слева поля 64, заголовок Display 64
+   бирюзой шириной 560, внизу подпись отдела и контакты; справа форма с
+   полями 80 / 60 / 64, шаг 28 — поля в ряд через 24. */
+
+.O_ProjectRequest {
+  background: var(--color-surface);
+  color: var(--color-ink);
+
+  .M_RequestIntro {
+    display: flex;
+    grid-column: 1 / 3;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding-block: var(--space-8);
+    padding-right: var(--tile-pad);
+
+    h2 {
+      max-width: var(--size-request-title);
+      color: var(--color-accent-deep);
+    }
+
+    a {
+      color: var(--color-accent-dark);
+    }
+  }
+
+  .M_RequestContact {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .M_RequestForm {
+    display: flex;
+    grid-column: 3 / 5;
+    flex-direction: column;
+    gap: var(--space-3-5);
+    padding-block: var(--space-10) var(--space-8);
+
+    .M_FieldList {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-3-5) var(--space-3);
+    }
+
+    .A_Field--wide {
+      grid-column: 1 / -1;
+    }
+
+    .A_Input::placeholder {
+      color: var(--color-text-muted);
+    }
+
+    .M_FormActions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-3);
+    }
+
+    .A_Consent {
+      --size-control: var(--size-checkbox-l);
+
+      flex: 1;
+      align-items: flex-start;
+      gap: var(--space-1-5);
+      padding-inline: 0;
+
+      a {
+        color: var(--color-accent-dark);
+      }
+    }
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .O_ProjectRequest {
+    .M_RequestIntro,
+    .M_RequestForm {
+      grid-column: 1 / -1;
+    }
+
+    .M_RequestIntro {
+      margin-right: calc(-1 * var(--grid-margin));
+      padding-bottom: 0;
+    }
+
+    .M_RequestForm {
+      margin-left: calc(-1 * var(--grid-margin));
+      padding-top: var(--space-5);
+      padding-left: var(--grid-margin);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .O_ProjectRequest {
+    .M_RequestIntro {
+      padding-top: var(--space-6-25);
+    }
+
+    .M_RequestForm {
+      padding-bottom: var(--space-6-25);
+
+      .M_FieldList {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  }
+}

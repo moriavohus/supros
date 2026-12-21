@@ -1,0 +1,13 @@
+{#- O_MapBlock: схема с офисом (Figma Web/Map 2637:12726) — улицы-заглушка, метка офиса в центре
+    и карточка места со ссылкой на карты. map: place, address, action {label, href}.
+    TODO: живую карту подключить, когда будет выбран сервис (Яндекс / Google) — нужен ключ и согласие на cookies -#}
+{% macro MapBlock(map) -%}
+<section class="O_MapBlock" aria-label="{{ map.place }}">
+  <span class="M_MapPin" aria-hidden="true"></span>
+  <div class="M_PlaceCard">
+    <p class="Caps">{{ map.place }}</p>
+    <p class="Subtitle mBody">{{ map.address }}</p>
+    <a class="Body Body--l" href="{{ map.action.href }}" target="_blank" rel="noopener">{{ map.action.label }}</a>
+  </div>
+</section>
+{%- endmacro %}

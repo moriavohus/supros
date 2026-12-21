@@ -1,0 +1,16 @@
+{% extends "layouts/Base/Base.njk" %}
+{% from "organisms/PageHero/PageHero.njk" import PageHero %}
+{% from "organisms/ServiceIntro/ServiceIntro.njk" import ServiceIntro %}
+{% from "organisms/Systems/Systems.njk" import Systems %}
+{% from "organisms/HeadRows/HeadRows.njk" import HeadRows %}
+{% from "organisms/FileList/FileList.njk" import FileList %}
+{% from "organisms/ContactSection/ContactSection.njk" import ContactSection %}
+
+{% block content %}
+{{ PageHero(page.hero) }}
+{{ ServiceIntro(page.intro) }}
+{{ Systems(page.process) }}
+{{ HeadRows(page.controls) }}
+{{ FileList(page.documents) }}
+{{ ContactSection(site.contactSection, page.contact) }}
+{% endblock %}

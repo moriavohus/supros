@@ -1,0 +1,47 @@
+/* ===== O_ProjectsGrid ===== */
+/* Общее фото под затемнением ink-30, поверх плитки 330 по четыре в ряд
+   (Figma 2816:36621). Крайние плитки ряда шире на поле страницы, их
+   текст — на поле страницы от края окна. */
+
+.O_ProjectsGrid {
+  position: relative;
+  isolation: isolate;
+
+  > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: var(--color-ink-30);
+  }
+
+  .M_ProjectList {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+
+@media (max-width: 768px) {
+  .O_ProjectsGrid .M_ProjectList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .O_ProjectsGrid .T_ProjectTile {
+    grid-column: auto;
+    min-height: var(--height-scope);
+    margin-inline: calc(-1 * var(--grid-margin));
+
+    a,
+    &.T_ProjectTile--figure {
+      padding-inline: var(--grid-margin);
+    }
+  }
+}

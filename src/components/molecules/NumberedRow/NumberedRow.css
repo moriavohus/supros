@@ -1,0 +1,31 @@
+/* ===== M_NumberedRow ===== */
+/* Поля 30, справа 60 до края окна; линия снизу на 10%; номер в колонке
+   40 цветом accent-mid, текст accent-deep (Figma 2816:36519). */
+
+.M_NumberedRow {
+  display: grid;
+  grid-template-columns: var(--size-row-number) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-3-75);
+  padding: var(--tile-pad) var(--grid-margin) var(--tile-pad) var(--tile-pad);
+  border-bottom: var(--hairline) solid var(--color-line-accent);
+  color: var(--color-accent-deep);
+
+  .Caps {
+    color: var(--color-accent-mid);
+  }
+}
+
+/* метка над текстом через 24 */
+.M_NumberedRow--labelled {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+
+@media (max-width: 768px) {
+  .M_NumberedRow {
+    gap: var(--space-2);
+    padding-inline: var(--grid-margin);
+  }
+}

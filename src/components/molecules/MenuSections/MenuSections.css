@@ -1,0 +1,103 @@
+/* ===== M_MenuGroup ===== */
+/* Раздел меню в шапке — <details>: строка с названием и стрелкой, по
+   наведению или клику под ней раскрывается панель в стиле мобильного меню —
+   затемнение с размытием, пункты по 48. Так устроены разделы O_Menu и выбор
+   языка у логотипа; ссылка без подпунктов оформлена той же строкой. */
+
+.M_MenuGroup {
+  position: relative;
+}
+
+.A_MenuSummary {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  gap: var(--space-1);
+  padding-inline: var(--space-2-75);
+  color: var(--color-accent-deep);
+  white-space: nowrap;
+  list-style: none;
+  cursor: pointer;
+  transition: color var(--transition-fast);
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: var(--color-accent);
+  }
+}
+
+/* у открытого раздела стрелка смотрит вверх */
+.M_MenuGroup[open] > .A_MenuSummary .A_Chevron {
+  transform: translateY(var(--stroke)) rotate(-135deg);
+}
+
+.M_MenuLinks {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: max-content;
+  min-width: 100%;
+  max-width: var(--size-dropdown);
+  margin: 0;
+  padding: var(--space-1) var(--space-2);
+  list-style: none;
+  background: var(--color-scrim);
+  color: var(--color-text-inverse);
+  border-radius: 0 0 var(--radius-m) var(--radius-m);
+  backdrop-filter: blur(var(--blur-l));
+}
+
+.A_MenuLink {
+  display: flex;
+  min-height: var(--height-accordion);
+  align-items: center;
+  gap: var(--space-1);
+  color: inherit;
+  transition: opacity var(--transition-fast);
+
+  &:hover,
+  &:focus-visible {
+    opacity: 0.7;
+  }
+}
+
+
+@media (max-width: 1279px) {
+  /* Аккордеон разделов — один и тот же в раскрытом меню и в футере: строка
+     раздела 56 с плюсом или минусом в квадрате, подпункты строками по 48 на
+     подложке со скруглением, под открытым разделом шаг 8. Раскрытие плавное
+     (accordion.js). height: 100% нужен строке шапки; в колонке Safari
+     считает его от высоты самого раздела, строка раздувается, а подпункты
+     вылезают поверх соседних разделов — поэтому auto. */
+  :is(.O_Menu, .O_Footer) {
+    .A_MenuSummary {
+      height: auto;
+      align-self: stretch;
+      min-height: var(--height-menu-row);
+      justify-content: space-between;
+      gap: var(--space-2);
+      padding-inline: 0;
+      color: inherit;
+    }
+
+    .M_MenuLinks {
+      position: static;
+      display: block;
+      width: auto;
+      max-width: none;
+      margin-bottom: var(--space-1);
+      padding: var(--space-1) var(--space-2);
+      background: var(--color-white-08);
+      border-radius: var(--radius-m);
+      backdrop-filter: none;
+    }
+
+    .A_MenuLink {
+      min-height: var(--height-accordion);
+    }
+  }
+}

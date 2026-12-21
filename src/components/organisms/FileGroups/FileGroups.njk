@@ -1,0 +1,21 @@
+{#- O_FileGroups: документы по разделам (Figma «FOOTER/ DOCUMENTS» 2816:38369) — у раздела номер и
+    заголовок Title 40 (Web/Section head), под ним строки файлов во всю ширину.
+    groups: [{title, files [FileRow]}] -#}
+{% from "molecules/FileRow/FileRow.njk" import FileRow %}
+{% macro FileGroups(groups) -%}
+<section class="O_FileGroups W_Grid">
+  {% for group in groups %}
+  <div class="M_FileGroup">
+    <div class="M_SectionHeadline">
+      <span class="Caps" aria-hidden="true">{{ ('0' if loop.index < 10 else '') ~ loop.index }}</span>
+      <h2 class="Title Title--xl Title--tight mHeading">{{ group.title }}</h2>
+    </div>
+    <ul>
+      {% for file in group.files %}
+      {{ FileRow(file) }}
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>
+{%- endmacro %}

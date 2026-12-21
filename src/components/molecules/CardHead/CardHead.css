@@ -1,0 +1,12 @@
+/* ===== M_CardHead ===== */
+/* Название карточки и описание под ним; описание тем же цветом на 60%. */
+
+.M_CardHead {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.A_CardLead {
+  opacity: 0.6;
+}

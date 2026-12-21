@@ -1,0 +1,144 @@
+{
+  "title": "Protective Coatings — SUPROS",
+  "description": "Surface protection for industrial steelwork, piping, tanks and pipeline joints.",
+  "path": "/protective-coatings.html",
+  "slug": "protective-coatings",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "hero": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services.html"
+      },
+      {
+        "label": "Protective coatings"
+      }
+    ],
+    "title": "Protective coatings",
+    "chipsLabel": "Scope",
+    "chips": [
+      "Surface preparation",
+      "Industrial painting",
+      "Pipeline protection"
+    ],
+    "facts": [
+      {
+        "value": "NIA",
+        "caption": "Only member in Kazakhstan"
+      },
+      {
+        "value": "500+",
+        "caption": "Completed projects"
+      },
+      {
+        "value": "826 m²",
+        "caption": "Own warehouse in Atyrau"
+      }
+    ],
+    "image": {
+      "src": "/src/images/services/field-joint.jpg",
+      "alt": "Coated pipeline field joint",
+      "width": 1440,
+      "height": 667
+    },
+    "promo": {
+      "text": "Surface protection for industrial steelwork, piping, tanks and pipeline joints.",
+      "link": {
+        "label": "Request a proposal",
+        "href": "#request"
+      }
+    },
+    "trust": {
+      "text": "Same values. The same SUPROS. Additional capabilities in the field.",
+      "label": "Trusted by:",
+      "listLabel": "Manufacturing partners",
+      "logos": [
+        {
+          "src": "/src/images/supply/rockwool.png",
+          "alt": "ROCKWOOL",
+          "width": 80,
+          "height": 15
+        },
+        {
+          "src": "/src/images/supply/paroc.png",
+          "alt": "PAROC",
+          "width": 80,
+          "height": 16
+        },
+        {
+          "src": "/src/images/supply/saint-gobain.png",
+          "alt": "Saint-Gobain",
+          "width": 59,
+          "height": 25
+        },
+        {
+          "src": "/src/images/supply/foamglas.png",
+          "alt": "FOAMGLAS",
+          "width": 80,
+          "height": 11
+        }
+      ]
+    }
+  },
+  "intro": {
+    "label": "What are protective coatings by SUPROS",
+    "paragraphs": [
+      "Industrial insulation is like a “heat blanket” for factories, plants, and facilities. It involves wrapping or coating equipment—such as pipes, tanks, boilers, ovens, or even walls—with specialized materials that control heat flow. In simple terms, it keeps hot things hot, cold things cold, and prevents unwanted heat loss or gain.",
+      "This simple idea delivers powerful results. Insulating equipment reduces energy waste, lowers operating costs, and protects workers by keeping surfaces cooler and safer to touch. It also helps machinery run more reliably and extends its lifespan. Industrial insulation materials are designed to handle extreme conditions—whether very high or low temperatures, moisture, or chemicals—making them essential in industrial environments. For example, a steam pipe at a power plant might be wrapped in mineral wool or foam, much like putting on a warm coat, to trap heat, save money, and prevent dangerous surface temperatures.",
+      "At Northern Insulation AK, we specialize in protecting facilities across Alaska with high-performance industrial insulation. In a region where harsh weather and high energy costs are everyday challenges, insulation isn’t optional—it’s essential. By choosing the right insulation, businesses ensure their operations stay efficient, safe, and cost-effective."
+    ]
+  },
+  "scope": {
+    "title": "Scope of work",
+    "items": [
+      "Abrasive and mechanical preparation",
+      "Profile, cleanliness and contamination checks",
+      "Shop and site coating application",
+      "Maintenance and system repairs",
+      "Field-joint sleeves, wrapping",
+      "Liquid-applied systems and coating repairs"
+    ]
+  },
+  "systems": {
+    "eyebrow": "Types of protective coatings",
+    "titleLines": [
+      {
+        "text": "SURFACE"
+      },
+      {
+        "text": "PROTECTION",
+        "end": true
+      }
+    ],
+    "lead": "FBE is a distinct technology and requires confirmation of qualified application capability. Ask for confirmation before including FBE in the scope.",
+    "button": {
+      "label": "Talk to an engineer",
+      "href": "#request"
+    },
+    "rows": [
+      {
+        "title": "Surface preparation",
+        "illustration": "surface-preparation",
+        "text": "Abrasive and mechanical preparation; profile, cleanliness and contamination checks."
+      },
+      {
+        "title": "Industrial painting",
+        "illustration": "industrial-painting",
+        "text": "Shop and site coating application, maintenance and system repairs."
+      },
+      {
+        "title": "Pipeline protection",
+        "illustration": "pipeline-protection",
+        "text": "Field-joint sleeves, wrapping, liquid-applied systems and coating repairs."
+      }
+    ]
+  }
+}

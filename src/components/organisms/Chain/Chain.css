@@ -1,0 +1,37 @@
+/* ===== O_Chain ===== */
+/* How we work (Figma 2816:34736): белая шапка в первой колонке, справа три
+   шага цепочки на три колонки — бледный, белый, бледный. Иконка сверху,
+   название и описание прижаты к низу плитки. */
+
+.O_Chain {
+  background: var(--color-surface);
+  color: var(--color-accent-deep);
+
+  .M_ChainHead {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2-5);
+    padding-block: var(--tile-pad);
+  }
+
+  .M_ChainSteps {
+    display: grid;
+    grid-column: span 3;
+    grid-template-columns: subgrid;
+    margin-block: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* ----- O_Chain: шапка, под ней шаги столбиком ----- */
+  .O_Chain .M_ChainHead {
+    padding-block: var(--space-6-25) var(--tile-pad);
+  }
+
+  .O_Chain .M_ChainSteps {
+    grid-template-columns: 1fr;
+  }
+}

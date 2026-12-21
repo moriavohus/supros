@@ -1,0 +1,167 @@
+/* ===== T_SocialCard ===== */
+/* Карточка направления (компонент 2392:2648), два вида с одной раскладкой:
+   сверху название и описание, посередине фото (1Zd6…:1:2427) во всю ширину
+   карточки, до её краёв, снизу ссылка со стрелкой. На десктопе фото стоит
+   над текстом (order), на телефоне — между текстом и ссылкой. Default — светлый,
+   тёмный текст; бирюзовой становится карточка под курсором или в фокусе.
+
+   Раньше светлая карточка прятала фото и описание, и посетитель не знал, что
+   они есть. Теперь всё видно сразу, а наведение меняет только цвет: бирюзовая
+   заливка опускается сверху (подложка ::before масштабируется от верхнего
+   края — анимация на композиторе, раскладку не дёргает) и первой накрывает
+   текст, который в этот же момент светлеет; снимок чуть приближается. */
+
+.T_SocialCard {
+  position: relative;
+  isolation: isolate;
+  grid-column: span 1;
+  min-height: var(--height-block);
+  overflow: hidden;
+  background: var(--color-surface-soft);
+  color: var(--color-ink);
+  transition: color var(--transition-base);
+
+  /* полоска под ссылкой на светлом фоне */
+  --line-color: var(--color-ink-08);
+
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: var(--color-accent-deep);
+    transform: scaleY(0);
+    transform-origin: center top;
+    transition: transform var(--transition-base);
+  }
+
+  .M_CardHead {
+    display: grid;
+    gap: 0;
+  }
+
+  .A_CardLead {
+    padding-top: var(--space-1);
+    opacity: 0.6;
+  }
+
+  /* ссылка всегда на нижнем поле, сколько бы строк ни заняло описание */
+  .A_LinkLine {
+    margin-top: auto;
+  }
+
+  /* подложка стрелки: на светлой карточке полупрозрачная белая, на
+     бирюзовой — белая на 10%, как у остальных стрелок сайта. Отдельным
+     элементом, потому что иконка — маска цветом текста */
+  .A_IconPad {
+    display: grid;
+    border-radius: var(--radius-s);
+    background: var(--color-white-60);
+    transition: background var(--transition-base);
+  }
+
+  /* фото — шапка карточки: стоит первым, выходит на верхнее и боковые
+     поля и у всех карточек одной высоты, так что снимки идут ровной лентой */
+  .A_SocialPhoto {
+    position: relative;
+    display: block;
+    flex: none;
+    order: -1;
+    height: var(--height-social-photo);
+    overflow: hidden;
+    margin: calc(-1 * var(--tile-pad)) calc(-1 * var(--tile-pad)) 0;
+
+    /* снимок заполняет рамку, рамку задаёт раскладка карточки */
+    img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+  }
+
+  /* карточки стоят встык, как все блоки сайта; чтобы светлые не сливались в
+     одну полосу, фон чередуется через одну */
+  &:nth-child(even) {
+    background: var(--color-surface-muted);
+  }
+
+  /* у крайних карточек поле — поле страницы (см. U_Bleed*) */
+  &.U_BleedStart .A_SocialPhoto {
+    margin-left: calc(-1 * var(--grid-margin));
+  }
+
+  &.U_BleedEnd .A_SocialPhoto {
+    margin-right: calc(-1 * var(--grid-margin));
+  }
+}
+
+.T_SocialCard:hover,
+.T_SocialCard:focus-visible {
+  --line-color: var(--color-white-30);
+
+  color: var(--color-text-inverse);
+
+  &::before {
+    transform: scaleY(1);
+  }
+
+  .A_SocialPhoto img {
+    transform: scale(1.04);
+  }
+
+  .A_IconPad {
+    background: var(--color-white-10);
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* ----- O_Social (1Zd6…:1:2089): наведения нет, поэтому все карточки
+     сразу в активном виде — бирюзовые, с описанием, фото и ссылкой ----- */
+  .T_SocialCard {
+    --social-shift: 0px;
+    --line-color: var(--color-white-30);
+
+    min-height: 0;
+    gap: var(--space-2-5);
+    padding-block: var(--tile-pad);
+    color: var(--color-text-inverse);
+
+    &::before {
+      transform: scaleY(1);
+    }
+
+    .M_CardHead {
+      grid-template-rows: auto 1fr;
+    }
+
+    .A_CardLead {
+      opacity: 0.6;
+    }
+
+    .A_LinkLine {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* карточка всегда бирюзовая — подложка как у наведённой */
+    .A_IconPad {
+      background: var(--color-white-10);
+    }
+  }
+
+  /* фото во всю ширину карточки, высотой в половину ширины; место ему —
+     обычный шаг карточки */
+  .M_SocialGrid .T_SocialCard .A_SocialPhoto {
+    flex: none;
+    order: 0;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    margin: 0 calc(-1 * var(--grid-margin));
+    opacity: 1;
+    clip-path: inset(0);
+  }
+}

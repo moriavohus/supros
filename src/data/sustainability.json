@@ -1,0 +1,167 @@
+{
+  "title": "Sustainability — SUPROS",
+  "description": "Energy efficiency and responsible use of resources through engineering and advanced insulation.",
+  "path": "/sustainability.html",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "hero": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Social Responsibility",
+        "href": "/social-responsibility.html"
+      },
+      {
+        "label": "Sustainability"
+      }
+    ],
+    "title": "Sustainability",
+    "lead": "Energy efficiency and responsible use of resources through engineering and advanced insulation.",
+    "background": {
+      "src": "/src/images/pages/trainings-hero.jpg",
+      "alt": "",
+      "width": 1920,
+      "height": 1280
+    },
+    "aside": {
+      "image": {
+        "src": "/src/images/pages/sustainability-photo.jpg",
+        "alt": "Insulated pipelines with turquoise jacketing",
+        "width": 810,
+        "height": 540
+      },
+      "promo": {
+        "title": "Plan an energy-efficiency upgrade with our engineers",
+        "link": {
+          "label": "Contact us",
+          "href": "#request"
+        }
+      }
+    }
+  },
+  "statement": {
+    "label": "What we teach",
+    "text": "Well-designed insulation is one of the most effective ways to cut energy losses and emissions at industrial facilities. We design, supply and install systems that keep heat where it belongs, extend asset life and reduce waste on site."
+  },
+  "pillars": [
+    {
+      "title": "Energy efficiency",
+      "text": "Thermal calculations and insulation systems that reduce heat losses and fuel consumption."
+    },
+    {
+      "title": "Less waste",
+      "text": "Accurate take-offs and in-house fabrication in Atyrau minimise offcuts and logistics."
+    },
+    {
+      "title": "Safer sites",
+      "text": "Personnel protection and fire-safe systems that meet the HSE requirements of operating companies."
+    }
+  ],
+  "topics": {
+    "label": "Topics",
+    "items": [
+      "Heat-loss reduction",
+      "Emissions and fuel savings",
+      "Durable materials",
+      "Responsible logistics"
+    ]
+  },
+  "audience": [
+    {
+      "title": "Operating companies",
+      "text": "Audits of existing insulation and upgrade plans with measurable energy savings.",
+      "image": {
+        "src": "/src/images/pages/company-values.jpg",
+        "alt": "SUPROS hard hats and safety vests",
+        "width": 1440,
+        "height": 960
+      }
+    },
+    {
+      "title": "EPC contractors",
+      "text": "Insulation scopes that meet project energy-efficiency and HSE targets.",
+      "image": {
+        "src": "/src/images/pages/sustainability-epc.jpg",
+        "alt": "Student-built robot with SUPROS branding",
+        "width": 1094,
+        "height": 730
+      }
+    }
+  ],
+  "nia": {
+    "label": "NIA",
+    "text": "As Kazakhstan’s only member of the National Insulation Association (NIA), we bring international best practices to local industry.",
+    "link": {
+      "label": "Partners and memberships",
+      "href": "/about.html#partners"
+    }
+  },
+  "request": {
+    "id": "request",
+    "title": "Discuss a project",
+    "contact": {
+      "title": "General inquiries",
+      "lines": [
+        {
+          "text": "+7 775 393 93 25",
+          "href": "tel:+77753939325"
+        },
+        {
+          "text": "info@supros.kz",
+          "href": "mailto:info@supros.kz"
+        }
+      ]
+    },
+    "form": {
+      "action": "/contacts.html",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "autocomplete": "name",
+          "placeholder": "Your name",
+          "required": true,
+          "marked": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "autocomplete": "email",
+          "placeholder": "name@company.kz",
+          "required": true,
+          "marked": true
+        },
+        {
+          "name": "company",
+          "label": "Company",
+          "autocomplete": "organization",
+          "placeholder": "Company name",
+          "type": "text",
+          "wide": true
+        }
+      ],
+      "upload": {
+        "name": "documents",
+        "title": "Attach project documents — PDF, DOCX or DWG, up to 10 MB",
+        "hint": "Drag the file here or choose it from your computer",
+        "accept": ".pdf,.docx,.dwg"
+      },
+      "submit": "Send request",
+      "consent": {
+        "text": "I consent to the processing of my personal data in accordance with the",
+        "link": {
+          "label": "Privacy Policy",
+          "href": "/privacy.html"
+        }
+      }
+    }
+  }
+}

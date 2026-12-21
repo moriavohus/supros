@@ -1,0 +1,15 @@
+{#- O_TopicList: темы крупным списком на тёмной бирюзе (Figma «Topics» 2816:37975) — номер Title 40
+    яркой бирюзой и тема Display 64 белым, строки под линией white-30. topics: label, items -#}
+{% macro TopicList(topics) -%}
+<section class="O_TopicList W_Grid">
+  <h2 class="Overline">{{ topics.label }}</h2>
+  <ol>
+    {% for item in topics.items %}
+    <li>
+      <span class="Title Title--xl Title--tight mHeading" aria-hidden="true">{{ ('0' if loop.index < 10 else '') ~ loop.index }}</span>
+      <span class="Display Display--m mTitle">{{ item }}</span>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{%- endmacro %}

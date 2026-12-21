@@ -1,0 +1,9 @@
+{#- O_StatBand: полоса плиток с цифрами во всю ширину (Figma «Facts» 2816:36298). stats: [StatTile] — делят 4 колонки поровну -#}
+{% from "molecules/StatTile/StatTile.njk" import StatTile %}
+{% macro StatBand(stats) -%}
+<section class="O_StatBand W_Grid" style="--stats: {{ stats | length }}">
+  {% for stat in stats %}
+  {{ StatTile(stat, ('U_BleedStart' if loop.first else '') ~ (' U_BleedEnd' if loop.last else '')) }}
+  {% endfor %}
+</section>
+{%- endmacro %}

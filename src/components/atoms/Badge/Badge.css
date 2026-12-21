@@ -1,0 +1,22 @@
+/* ===== A_Badge ===== */
+/* Номер секции на плашке 44 × 44. */
+
+.A_Badge {
+  display: grid;
+  width: var(--size-icon-l);
+  height: var(--size-icon-l);
+  place-items: center;
+  background: var(--color-white-10);
+  border-radius: var(--radius-s);
+}
+
+/* на светлом фоне: тёмная подложка на 4% */
+.A_Badge--dark {
+  background: var(--color-ink-04);
+}
+
+/* бирюзовый: подложка и цифра цветом заголовка секции */
+.A_Badge--accent {
+  background: var(--color-accent-10);
+  color: var(--color-accent-deep);
+}

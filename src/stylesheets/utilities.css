@@ -1,0 +1,85 @@
+/* ===== U_Bleed / U_Extend ===== */
+/* Плитка в первой или последней колонке дотягивается заливкой до края окна,
+   а содержимое остаётся на месте: поле страницы переезжает внутрь плитки
+   (U_Bleed*). Контейнер, чьи дети сами держат поля, только раздвигается
+   (U_Extend*). На телефоне сетка в одну колонку и крайними становятся все —
+   отсюда U_BleedSm для плиток, которые на десктопе стоят в середине.
+   Утилиты в конце файла, чтобы шорткат padding у компонентов их не затирал.
+
+   Границы текста на всём сайте — поля страницы слева и справа. Поэтому у
+   крайней плитки поле со стороны края окна ровно поле страницы, без поля
+   плитки: её текст стоит на тех же вертикалях, что заголовки секций. */
+
+.U_BleedStart {
+  margin-left: calc(-1 * var(--grid-margin));
+  padding-left: var(--grid-margin);
+}
+
+.U_BleedEnd {
+  margin-right: calc(-1 * var(--grid-margin));
+  padding-right: var(--grid-margin);
+}
+
+.U_ExtendEnd {
+  margin-right: calc(-1 * var(--grid-margin));
+}
+
+/* ===== U_Layer ===== */
+/* Фоновый слой секции (снимки, фото): лежит под содержимым на всю секцию,
+   вместе с полями страницы. Секция должна быть position: relative и
+   isolation: isolate. В раскладке сетки слой не участвует: если назначить
+   абсолютному ребёнку сетки линии колонок, его рамкой станет область сетки
+   без полей, а не вся секция, — поэтому правила сетки его обходят. */
+
+.U_Layer {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+
+
+/* ===== U_VisuallyHidden ===== */
+/* Текст только для скринридера: уточняет ссылку «Download» названием файла. */
+
+.U_VisuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+
+/* ===== видимость по ширине ===== */
+@media (min-width: 1280px) {
+  .U_NarrowOnly {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1279px) {
+  .U_WideOnly {
+    display: none !important;
+  }
+}
+
+/* только телефон: карточка NIA в цифрах */
+@media (min-width: 769px) {
+  .U_MobileOnly {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .U_BleedStart,
+  .U_BleedEnd,
+  .U_BleedSm {
+    margin-inline: calc(-1 * var(--grid-margin));
+    padding-inline: var(--grid-margin);
+  }
+
+  .U_ExtendEnd {
+    margin-inline: calc(-1 * var(--grid-margin));
+  }
+}

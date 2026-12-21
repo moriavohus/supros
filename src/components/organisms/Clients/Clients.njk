@@ -1,0 +1,14 @@
+{#- O_Clients: Trusted by — заголовок и подзаголовок, ссылка, лента логотипов (logos — site.clientLogos).
+    TODO: подписать alt именами клиентов — в макете логотипы без названий. -#}
+{% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
+{% from "molecules/Marquee/Marquee.njk" import Marquee %}
+{% macro Clients(clients, logos) -%}
+<section class="O_Clients" id="{{ clients.id }}">
+  <div class="M_ClientsHead">
+    <h2 class="M_ClientsTitle Title Title--l mLabel" data-reveal>{{ clients.title }}</h2>
+    <p class="Subtitle mBody" data-reveal>{{ clients.lead }}</p>
+  </div>
+  {{ LinkLine({ label: clients.link.label, href: clients.link.href, class: 'M_ClientsLink' }) }}
+  {{ Marquee({ logos: logos, variant: 'clients', itemClass: 'A_ClientLogo', label: clients.listLabel, copies: 2 }) }}
+</section>
+{%- endmacro %}

@@ -1,0 +1,37 @@
+{#- O_Materials: слева бокс с текстом на фоне видео склада (video.js играет его,
+    только пока блок на экране), справа плитки стеклом: склад, партнёры
+    бегущей строкой, стопка продуктов -#}
+{% from "molecules/SectionHead/SectionHead.njk" import SectionHead %}
+{% from "molecules/SupplyFact/SupplyFact.njk" import SupplyFact %}
+{% from "molecules/Marquee/Marquee.njk" import Marquee %}
+{% from "molecules/ProductStack/ProductStack.njk" import ProductStack %}
+{% macro Materials(m) -%}
+<section class="O_Materials W_Grid" id="{{ m.id }}">
+  {% call SectionHead({ badge: m.badge, title: m.title, lead: m.lead }) %}
+  <video
+    class="A_SupplyVideo"
+    poster="{{ m.video.poster }}"
+    width="{{ m.video.width }}"
+    height="{{ m.video.height }}"
+    muted
+    loop
+    playsinline
+    preload="none"
+    aria-hidden="true"
+    data-play-in-view
+  >
+    {% for source in m.video.sources %}
+    <source src="{{ source.src }}" type="{{ source.type }}" />
+    {% endfor %}
+  </video>
+  {% endcall %}
+
+  <div class="M_SupplyTiles U_ExtendEnd">
+    {{ SupplyFact(m.warehouse) }}
+    {% call SupplyFact(m.partners) %}
+    {{ Marquee({ logos: m.partners.logos, variant: 'partners', itemClass: 'A_PartnerChip', label: m.partners.listLabel, copies: m.partners.copies }) }}
+    {% endcall %}
+    {{ ProductStack(m.products) }}
+  </div>
+</section>
+{%- endmacro %}

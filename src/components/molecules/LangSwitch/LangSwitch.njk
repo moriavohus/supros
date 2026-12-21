@@ -1,0 +1,30 @@
+{#- Выбор языка: variant 'dropdown' — выпадающий список в строке логотипа
+    (широкий экран), 'inline' — три кнопки в мобильном меню -#}
+{% macro LangSwitch(languages, variant='dropdown') -%}
+{% if variant == 'dropdown' %}
+{% for lang in languages %}{% if lang.current %}{% set current = lang %}{% endif %}{% endfor %}
+{% for lang in languages %}{% if lang.current %}
+<details class="M_MenuGroup U_WideOnly">
+  <summary class="A_MenuSummary Lead" aria-label="Language: {{ lang.name }}">
+    {{ lang.label }}
+    <span class="A_Chevron" aria-hidden="true"></span>
+  </summary>
+  <ul class="M_MenuLinks">
+    {% for other in languages %}{% if not other.current %}
+    <li><a class="A_MenuLink Lead" href="{{ other.href }}" hreflang="{{ other.hreflang }}" lang="{{ other.hreflang }}">{{ other.label }}</a></li>
+    {% endif %}{% endfor %}
+  </ul>
+</details>
+{% endif %}{% endfor %}
+{% else %}
+<div class="M_LangSwitch U_NarrowOnly" role="group" aria-label="Language">
+  {% for lang in languages %}
+  {% if lang.current %}
+  <span class="A_LangOption Lead mBody" aria-current="true">{{ lang.label }}</span>
+  {% else %}
+  <a class="A_LangOption Lead mBody" href="{{ lang.href }}" hreflang="{{ lang.hreflang }}" lang="{{ lang.hreflang }}">{{ lang.label }}</a>
+  {% endif %}
+  {% endfor %}
+</div>
+{% endif %}
+{%- endmacro %}

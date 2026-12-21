@@ -1,0 +1,158 @@
+{
+  "title": "Engineering — SUPROS",
+  "description": "Thermal calculations, AI-powered material take-off (MTO) and insulation audits.",
+  "path": "/engineering.html",
+  "slug": "engineering",
+  "scripts": [
+    "reveal",
+    "nav",
+    "footer"
+  ],
+  "hero": {
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services.html"
+      },
+      {
+        "label": "Engineering"
+      }
+    ],
+    "title": "Engineering",
+    "chipsLabel": "Scope",
+    "chips": [
+      "Thermal calculations",
+      "Material take-off (MTO)",
+      "Insulation audit"
+    ],
+    "facts": [
+      {
+        "value": "NIA",
+        "caption": "Only member in Kazakhstan"
+      },
+      {
+        "value": "500+",
+        "caption": "Completed projects"
+      },
+      {
+        "value": "826 m²",
+        "caption": "Own warehouse in Atyrau"
+      }
+    ],
+    "image": {
+      "src": "/src/images/services/engineering.jpg",
+      "alt": "Insulated pipe bends",
+      "width": 720,
+      "height": 334
+    },
+    "promo": {
+      "text": "Technical preparation that reduces uncertainty before materials reach the workfront.",
+      "link": {
+        "label": "Send drawings",
+        "href": "#request"
+      }
+    },
+    "trust": {
+      "text": "Same values. The same SUPROS. Additional capabilities in the field.",
+      "label": "Trusted by:",
+      "listLabel": "Manufacturing partners",
+      "logos": [
+        {
+          "src": "/src/images/supply/rockwool.png",
+          "alt": "ROCKWOOL",
+          "width": 80,
+          "height": 15
+        },
+        {
+          "src": "/src/images/supply/paroc.png",
+          "alt": "PAROC",
+          "width": 80,
+          "height": 16
+        },
+        {
+          "src": "/src/images/supply/saint-gobain.png",
+          "alt": "Saint-Gobain",
+          "width": 59,
+          "height": 25
+        },
+        {
+          "src": "/src/images/supply/foamglas.png",
+          "alt": "FOAMGLAS",
+          "width": 80,
+          "height": 11
+        }
+      ]
+    }
+  },
+  "intro": {
+    "label": "Typical technical outputs",
+    "paragraphs": [
+      "From thermal calculations and material quantity estimation to insulation audits, we provide engineering solutions that help industrial companies optimize material use, reduce energy losses and improve operational performance.",
+      "Quantities & MTO — BOQ review, isometrics, take-off and reconciliation.",
+      "Systems & details — Specification review, thickness checks and typical details.",
+      "Material selection — Manufacturer data, equivalency assessment and approvals.",
+      "Technical delivery — Traceable supply documentation, packing and site coordination."
+    ]
+  },
+  "scope": {
+    "title": "You send",
+    "items": [
+      "Isometrics",
+      "Line lists",
+      "Specifications",
+      "BOQ"
+    ]
+  },
+  "systems": {
+    "eyebrow": "Engineering services",
+    "titleLines": [
+      {
+        "text": "THERMAL, MTO"
+      },
+      {
+        "text": "AND AUDIT",
+        "end": true
+      }
+    ],
+    "lead": "Send isometrics or a line list — an engineer confirms scope and timing.",
+    "button": {
+      "label": "Send drawings for review",
+      "href": "#request"
+    },
+    "rows": [
+      {
+        "title": "Thermal calculations",
+        "text": "Thermal insulation calculations to determine optimal insulation thickness, minimize heat loss and maintain required operating temperatures for industrial equipment and piping systems.",
+        "bullets": [
+          "Input data",
+          "Calculation",
+          "Engineer review",
+          "Report"
+        ]
+      },
+      {
+        "title": "Material take-off (MTO)",
+        "text": "AI-powered processing of isometric drawings to generate accurate material quantity reports, with engineering verification of the final results.",
+        "bullets": [
+          "Drawings",
+          "AI-assisted take-off",
+          "Engineer verification",
+          "Material report"
+        ]
+      },
+      {
+        "title": "Insulation audit",
+        "text": "Assessment of existing insulation systems to identify heat loss, evaluate thermal performance and provide recommendations for improvement.",
+        "bullets": [
+          "Site survey",
+          "Thermal performance",
+          "Recommendations"
+        ]
+      }
+    ]
+  }
+}

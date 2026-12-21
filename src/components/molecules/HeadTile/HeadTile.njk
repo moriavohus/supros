@@ -1,0 +1,14 @@
+{#- M_HeadTile: плитка-заголовок раздела (Figma Web/Head tile 2665:15623) — метка, Title 40,
+    серая подводка, кнопка. tile: eyebrow, title, lead, button, size (display — заголовок Display 64,
+    подводка тёмная и прижата к низу: «Our core values», «About»), tone (strong — заголовок accent-strong), leadSize (note — подводка Note 14); class — раскладка снаружи -#}
+{% from "atoms/Button/Button.njk" import Button %}
+{% macro HeadTile(tile, class='') -%}
+<div class="M_HeadTile{% if tile.size %} M_HeadTile--{{ tile.size }}{% endif %}{% if tile.tone %} M_HeadTile--{{ tile.tone }}{% endif %}{% if class %} {{ class }}{% endif %}">
+  <div class="M_HeadTileText">
+    {% if tile.eyebrow %}<p class="Caps M_HeadTileEyebrow">{{ tile.eyebrow }}</p>{% endif %}
+    <h2 class="{{ 'Display Display--m mTitle' if tile.size == 'display' else 'Title Title--xl Title--tight mHeading' }}" data-reveal>{{ tile.title }}</h2>
+    {% if tile.lead %}<p class="{{ 'Note' if tile.leadSize == 'note' else 'Body Body--l' }}">{{ tile.lead | nl2br }}</p>{% endif %}
+  </div>
+  {% if tile.button %}{{ Button(tile.button) }}{% endif %}
+</div>
+{%- endmacro %}

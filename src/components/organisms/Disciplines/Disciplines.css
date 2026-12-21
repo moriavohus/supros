@@ -1,0 +1,35 @@
+/* ===== O_Solutions ===== */
+/* Белая панель (Figma 2380:2543): слева шапка секции, справа плашки услуг.
+   Шапка липкая — стоит под шапкой сайта, пока мимо едут плашки;
+   align-self: start обязателен, иначе прилипать было бы нечему. */
+
+.O_Solutions {
+  background: var(--color-surface);
+  color: var(--color-accent-deep);
+
+  .M_SolutionsIntro {
+    position: sticky;
+    top: var(--pin-top);
+    grid-column: span 2;
+    align-self: start;
+    padding-block: var(--grid-margin);
+    padding-right: var(--grid-margin);
+  }
+
+  .M_SolutionCards {
+    display: flex;
+    grid-column: span 2;
+    flex-direction: column;
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* ----- O_Solutions (2414:3799 + 2414:3807) ----- */
+  .O_Solutions .M_SolutionsIntro {
+    --head-gap: var(--space-2);
+
+    position: static;
+    padding: var(--grid-margin) 0;
+  }
+}

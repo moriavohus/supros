@@ -1,0 +1,72 @@
+/* ===== A_Button ===== */
+/* Кнопка: поля 16 / 28 из макета, текст стилем Lead. Заливка — модификатором. */
+
+.A_Button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2) var(--space-3-5);
+  border: 0;
+  border-radius: var(--radius-s);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background var(--transition-base);
+}
+
+/* бирюзовая: Contact Us в шапке, Send в форме */
+.A_Button--accent {
+  background: var(--color-accent);
+  color: var(--color-text-inverse);
+
+  &:hover,
+  &:focus-visible {
+    background: var(--color-accent-strong);
+  }
+}
+
+/* тёмно-бирюзовая: Web/Button Primary в Web/Contact section (белый на accent-strong 4.65:1) */
+.A_Button--strong {
+  background: var(--color-accent-strong);
+  color: var(--color-text-inverse);
+
+  &:hover,
+  &:focus-visible {
+    background: var(--color-accent-dark);
+  }
+}
+
+/* полупрозрачная на тёмном: «Download presentation» в меню */
+.A_Button--ghost {
+  gap: var(--space-1);
+  background: var(--color-white-10);
+  color: var(--color-text-inverse);
+
+  &:hover,
+  &:focus-visible {
+    background: var(--color-white-20);
+  }
+}
+
+/* белая на снимке первого экрана (Figma 2373:24324) */
+.A_Button--light {
+  background: var(--color-surface);
+  color: var(--color-accent-deep);
+  border-radius: var(--radius-m);
+
+  &:hover,
+  &:focus-visible {
+    background: var(--color-accent-soft);
+  }
+}
+
+/* белая на фото и тёмных плитках внутренних страниц (Figma Web/Button Light 2490:6629):
+   текст тёмной бирюзой, скругление как у остальных кнопок */
+.A_Button--white {
+  background: var(--color-surface);
+  color: var(--color-accent-dark);
+
+  &:hover,
+  &:focus-visible {
+    background: var(--color-accent-soft);
+  }
+}

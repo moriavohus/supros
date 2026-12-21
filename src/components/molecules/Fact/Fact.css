@@ -1,0 +1,10 @@
+/* ===== M_Fact ===== */
+/* Цифра Title 40 и подпись Note 14 через 8 (Figma 2816:35043). */
+
+.M_Fact {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}

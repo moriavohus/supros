@@ -1,0 +1,17 @@
+{% extends "layouts/Base/Base.njk" %}
+{% from "organisms/PageHero/PageHero.njk" import PageHero %}
+{% from "organisms/MarkStatement/MarkStatement.njk" import MarkStatement %}
+{% from "organisms/Pillars/Pillars.njk" import Pillars %}
+{% from "organisms/TopicList/TopicList.njk" import TopicList %}
+{% from "organisms/Audience/Audience.njk" import Audience %}
+{% from "organisms/ProjectRequest/ProjectRequest.njk" import ProjectRequest %}
+
+{% block content %}
+{{ PageHero(page.hero) }}
+{{ MarkStatement(page.statement) }}
+{{ Pillars(page.pillars) }}
+{{ TopicList(page.topics) }}
+{{ Audience(page.audience) }}
+{{ MarkStatement(page.nia) }}
+{{ ProjectRequest(page.request) }}
+{% endblock %}

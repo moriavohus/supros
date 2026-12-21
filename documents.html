@@ -1,0 +1,10 @@
+{% extends "layouts/Base/Base.njk" %}
+{% from "organisms/PageHead/PageHead.njk" import PageHead %}
+{% from "organisms/FileGroups/FileGroups.njk" import FileGroups %}
+{% from "organisms/Statement/Statement.njk" import Statement %}
+
+{% block content %}
+{{ PageHead(page.head) }}
+{{ FileGroups(page.groups) }}
+{{ Statement(page.statement) }}
+{% endblock %}

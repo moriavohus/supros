@@ -1,0 +1,19 @@
+{#- O_Contact: заголовок, форма заявки, карточки отделов -#}
+{% from "molecules/RequestForm/RequestForm.njk" import RequestForm %}
+{% from "molecules/ContactCard/ContactCard.njk" import ContactCard %}
+{% macro Contact(contact, site) -%}
+<section class="O_Contact W_Grid" id="{{ contact.id }}">
+  <div class="M_ContactLabel">
+    <h2 class="Display Display--m" data-reveal>{{ contact.title }}</h2>
+    <p class="Subtitle mBody" data-reveal>{{ contact.lead }}</p>
+  </div>
+
+  {{ RequestForm(site.requestForm, 'U_ExtendEnd') }}
+
+  <div class="M_ContactInfo">
+    {% for card in site.contacts %}
+    {{ ContactCard(card) }}
+    {% endfor %}
+  </div>
+</section>
+{%- endmacro %}

@@ -1,0 +1,94 @@
+/* ===== O_Training ===== */
+/* We train the industry (Figma 2373:24443): светлая полоса высотой 400.
+   В первой колонке белая плашка с номером и заголовком, во второй-третьей —
+   текст и ссылка, в четвёртой — тёмная плитка с фото инженера по нижнему
+   краю. Крайние плашки дотянуты до краёв окна. */
+
+.O_Training {
+  --line-color: var(--color-ink-30);
+
+  min-height: var(--height-block);
+  background: var(--color-surface-soft);
+  color: var(--color-ink);
+
+  .M_TrainingBody {
+    display: flex;
+    grid-column: span 2;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--space-5);
+    padding: var(--grid-margin) var(--grid-margin) var(--tile-pad) var(--tile-pad);
+  }
+}
+
+.T_TrainingHead {
+  grid-column: span 1;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: var(--space-1);
+  padding-block: var(--grid-margin);
+  background: var(--color-surface);
+}
+
+/* Чертёж трубы в изоляции (Figma 1Zd6…:149:808) — заливка плитки до краёв,
+   включая поле страницы, и обрезается по ним. Фон плитки — цвет фона
+   чертежа, поэтому шва нет при любой пропорции. */
+.T_TrainingPhoto {
+  position: relative;
+  grid-column: span 1;
+  overflow: hidden;
+  background: var(--color-accent-dark);
+
+  img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* ----- O_Training (Figma 1Zd6…:23:823): в одну колонку — шапка, текст
+     со ссылкой во всю ширину, ниже полоса чертежа ----- */
+  .O_Training {
+    min-height: 0;
+    padding-inline: 0;
+
+    > .T_TrainingHead {
+      gap: var(--space-3);
+      margin-inline: 0;
+      padding: var(--space-6-25) var(--grid-margin) var(--grid-margin);
+    }
+
+    > .M_TrainingBody {
+      align-items: stretch;
+      justify-content: flex-start;
+      gap: var(--space-4);
+      padding: var(--grid-margin);
+    }
+
+    /* в кадре торец трубы со слоями изоляции: в макете чертёж сдвинут
+       вверх на 165 из 269 лишних пикселей высоты */
+    > .T_TrainingPhoto {
+      height: var(--height-drawing-m);
+      margin-inline: 0;
+      padding: 0;
+
+      img {
+        object-position: center 61%;
+      }
+    }
+
+    .A_Badge--dark {
+      background: var(--color-ink-10);
+    }
+
+    .A_LinkLine {
+      gap: var(--space-half);
+      padding: 0;
+    }
+  }
+}

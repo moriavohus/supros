@@ -1,0 +1,23 @@
+/* ===== T_ContactCard ===== */
+/* Плитка контакта: значение сверху, название группы подписью снизу, как у
+   карточки цифр. В разметке название — заголовок и стоит первым. */
+
+.T_ContactCard {
+  min-height: var(--height-stat);
+  gap: var(--space-1-25);
+  padding-inline: var(--grid-margin);
+  background: var(--color-surface);
+  color: var(--color-accent-deep);
+
+  h3 {
+    order: 1;
+  }
+
+  a {
+    color: inherit;
+  }
+}
+
+.T_ContactCard--pale {
+  background: var(--color-accent-soft);
+}

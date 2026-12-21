@@ -1,0 +1,40 @@
+/* ===== T_DeptCard ===== */
+/* Плитка 212 с полем 30 (Figma 2635:12682): название Caps сверху,
+   контакты Subtitle внизу шириной 270. Серая — тёмный текст, бледно-
+   бирюзовая — text-deep. */
+
+.T_DeptCard {
+  display: flex;
+  min-height: var(--height-dept);
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--tile-pad);
+  background: var(--dept-bg);
+  color: var(--dept-fg);
+
+  p {
+    max-width: var(--size-dept-text);
+  }
+
+  a {
+    color: inherit;
+    text-decoration: underline transparent;
+    transition: text-decoration-color var(--transition-fast);
+
+    &:hover,
+    &:focus-visible {
+      text-decoration-color: currentcolor;
+    }
+  }
+}
+
+.T_DeptCard--soft {
+  --dept-bg: var(--color-surface-soft);
+  --dept-fg: var(--color-ink);
+}
+
+.T_DeptCard--accent {
+  --dept-bg: var(--color-accent-soft);
+  --dept-fg: var(--color-text-deep);
+}

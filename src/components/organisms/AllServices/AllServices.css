@@ -1,0 +1,105 @@
+/* ===== O_AllServices ===== */
+/* Белая шапка: заголовок Display 64 слева, лид 500 справа по нижней
+   линии, поля 60 / 40. Под ней плитки по четыре в ряд, крайние дотянуты
+   до краёв окна (Figma 2814:30137). */
+
+.O_AllServices {
+  background: var(--color-surface);
+  color: var(--color-accent-deep);
+
+  .M_AllServicesHead {
+    display: flex;
+    grid-column: 1 / -1;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-5);
+    padding-block: var(--space-7-5) var(--space-5);
+
+    p {
+      max-width: var(--size-measure);
+    }
+  }
+
+  .M_InfoTiles {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .T_InfoTile:nth-child(4n + 1) {
+    margin-left: calc(-1 * var(--grid-margin));
+
+    .M_InfoTileBody {
+      padding-left: var(--grid-margin);
+    }
+  }
+
+  .T_InfoTile:nth-child(4n) {
+    margin-right: calc(-1 * var(--grid-margin));
+
+    .M_InfoTileBody {
+      padding-right: var(--grid-margin);
+    }
+  }
+}
+
+
+@media (max-width: 1024px) {
+  /* по две в ряд */
+  .O_AllServices {
+    .M_AllServicesHead {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .M_InfoTiles {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .T_InfoTile:nth-child(n) {
+      margin-inline: 0;
+
+      .M_InfoTileBody {
+        padding-inline: var(--tile-pad);
+      }
+    }
+
+    .T_InfoTile:nth-child(2n + 1) {
+      margin-left: calc(-1 * var(--grid-margin));
+
+      .M_InfoTileBody {
+        padding-left: var(--grid-margin);
+      }
+    }
+
+    .T_InfoTile:nth-child(2n) {
+      margin-right: calc(-1 * var(--grid-margin));
+
+      .M_InfoTileBody {
+        padding-right: var(--grid-margin);
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  /* в столбик, каждая плитка во всю ширину */
+  .O_AllServices {
+    .M_AllServicesHead {
+      gap: var(--space-3);
+      padding-block: var(--space-6-25) var(--space-5);
+    }
+
+    .M_InfoTiles {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .T_InfoTile:nth-child(n) {
+      margin-inline: calc(-1 * var(--grid-margin));
+
+      .M_InfoTileBody {
+        padding-inline: var(--grid-margin);
+      }
+    }
+  }
+}

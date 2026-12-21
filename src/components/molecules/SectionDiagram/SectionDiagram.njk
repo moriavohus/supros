@@ -1,0 +1,17 @@
+{#- M_SectionDiagram: схема сечения изделия на бирюзе (Figma Web/Section diagram 2755:4388) —
+    рисунок с выносками и подписи к ним, под подписями пояснение.
+    diagram: illustration (файл из atoms/Illustration/svg), labels [3 строки], caption -#}
+{% from "atoms/Illustration/Illustration.njk" import Illustration %}
+{% macro SectionDiagram(diagram, class='') -%}
+<figure class="M_SectionDiagram{% if class %} {{ class }}{% endif %}">
+  {{ Illustration(diagram.illustration) }}
+  <div class="M_SectionDiagramText">
+    <ul class="Caps">
+      {% for label in diagram.labels %}
+      <li>{{ label }}</li>
+      {% endfor %}
+    </ul>
+    <figcaption class="Note">{{ diagram.caption }}</figcaption>
+  </div>
+</figure>
+{%- endmacro %}

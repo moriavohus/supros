@@ -1,0 +1,10 @@
+{% extends "layouts/Base/Base.njk" %}
+{% from "organisms/PageHero/PageHero.njk" import PageHero %}
+{% from "organisms/Scope/Scope.njk" import Scope %}
+{% from "organisms/ContactSection/ContactSection.njk" import ContactSection %}
+
+{% block content %}
+{{ PageHero(page.hero) }}
+{{ Scope(page.values) }}
+{{ ContactSection(site.contactSection, page.contact) }}
+{% endblock %}

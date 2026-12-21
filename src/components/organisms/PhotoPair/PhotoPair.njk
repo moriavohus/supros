@@ -1,0 +1,9 @@
+{#- O_PhotoPair: два фото по половине экрана (Figma «Photos» 2816:36325). photos: [{src, alt, width, height}] -#}
+{% from "atoms/Image/Image.njk" import Image %}
+{% macro PhotoPair(photos) -%}
+<section class="O_PhotoPair W_Grid">
+  {% for photo in photos %}
+  {{ Image(photo) }}
+  {% endfor %}
+</section>
+{%- endmacro %}

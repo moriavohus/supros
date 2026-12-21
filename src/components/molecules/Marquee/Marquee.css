@@ -1,0 +1,89 @@
+/* ===== A_PartnerChip / A_ClientLogo ===== */
+/* Элементы бегущих строк: логотип партнёра на стеклянной плашке и логотип
+   клиента квадратом 100. Плашка обрезает содержимое по скруглению: в Safari
+   размытие фона иначе рисуется прямоугольником поверх углов. */
+
+.A_PartnerChip {
+  display: flex;
+  flex-shrink: 0;
+  height: var(--size-icon-l);
+  align-items: center;
+  overflow: hidden;
+  padding-inline: var(--space-1);
+  background: var(--color-white-32);
+  border-radius: var(--radius-s);
+  backdrop-filter: blur(var(--blur-s));
+
+  img {
+    display: block;
+  }
+}
+
+.A_ClientLogo {
+  flex-shrink: 0;
+
+  img {
+    width: var(--size-client-logo);
+    height: var(--size-client-logo);
+    object-fit: contain;
+  }
+}
+
+/* ===== W_Marquee ===== */
+/* Бегущая строка. Лента из нескольких одинаковых списков: каждый уезжает
+   влево ровно на свою ширину, на место первого встаёт копия, и цикл
+   склеивается без шва. Копии скрыты от скринридера в разметке. Шаг между
+   элементами — он же хвост каждого списка, иначе на стыке копий зазор
+   пропал бы. Шаг и скорость задаёт модификатор. При наведении лента стоит. */
+
+/* лента не ужимается: в плитке фиксированной высоты её сжатие обрезало бы
+   элементы сверху и снизу */
+.W_Marquee {
+  display: flex;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.M_MarqueeList {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: var(--marquee-gap);
+  margin: 0;
+  padding: 0 var(--marquee-gap) 0 0;
+  list-style: none;
+  animation: marquee var(--marquee-time) linear infinite;
+
+  .W_Marquee:hover & {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/* логотипы партнёров — от края до края плитки */
+.W_Marquee--partners {
+  --marquee-gap: var(--space-half);
+  --marquee-time: var(--marquee-fast);
+
+  margin-inline: calc(-1 * var(--tile-pad));
+}
+
+/* клиенты — 24 логотипа по 100 не помещаются ни в одну ширину */
+.W_Marquee--clients {
+  --marquee-gap: var(--space-1);
+  --marquee-time: var(--marquee-slow);
+
+  height: var(--size-client-logo);
+}
+
+
+@media (max-width: 768px) {
+  .W_Marquee--partners {
+    margin-inline: calc(-1 * var(--grid-margin));
+  }
+}

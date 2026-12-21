@@ -1,0 +1,89 @@
+/* ===== T_SystemRow ===== */
+/* Слева колонка 300: номер и название (длинное название в две строки
+   раздвигает строку, как в макете у Cementitious fireproofing — 325), под
+   ними через 80 иллюстрация;
+   справа описание сверху и пункты снизу (Figma 2816:35120). Поля 20 / 30,
+   справа поле страницы — строка стоит у края окна. Между строками линия
+   white-30. */
+
+.T_SystemRow {
+  display: grid;
+  grid-template:
+    'head text' auto
+    'ill text' auto / var(--size-system-head) minmax(0, 1fr);
+  row-gap: var(--space-10);
+  padding: var(--space-2-5) var(--grid-margin) var(--space-2-5) var(--tile-pad);
+  color: var(--color-text-inverse);
+
+  & + & {
+    border-top: var(--hairline) solid var(--color-white-30);
+  }
+
+  .A_Illustration {
+    grid-area: ill;
+  }
+}
+
+.M_SystemHead {
+  display: flex;
+  grid-area: head;
+  align-items: flex-start;
+  gap: var(--space-1-5);
+  padding-right: var(--space-1-5); /* название шириной 260, как в макете */
+
+  /* номер по центру первой строки названия (рамка 32, Figma 2816:35188),
+     название от верха — вторая строка растёт вниз, а не вверх за поле */
+  .Note {
+    display: flex;
+    flex: none;
+    height: var(--space-4);
+    align-items: center;
+    color: var(--color-white-72);
+  }
+}
+
+.M_SystemText {
+  display: flex;
+  grid-area: text;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+/* пункты: квадратный маркер accent-bright, Caps, шаг 6 */
+.M_Bullets {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-0-75);
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1-25);
+
+    &::before {
+      content: '';
+      flex: none;
+      width: var(--size-bullet);
+      height: var(--size-bullet);
+      background: var(--color-accent-bright);
+    }
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* название и иллюстрация рядом, текст под ними во всю ширину */
+  .T_SystemRow {
+    grid-template:
+      'head ill' auto
+      'text text' auto / minmax(0, 1fr) auto;
+    column-gap: var(--space-2);
+    row-gap: var(--space-3);
+    padding: var(--space-6) var(--grid-margin);
+  }
+
+  .M_SystemHead {
+    padding-right: 0;
+  }
+}

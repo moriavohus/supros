@@ -1,0 +1,29 @@
+/* ===== A_Illustration ===== */
+/* Иллюстрация — svg из макета прямо в разметке. Цвета ролей заданы
+   переменными: --ill-shape силуэт, --ill-hatch штриховка, --ill-arc дуги и
+   оси, --ill-dot точка-акцент. Тон меняет только переменные. */
+
+.A_Illustration {
+  --ill-shape: var(--color-white-10);
+  --ill-hatch: var(--color-white-72);
+  --ill-arc: var(--color-white-30);
+  --ill-dot: var(--color-surface);
+  --ill-bg: var(--color-accent); /* фон под рисунком: им закрыта середина схемы сечения */
+
+  display: block;
+  flex: none;
+  width: fit-content;
+
+  svg {
+    display: block;
+    overflow: visible;
+  }
+}
+
+/* на бледно-бирюзовой плитке текущей услуги (Figma 2814:30148) */
+.A_Illustration--light {
+  --ill-shape: var(--color-accent-mid-15);
+  --ill-hatch: var(--color-accent);
+  --ill-arc: var(--color-accent-mid);
+  --ill-dot: var(--color-accent);
+}

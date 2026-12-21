@@ -1,0 +1,30 @@
+/* ===== O_ClientStrip ===== */
+/* Белая полоса (Figma 2816:36799): поля 60, заголовок Title 28 Medium
+   шириной 617 с полями 60 / 30, через 60 лента логотипов 100 и ещё 60. */
+
+.O_ClientStrip {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7-5);
+  /* под лентой в макете ещё 60 сверх поля секции */
+  padding-block: var(--space-7-5) calc(2 * var(--space-7-5));
+  background: var(--color-surface);
+  color: var(--color-ink);
+
+  h2 {
+    max-width: calc(var(--size-strip-title) + 2 * var(--grid-margin));
+    padding: var(--space-7-5) var(--grid-margin) var(--tile-pad);
+  }
+}
+
+
+@media (max-width: 768px) {
+  .O_ClientStrip {
+    gap: var(--space-5);
+    padding-block: var(--space-6-25);
+
+    h2 {
+      padding: 0 var(--grid-margin);
+    }
+  }
+}

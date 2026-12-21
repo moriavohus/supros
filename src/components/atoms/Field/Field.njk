@@ -1,0 +1,20 @@
+{#- A_Field: подпись и поле формы. field: name, label, type (text | email | select | textarea),
+    autocomplete, required, marked (звёздочка у подписи, Figma Web/Field required), wide, options, rows, placeholder;
+    textClass — кегль подписи и поля (на главной Body, в Web/Contact section Body Body--l) -#}
+{% macro Field(field, textClass='Body') -%}
+<label class="A_Field{% if field.wide %} A_Field--wide{% endif %}{% if field.type == 'select' %} A_Field--select{% endif %}">
+  <span class="{{ textClass }} mSubtitle">{{ field.label }}{% if field.marked %}<span class="A_FieldMark" aria-hidden="true">*</span>{% endif %}</span>
+  {% if field.type == 'select' %}
+  <select class="A_Input {{ textClass }} mInput" name="{{ field.name }}">
+    <option value="" selected disabled hidden></option>
+    {% for option in field.options %}
+    <option>{{ option }}</option>
+    {% endfor %}
+  </select>
+  {% elif field.type == 'textarea' %}
+  <textarea class="A_Input {{ textClass }} mInput" name="{{ field.name }}" rows="{{ field.rows or 3 }}"></textarea>
+  {% else %}
+  <input class="A_Input {{ textClass }} mInput" type="{{ field.type }}" name="{{ field.name }}"{% if field.placeholder %} placeholder="{{ field.placeholder }}"{% endif %}{% if field.autocomplete %} autocomplete="{{ field.autocomplete }}"{% endif %}{% if field.required %} required{% endif %} />
+  {% endif %}
+</label>
+{%- endmacro %}

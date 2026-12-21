@@ -1,0 +1,54 @@
+/* ===== O_Clients ===== */
+/* Trusted By (Figma 2392:2856): заголовок и подзаголовок, под ними лента
+   логотипов во всю ширину окна, под лентой ссылка. */
+
+.O_Clients {
+  --line-color: var(--color-deep-30);
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding: var(--grid-margin);
+  background: var(--color-surface);
+  color: var(--color-ink);
+
+  .M_ClientsHead {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+
+  .W_Marquee {
+    order: 1;
+    margin: var(--tile-pad) calc(-1 * var(--grid-margin)) 0;
+  }
+
+  .M_ClientsLink {
+    order: 2;
+    justify-self: start;
+    margin-top: var(--tile-pad);
+    color: var(--color-text-deep);
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* ----- O_Clients (2414:3753): заголовок, лента, ссылка под ней ----- */
+  .O_Clients {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--space-1-5);
+    padding: var(--space-6-25) var(--grid-margin);
+
+    .M_ClientsTitle {
+      padding-block: 0;
+    }
+
+    .W_Marquee {
+      margin: 0 calc(-1 * var(--grid-margin));
+    }
+
+    .M_ClientsLink {
+      justify-self: stretch;
+      margin-top: 0;
+    }
+  }
+}

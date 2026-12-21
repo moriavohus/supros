@@ -1,0 +1,13 @@
+/* ===== M_SpecRow ===== */
+/* Название тёмным, значение серым под ним через 4, оба Note 14 (Figma 2656:15296). */
+
+.M_SpecRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-half);
+  color: var(--color-ink);
+
+  dd {
+    color: var(--color-text-muted);
+  }
+}

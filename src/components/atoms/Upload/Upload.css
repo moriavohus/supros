@@ -1,0 +1,28 @@
+/* ===== A_Upload ===== */
+/* Пунктирная рамка control-line, поле 28, скругление 4 (Figma 2816:38017):
+   подпись тёмная, подсказка серая через 6, по центру. Фокус на скрытом
+   поле подсвечивает рамку. */
+
+.A_Upload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-0-75);
+  padding: var(--space-3-5);
+  border: var(--hairline) dashed var(--color-control-line);
+  border-radius: var(--radius-s);
+  color: var(--color-ink);
+  text-align: center;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+
+  .Note {
+    color: var(--color-text-muted);
+  }
+
+  &:hover,
+  &:has(input:focus-visible) {
+    border-color: var(--color-accent-dark);
+    background: var(--color-accent-soft);
+  }
+}

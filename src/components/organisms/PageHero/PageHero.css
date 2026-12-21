@@ -1,0 +1,176 @@
+/* ===== O_PageHero ===== */
+/* Первый экран внутренней страницы (Figma «Hero» 2816:36279, 2816:36480,
+   Web/Page head 2816:36688). Фото во всю ширину; на левой половине
+   стеклянная панель — серый 32% с размытием 16, поля 32 / 60 / 64 (у
+   Fabrication 30 / 60 / 30). В панели крошки (под ними ещё 24), через 24
+   название Display 80 капсом, лид с полями 32 сверху и снизу, кнопка.
+   Если у страницы своё фото справа (aside), под ним могут стоять плитки
+   цифр или бирюзовая карточка — тогда экран высотой 460. */
+
+.O_PageHero {
+  position: relative;
+  isolation: isolate;
+  margin-top: var(--hero-top);
+  color: var(--color-text-inverse);
+
+  .M_PageHeroBg,
+  .M_PageHeroPhoto {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .M_PageHeroText {
+    display: flex;
+    grid-column: 1 / 3;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding-block: var(--space-4) var(--space-8);
+    padding-right: var(--space-7-5);
+    background: var(--color-glass-dark);
+    -webkit-backdrop-filter: blur(var(--blur-glass));
+    backdrop-filter: blur(var(--blur-glass));
+
+    .M_Breadcrumbs {
+      padding-bottom: var(--space-3);
+    }
+  }
+
+  .M_PageHeroText--tight {
+    padding-block: var(--space-3-75);
+  }
+
+  .M_PageHeroBody {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .M_PageHeroLead {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+    padding-block: var(--space-4);
+  }
+
+  .M_ChipList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1);
+  }
+
+  .M_PageHeroLead--m {
+    max-width: var(--size-measure-m);
+  }
+
+  /* своё фото справа; плитки и карточка прижаты к низу */
+  .M_PageHeroAside {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    grid-column: 3 / 5;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    .M_PageHeroPhoto {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+    }
+  }
+
+  /* две плитки по колонкам сетки: левая шириной колонки, правая до края окна */
+  .M_PageHeroStats {
+    display: grid;
+    grid-template-columns: calc((100% - var(--grid-margin)) / 2) minmax(0, 1fr);
+
+    .T_StatTile {
+      height: var(--height-stat-tile);
+    }
+
+    .T_StatTile:last-child {
+      padding-right: var(--grid-margin);
+    }
+  }
+
+  /* бирюзовая карточка: заголовок Title 28 Medium, ссылка со стрелкой внизу (Figma 2816:37951) */
+  .M_PageHeroPromo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-2);
+    min-height: var(--height-promo);
+    padding: var(--tile-pad) var(--grid-margin) var(--tile-pad) var(--tile-pad);
+    background: var(--color-accent-strong);
+
+    p {
+      max-width: var(--size-measure-s);
+    }
+  }
+}
+
+/* экран с плитками или карточкой под фото — 460 */
+.O_PageHero--cards {
+  min-height: var(--height-page-hero-m);
+}
+
+
+@media (max-width: 1024px) {
+  /* панель во всю ширину, своё фото — под ней */
+  .O_PageHero {
+    .M_PageHeroText {
+      grid-column: 1 / -1;
+      margin-right: calc(-1 * var(--grid-margin));
+      padding-right: var(--grid-margin);
+    }
+
+    .M_PageHeroAside {
+      grid-column: 1 / -1;
+      min-height: var(--height-page-hero-m);
+      margin-left: calc(-1 * var(--grid-margin));
+    }
+
+    .M_PageHeroStats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+
+      .T_StatTile:first-child {
+        padding-left: var(--grid-margin);
+      }
+    }
+
+    .M_PageHeroPromo {
+      padding-left: var(--grid-margin);
+    }
+  }
+
+  .O_PageHero--cards {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .O_PageHero {
+    .M_PageHeroText {
+      padding-block: var(--space-3) var(--space-6);
+    }
+
+    .M_PageHeroText--tight {
+      padding-block: var(--space-3);
+    }
+
+    .M_PageHeroLead {
+      padding-block: var(--space-3);
+    }
+
+    .M_PageHeroStats .T_StatTile {
+      height: auto;
+      min-height: var(--height-stat-m);
+    }
+
+    .M_PageHeroPromo {
+      min-height: 0;
+      gap: var(--space-5);
+    }
+  }
+}

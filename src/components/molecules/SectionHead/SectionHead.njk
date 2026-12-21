@@ -1,0 +1,14 @@
+{#- M_SectionHead: шапка секции — номер, заголовок, лид.
+    props: tag (h1 | h2), title (\n — перенос), titleClass, lead | paragraphs, leadClass, badge, badgeTone, class
+    caller() — содержимое перед номером (например, фоновое видео) -#}
+{% from "atoms/Badge/Badge.njk" import Badge %}
+{% macro SectionHead(props) -%}
+<div class="M_SectionHead{% if props.class %} {{ props.class }}{% endif %}">
+  {% if caller %}{{ caller() }}{% endif %}
+  {% if props.badge %}{{ Badge(props.badge, props.badgeTone) }}{% endif %}
+  <{{ props.tag or 'h2' }} class="{{ props.titleClass or 'Display Display--m' }}" data-reveal>{{ props.title | nl2br }}</{{ props.tag or 'h2' }}>
+  {% if props.lead %}
+  <p class="{{ props.leadClass or 'Subtitle mBody' }}" data-reveal>{{ props.lead }}</p>
+  {% endif %}
+</div>
+{%- endmacro %}

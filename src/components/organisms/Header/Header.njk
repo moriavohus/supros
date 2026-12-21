@@ -1,0 +1,33 @@
+{#- O_Header: шапка и меню. Меню одно на все ширины: на десктопе разделы
+    стоят в строку и раскрываются выпадающими панелями, уже 1280 — та же
+    разметка становится полноэкранной панелью под бургером (nav.js).
+    TODO: адрес презентации и языковые версии /ru/ и /kz/. -#}
+{% from "atoms/Logo/Logo.njk" import Logo %}
+{% from "atoms/Button/Button.njk" import Button %}
+{% from "molecules/MenuSections/MenuSections.njk" import MenuSections %}
+{% from "molecules/LangSwitch/LangSwitch.njk" import LangSwitch %}
+{% macro Header(site) -%}
+<header class="O_Header W_Grid">
+  <div class="M_Brand">
+    {{ Logo(site, 'U_BleedStart') }}
+    {{ LangSwitch(site.languages, 'dropdown') }}
+  </div>
+  <button
+    class="A_NavToggle"
+    type="button"
+    aria-expanded="false"
+    aria-controls="site-menu"
+    aria-label="Open menu"
+  >
+    <span class="A_Burger" aria-hidden="true"></span>
+  </button>
+  <div class="O_Menu" id="site-menu">
+    {{ MenuSections(site.nav, 'header', 'Main navigation') }}
+    <div class="M_MenuActions">
+      {{ Button({ label: site.cta.label, href: site.cta.href }) }}
+      {{ Button({ label: site.profile.label, href: site.profile.href, variant: 'ghost', class: 'U_NarrowOnly', icon: 'download', download: true }) }}
+      {{ LangSwitch(site.languages, 'inline') }}
+    </div>
+  </div>
+</header>
+{%- endmacro %}

@@ -1,0 +1,9 @@
+/* ===== O_Band ===== */
+/* Полоса-заголовок раздела (Figma 2392:2861): яркая бирюза, крупный белый
+   заголовок на полях страницы. */
+
+.O_Band {
+  padding: var(--grid-margin);
+  background: var(--color-accent-bright);
+  color: var(--color-text-inverse);
+}

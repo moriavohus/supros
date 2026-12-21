@@ -1,0 +1,505 @@
+{
+  "name": "SUPROS",
+  "url": "https://supros.kz",
+  "languages": [
+    {
+      "code": "ru",
+      "label": "RU",
+      "name": "Russian",
+      "hreflang": "ru",
+      "href": "/ru/"
+    },
+    {
+      "code": "en",
+      "label": "EN",
+      "name": "English",
+      "hreflang": "en",
+      "current": true
+    },
+    {
+      "code": "kk",
+      "label": "KZ",
+      "name": "Kazakh",
+      "hreflang": "kk",
+      "href": "/kz/"
+    }
+  ],
+  "profile": {
+    "label": "Download Company Profile",
+    "href": "/supros-presentation.pdf"
+  },
+  "cta": {
+    "label": "Contact Us",
+    "href": "/contacts.html"
+  },
+  "nav": [
+    {
+      "label": "Services",
+      "items": [
+        {
+          "label": "Industrial Insulation",
+          "href": "/industrial-insulation.html"
+        },
+        {
+          "label": "Refractory Services",
+          "href": "/refractory-services.html"
+        },
+        {
+          "label": "Passive Fire Protection",
+          "href": "/passive-fire-protection.html"
+        },
+        {
+          "label": "Protective Coatings",
+          "href": "/protective-coatings.html"
+        },
+        {
+          "label": "Engineering",
+          "href": "/engineering.html"
+        },
+        {
+          "label": "Materials Supply",
+          "href": "/materials-supply.html"
+        },
+        {
+          "label": "Fabrication",
+          "href": "/fabrication.html"
+        },
+        {
+          "label": "Training",
+          "href": "/trainings.html"
+        }
+      ]
+    },
+    {
+      "label": "Projects",
+      "href": "/projects.html",
+      "headerOnly": true
+    },
+    {
+      "label": "About",
+      "items": [
+        {
+          "label": "Company & Mission",
+          "href": "/about.html"
+        },
+        {
+          "label": "Our Team",
+          "href": "/about.html#team"
+        },
+        {
+          "label": "Our Clients",
+          "href": "/about.html#clients"
+        },
+        {
+          "label": "Partners & Memberships",
+          "href": "/about.html#partners"
+        },
+        {
+          "label": "Quality & HSE",
+          "href": "/quality-hse.html"
+        },
+        {
+          "label": "Careers",
+          "href": "/careers.html"
+        },
+        {
+          "label": "Projects",
+          "href": "/projects.html",
+          "footerOnly": true
+        }
+      ]
+    },
+    {
+      "label": "Social Responsibility",
+      "items": [
+        {
+          "label": "Sustainability",
+          "href": "/sustainability.html"
+        },
+        {
+          "label": "Academic & Sports Partnerships",
+          "href": "/education-science-sports.html"
+        },
+        {
+          "label": "Idea Hub",
+          "href": "/idea-hub.html"
+        },
+        {
+          "label": "Internships",
+          "href": "/internships.html"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "contact": true,
+      "items": [
+        {
+          "label": "Contact an Engineer",
+          "href": "#request"
+        },
+        {
+          "label": "Partnership Proposal",
+          "href": "#request"
+        },
+        {
+          "label": "Sales Department",
+          "href": "/contacts.html"
+        },
+        {
+          "label": "Office",
+          "href": "/contacts.html"
+        },
+        {
+          "label": "Warehouse",
+          "href": "/contacts.html"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "links": [
+      {
+        "label": "Download Company Profile",
+        "href": "/supros-presentation.pdf",
+        "download": true
+      },
+      {
+        "label": "Documents",
+        "href": "/documents.html"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy.html"
+      }
+    ],
+    "copyright": "© 2026 SUPROS. All rights reserved."
+  },
+  "contacts": [
+    {
+      "title": "Office",
+      "tone": "pale",
+      "lines": [
+        {
+          "text": "Office 511, Atyrau Plaza Business Center"
+        },
+        {
+          "text": "17B K. Satpayev Avenue, Atyrau, Kazakhstan"
+        }
+      ]
+    },
+    {
+      "title": "Sales department",
+      "lines": [
+        {
+          "text": "+7 701 054 07 18",
+          "href": "tel:+77010540718"
+        },
+        {
+          "text": "sales@supros.kz",
+          "href": "mailto:sales@supros.kz"
+        }
+      ]
+    },
+    {
+      "title": "General inquiries",
+      "tone": "pale",
+      "lines": [
+        {
+          "text": "+7 775 393 93 25",
+          "href": "tel:+77753939325"
+        },
+        {
+          "text": "info@supros.kz",
+          "href": "mailto:info@supros.kz"
+        }
+      ]
+    },
+    {
+      "title": "Business development & partnerships",
+      "lines": [
+        {
+          "text": "+7 777 611 85 96",
+          "href": "tel:+77776118596"
+        },
+        {
+          "text": "bd@supros.kz",
+          "href": "mailto:bd@supros.kz"
+        }
+      ]
+    }
+  ],
+  "clientLogos": [
+    {
+      "src": "/src/images/clients/client-01.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-02.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-03.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-04.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-05.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-06.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-07.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-08.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-09.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-10.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-11.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-12.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-13.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-14.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-15.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-16.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-17.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-18.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-19.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-20.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-21.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-22.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-23.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-24.png",
+      "alt": ""
+    }
+  ],
+  "requestForm": {
+    "action": "/contacts.html",
+    "fields": [
+      {
+        "name": "name",
+        "label": "Name",
+        "type": "text",
+        "autocomplete": "name",
+        "required": true
+      },
+      {
+        "name": "company",
+        "label": "Company",
+        "type": "text",
+        "autocomplete": "organization"
+      },
+      {
+        "name": "email",
+        "label": "Email Address",
+        "type": "email",
+        "autocomplete": "email",
+        "required": true,
+        "wide": true
+      },
+      {
+        "name": "request",
+        "label": "Request Type",
+        "type": "select",
+        "wide": true,
+        "options": [
+          "Engineering Services",
+          "Materials Supply",
+          "Training",
+          "Partnership",
+          "Other"
+        ]
+      },
+      {
+        "name": "message",
+        "label": "Your Message",
+        "type": "textarea",
+        "rows": 3,
+        "wide": true
+      }
+    ],
+    "submit": "Send Request",
+    "consent": {
+      "text": "I consent to the processing of my personal data in accordance with the",
+      "link": {
+        "label": "Privacy Policy",
+        "href": "/privacy.html"
+      }
+    }
+  },
+  "services": [
+    {
+      "slug": "industrial-insulation",
+      "title": "Industrial insulation",
+      "text": "Thermal and acoustic protection for piping, vessels and equipment.",
+      "illustration": "hot-insulation",
+      "href": "/industrial-insulation.html"
+    },
+    {
+      "slug": "refractory-services",
+      "title": "Refractory services",
+      "text": "High-temperature lining work for fired process equipment.",
+      "illustration": "refractory",
+      "href": "/refractory-services.html"
+    },
+    {
+      "slug": "passive-fire-protection",
+      "title": "Passive fire protection",
+      "text": "Protection of critical steel and equipment against specified fire scenarios.",
+      "illustration": "fire-protection",
+      "href": "/passive-fire-protection.html"
+    },
+    {
+      "slug": "protective-coatings",
+      "title": "Protective coatings",
+      "text": "Surface protection for industrial steelwork, piping, tanks and pipeline joints.",
+      "illustration": "industrial-painting",
+      "href": "/protective-coatings.html"
+    },
+    {
+      "slug": "engineering",
+      "title": "Engineering",
+      "text": "Thermal calculations, AI-powered material take-off and insulation audits.",
+      "illustration": "engineering",
+      "href": "/engineering.html"
+    },
+    {
+      "slug": "materials-supply",
+      "title": "Materials supply",
+      "text": "Materials from leading manufacturers, delivered from our own warehouse in Atyrau.",
+      "illustration": "removable-solutions",
+      "href": "/materials-supply.html"
+    },
+    {
+      "slug": "fabrication",
+      "title": "Fabrication",
+      "text": "Practical industrial fabrication — close to the project, connected to engineering.",
+      "illustration": "fabrication",
+      "href": "/fabrication.html"
+    }
+  ],
+  "serviceIndex": {
+    "title": "All disciplines",
+    "lead": "Seven services in one chain — from calculations and materials to installation and fabrication in Atyrau.",
+    "cta": {
+      "title": "Need several services?",
+      "text": "Send isometrics or a line list — an engineer confirms scope and timing.",
+      "href": "#request"
+    }
+  },
+  "contactSection": {
+    "id": "request",
+    "title": "Contact Us",
+    "lines": [
+      {
+        "text": "+7 701 054 07 18",
+        "href": "tel:+77010540718"
+      },
+      {
+        "text": "sales@supros.kz",
+        "href": "mailto:sales@supros.kz"
+      },
+      {
+        "text": "РК, Атырау, пр. К. Сатпаева, 17Б, БЦ Atyrau Plaza, офис №511"
+      }
+    ],
+    "form": {
+      "action": "/contacts.html",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "autocomplete": "name",
+          "placeholder": "Your name",
+          "required": true
+        },
+        {
+          "name": "company",
+          "label": "Company",
+          "type": "text",
+          "autocomplete": "organization",
+          "placeholder": "Company name"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "autocomplete": "email",
+          "placeholder": "name@company.kz",
+          "required": true,
+          "wide": true
+        },
+        {
+          "name": "request",
+          "label": "Request type",
+          "type": "text",
+          "placeholder": "Facility, scope, deadline",
+          "wide": true
+        }
+      ],
+      "submit": "Send",
+      "consent": {
+        "text": "I consent to the processing of my personal data in accordance with the",
+        "link": {
+          "label": "Privacy Policy",
+          "href": "/privacy.html"
+        }
+      }
+    }
+  }
+}

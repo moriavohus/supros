@@ -1,0 +1,8 @@
+{#- A_Chip: плашка с подписью (Figma «Scope» первого экрана услуги).
+    opts: icon (по умолчанию check, false — без иконки), tone (glass — белая 30% на фото),
+    tag (li по умолчанию — ставится в <ul>; span — одиночная плашка) -#}
+{% from "atoms/Icon/Icon.njk" import Icon %}
+{% macro Chip(label, opts={}) -%}
+{% set tag = opts.tag or 'li' %}
+<{{ tag }} class="A_Chip{% if opts.tone %} A_Chip--{{ opts.tone }}{% endif %} Body Body--l">{% if opts.icon !== false %}{{ Icon(opts.icon or 'check') }}{% endif %}{{ label }}</{{ tag }}>
+{%- endmacro %}

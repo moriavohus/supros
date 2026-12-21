@@ -1,0 +1,4 @@
+{#- A_Icon: значок маской, цвет — currentColor. name — модификатор A_Icon--name. -#}
+{% macro Icon(name, class='') -%}
+<span class="A_Icon A_Icon--{{ name }}{% if class %} {{ class }}{% endif %}" aria-hidden="true"></span>
+{%- endmacro %}

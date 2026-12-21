@@ -1,0 +1,19 @@
+/* ===== M_SectionHead ===== */
+/* Шапка секции: необязательный номер, заголовок, лид. Шаг между ними 24,
+   у первого экрана — 20 (переменная --head-gap). */
+
+.M_SectionHead {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--head-gap, var(--space-3));
+
+  p {
+    max-width: var(--size-measure);
+  }
+
+  /* абзацы лида идут подряд с шагом 16 */
+  p + p {
+    margin-top: calc(var(--space-2) - var(--head-gap, var(--space-3)));
+  }
+}

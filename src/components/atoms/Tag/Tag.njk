@@ -1,0 +1,4 @@
+{#- A_Tag: ярлык (AI-powered). caption — мобильный кегль подписи -#}
+{% macro Tag(label, caption=true) -%}
+<span class="A_Tag Note{% if caption %} mCaption{% endif %}">{{ label }}</span>
+{%- endmacro %}

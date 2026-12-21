@@ -1,0 +1,12 @@
+{#- M_FileRow: файл для скачивания (Figma Web/File row 2635:12675) — ярлык типа, название и подпись,
+    ссылка-действие справа. file: type, title, meta, href, action. Ставится в <ul>. -#}
+{% macro FileRow(file) -%}
+<li class="M_FileRow">
+  <span class="M_FileType Caps">{{ file.type or 'PDF' }}</span>
+  <span class="M_FileText">
+    <span class="Subtitle mBody">{{ file.title }}</span>
+    <span class="Note">{{ file.meta }}</span>
+  </span>
+  <a class="Body Body--l" href="{{ file.href }}" download>{{ file.action or 'Download' }}<span class="U_VisuallyHidden"> {{ file.title }}</span></a>
+</li>
+{%- endmacro %}

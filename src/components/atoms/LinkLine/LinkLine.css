@@ -1,0 +1,57 @@
+/* ===== A_LinkLine ===== */
+/* Ссылка с полоской под ней (Figma 2377:2461, 2392:2654) — единственный вид
+   текстовой ссылки-кнопки на странице, всегда стилем «Supros/Subtitle 20».
+   Короткая — текст отбит от краёв полоски на 12. Широкая (--wide) — во всю
+   плитку: текст слева, стрелка справа, полоска под обоими. При наведении
+   полоска набирает полный цвет. Текст переносится: длинная подпись на узком экране
+   не должна распирать страницу. Цвет полоски — переменная --line-color: по умолчанию белая,
+   на светлом фоне секция задаёт тёмную. */
+
+.A_LinkLine {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-inline: var(--space-1-5);
+  color: inherit;
+
+  &::after {
+    content: '';
+    height: var(--stroke);
+    margin-inline: calc(-1 * var(--space-1-5));
+    background: var(--line-color, var(--color-white-30));
+    border-radius: var(--radius-pill);
+    transition: background var(--transition-fast);
+  }
+
+  &:hover::after,
+  &:focus-visible::after {
+    background: currentcolor;
+  }
+}
+
+.A_LinkLine--wide {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: var(--space-1-5);
+  padding: var(--space-1-5) 0 0;
+
+  &::after {
+    grid-column: 1 / -1;
+    margin-inline: 0;
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* Короткая ссылка с полоской на телефоне во всю ширину блока: текст на
+     кромке, над ним поле 8. Шаг до полоски — 8, в About и обучении — 4. */
+  .A_LinkLine:not(.A_LinkLine--wide) {
+    align-self: stretch;
+    padding: var(--space-1) 0 0;
+
+    &::after {
+      margin-inline: 0;
+    }
+  }
+}

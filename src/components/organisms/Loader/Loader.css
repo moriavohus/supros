@@ -1,0 +1,87 @@
+/* ===== O_Loader ===== */
+/* Экран загрузки (по образцу aspensearch.com, loader.js). Тёмная бирюзовая
+   панель на весь экран, в центре логотип SUPROS: за --loader-load он
+   проявляется, вырастая с 0.4, и дальше ещё --loader-scale дорастает с 0.3
+   до полного размера — два шага на двух вложенных слоях. Всё время знак
+   медленно вращается монетой. Через --loader-load панель стирается влево.
+   Анимация целиком на CSS: без скрипта экран тоже уходит, скрипт только
+   держит прокрутку и даёт сигнал тексту. */
+
+.O_Loader {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--color-accent-deep);
+  animation: loader-wipe var(--loader-wipe) var(--ease-wipe) var(--loader-load) forwards;
+
+  &[data-done] {
+    display: none;
+  }
+}
+
+.A_LoaderMark {
+  perspective: 1000px;
+  animation: loader-load var(--loader-load) var(--ease-wipe) both;
+
+  > span {
+    display: block;
+    animation: loader-scale var(--loader-scale) var(--ease-wipe) var(--loader-load) both;
+  }
+
+  /* сам знак — логотип SUPROS маской, вращается вокруг вертикали */
+  > span::before {
+    content: '';
+    display: block;
+    width: var(--size-loader-mark);
+    aspect-ratio: 120 / 25;
+    background: var(--color-white-12);
+    mask: url('/src/images/logos/supros.svg') no-repeat center / contain;
+    animation: loader-spin var(--loader-spin) linear infinite;
+  }
+}
+
+@keyframes loader-wipe {
+  from {
+    clip-path: inset(0);
+  }
+
+  to {
+    visibility: hidden;
+    clip-path: inset(0 100% 0 0);
+  }
+}
+
+@keyframes loader-load {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+}
+
+@keyframes loader-scale {
+  from {
+    transform: scale(0.3);
+  }
+}
+
+@keyframes loader-spin {
+  to {
+    transform: rotateY(-360deg);
+  }
+}
+
+/* пока экран загрузки на месте, страница не прокручивается */
+html[data-loading] {
+  overflow: hidden;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  /* без движения экрана загрузки нет, текст стоит сразу */
+  .O_Loader {
+    display: none;
+  }
+}
