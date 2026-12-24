@@ -9,7 +9,7 @@
   align-items: center;
   gap: var(--space-0-75);
   padding: var(--space-3-5);
-  border: var(--hairline) dashed var(--color-control-line);
+  border: var(--stroke) dashed var(--color-control-line);
   border-radius: var(--radius-s);
   color: var(--color-ink);
   text-align: center;

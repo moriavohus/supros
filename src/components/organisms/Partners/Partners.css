@@ -9,9 +9,18 @@
   background: var(--color-surface);
   color: var(--color-accent-deep);
 
-  h2 {
+  /* заголовок и подводка Lead 17 через 10 (Figma 2-7471) */
+  .M_PartnersHead {
+    display: flex;
     grid-column: 1 / -1;
+    flex-direction: column;
+    gap: var(--space-1-25);
     padding-block: var(--space-7-5);
+
+    p {
+      max-width: var(--size-measure-s);
+      color: var(--color-ink);
+    }
   }
 
   .M_Memberships {
@@ -45,12 +54,20 @@
     li {
       display: grid;
       place-items: center;
-      padding: var(--space-2) var(--space-1);
-      border: var(--hairline) solid var(--color-ink-08);
+      padding: var(--space-2);
+      border: var(--stroke) solid var(--color-ink-08);
       background: var(--color-surface);
       color: var(--color-text-muted);
       text-align: center;
       overflow-wrap: anywhere;
+    }
+
+    /* логотип по ширине ячейки с полями 16, высокий упирается в высоту */
+    img {
+      width: 100%;
+      height: auto;
+      max-height: var(--space-10);
+      object-fit: contain;
     }
   }
 }
@@ -96,7 +113,7 @@
   .O_Partners {
     padding-block: var(--space-6-25);
 
-    h2 {
+    .M_PartnersHead {
       padding-block: 0 var(--space-5);
     }
 

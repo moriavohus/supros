@@ -27,18 +27,18 @@
   }
 
   .T_InfoTile:nth-child(4n + 1) {
-    margin-left: calc(-1 * var(--grid-margin));
+    margin-left: calc(-1 * var(--page-margin));
 
     .M_InfoTileBody {
-      padding-left: var(--grid-margin);
+      padding-left: var(--page-margin);
     }
   }
 
   .T_InfoTile:nth-child(4n) {
-    margin-right: calc(-1 * var(--grid-margin));
+    margin-right: calc(-1 * var(--page-margin));
 
     .M_InfoTileBody {
-      padding-right: var(--grid-margin);
+      padding-right: var(--page-margin);
     }
   }
 }

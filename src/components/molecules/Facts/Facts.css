@@ -1,0 +1,39 @@
+/* ===== M_Facts ===== */
+/* Цифры на стекле первого экрана (Fabrication, Materials Supply, главная):
+   белая линия сверху, значения в ряд по верху, подпись под значением. */
+
+.M_Facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+  margin: 0;
+  padding-top: var(--space-3);
+  border-top: var(--stroke) solid var(--color-white-30);
+}
+
+/* значение над подписью (в разметке подпись первая) */
+.M_Fact {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: var(--space-half);
+
+  dt {
+    color: var(--color-text-inverse-muted);
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* колонки поровну по две, подписи переносятся */
+  .M_Facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+    align-self: stretch;
+  }
+}

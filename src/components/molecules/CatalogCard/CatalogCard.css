@@ -6,7 +6,7 @@
 .T_CatalogCard {
   display: flex;
   min-height: var(--height-block);
-  border: var(--hairline) solid var(--color-surface);
+  border: var(--stroke) solid var(--color-surface);
   background: var(--color-surface-muted);
   color: var(--color-ink);
 }

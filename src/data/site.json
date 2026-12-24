@@ -5,7 +5,7 @@
     {
       "code": "ru",
       "label": "RU",
-      "name": "Russian",
+      "name": "Русский",
       "hreflang": "ru",
       "href": "/ru/"
     },
@@ -19,7 +19,7 @@
     {
       "code": "kk",
       "label": "KZ",
-      "name": "Kazakh",
+      "name": "Қазақша",
       "hreflang": "kk",
       "href": "/kz/"
     }
@@ -31,6 +31,22 @@
   "cta": {
     "label": "Contact Us",
     "href": "/contacts.html"
+  },
+  "ui": {
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main navigation",
+    "footerNav": "Footer navigation",
+    "breadcrumb": "Breadcrumb",
+    "language": "Language",
+    "learnMore": "Learn More",
+    "download": "Download",
+    "home": "home",
+    "search": "Search",
+    "searchPlaceholder": "Search the site",
+    "searchClose": "Close search",
+    "searchEmpty": "Nothing found. Try another word.",
+    "searchCount": "Results: {n}"
   },
   "nav": [
     {
@@ -72,8 +88,198 @@
     },
     {
       "label": "Projects",
-      "href": "/projects.html",
-      "headerOnly": true
+      "href": "/projects.html"
+    },
+    {
+      "label": "About",
+      "items": [
+        {
+          "label": "Company",
+          "href": "/about.html"
+        },
+        {
+          "label": "Quality & HSE",
+          "href": "/quality-hse.html"
+        },
+        {
+          "label": "Trainings",
+          "href": "/trainings.html",
+          "alias": true
+        },
+        {
+          "label": "Careers",
+          "href": "/careers.html"
+        }
+      ]
+    },
+    {
+      "label": "Social Responsibility",
+      "href": "/social-responsibility.html",
+      "match": [
+        "/social-responsibility.html",
+        "/sustainability.html",
+        "/education-science-sports.html",
+        "/internships.html",
+        "/idea-hub.html"
+      ]
+    },
+    {
+      "label": "Contact",
+      "contact": true,
+      "items": [
+        {
+          "label": "Contact an Engineer",
+          "href": "/contacts.html#request"
+        },
+        {
+          "label": "Partnership Proposal",
+          "href": "/contacts.html#request"
+        },
+        {
+          "label": "Sales Department",
+          "href": "/contacts.html"
+        },
+        {
+          "label": "Office",
+          "href": "/contacts.html"
+        },
+        {
+          "label": "Warehouse",
+          "href": "/contacts.html"
+        }
+      ]
+    }
+  ],
+  "footerNav": [
+    {
+      "label": "Services",
+      "items": [
+        {
+          "label": "Industrial insulation",
+          "href": "/industrial-insulation.html"
+        },
+        {
+          "label": "Refractory services",
+          "href": "/refractory-services.html"
+        },
+        {
+          "label": "Passive fire protection",
+          "href": "/passive-fire-protection.html"
+        },
+        {
+          "label": "Protective coatings",
+          "href": "/protective-coatings.html"
+        },
+        {
+          "label": "Engineering",
+          "href": "/engineering.html"
+        },
+        {
+          "label": "Materials Supply",
+          "href": "/materials-supply.html"
+        },
+        {
+          "label": "Fabrication in Atyrau",
+          "href": "/fabrication.html"
+        },
+        {
+          "label": "Trainings",
+          "href": "/trainings.html"
+        }
+      ]
+    },
+    {
+      "label": "Projects",
+      "items": [
+        {
+          "label": "All projects",
+          "href": "/projects.html"
+        },
+        {
+          "label": "TCO FGP case",
+          "href": "/project-tco-fgp.html"
+        }
+      ]
+    },
+    {
+      "label": "About",
+      "items": [
+        {
+          "label": "Company",
+          "href": "/about.html"
+        },
+        {
+          "label": "Quality & HSE",
+          "href": "/quality-hse.html"
+        },
+        {
+          "label": "Careers",
+          "href": "/careers.html"
+        },
+        {
+          "label": "Social responsibility",
+          "href": "/social-responsibility.html"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "items": [
+        {
+          "label": "Contact us",
+          "href": "/contacts.html"
+        },
+        {
+          "label": "sales@supros.kz",
+          "href": "mailto:sales@supros.kz"
+        },
+        {
+          "label": "+7 701 054 07 18",
+          "href": "tel:+77010540718"
+        },
+        {
+          "label": "Atyrau Plaza, office 511"
+        }
+      ]
+    }
+  ],
+  "footerHome": [
+    {
+      "label": "Services",
+      "items": [
+        {
+          "label": "Industrial Insulation",
+          "href": "/industrial-insulation.html"
+        },
+        {
+          "label": "Refractory Services",
+          "href": "/refractory-services.html"
+        },
+        {
+          "label": "Passive Fire Protection",
+          "href": "/passive-fire-protection.html"
+        },
+        {
+          "label": "Protective Coatings",
+          "href": "/protective-coatings.html"
+        },
+        {
+          "label": "Engineering",
+          "href": "/engineering.html"
+        },
+        {
+          "label": "Materials Supply",
+          "href": "/materials-supply.html"
+        },
+        {
+          "label": "Fabrication",
+          "href": "/fabrication.html"
+        },
+        {
+          "label": "Training",
+          "href": "/trainings.html"
+        }
+      ]
     },
     {
       "label": "About",
@@ -104,8 +310,7 @@
         },
         {
           "label": "Projects",
-          "href": "/projects.html",
-          "footerOnly": true
+          "href": "/projects.html"
         }
       ]
     },
@@ -136,11 +341,11 @@
       "items": [
         {
           "label": "Contact an Engineer",
-          "href": "#request"
+          "href": "/contacts.html#request"
         },
         {
           "label": "Partnership Proposal",
-          "href": "#request"
+          "href": "/contacts.html#request"
         },
         {
           "label": "Sales Department",
@@ -158,22 +363,32 @@
     }
   ],
   "footer": {
-    "links": [
+    "homeLinks": [
       {
         "label": "Download Company Profile",
         "href": "/supros-presentation.pdf",
         "download": true
       },
       {
+        "label": "Privacy Policy",
+        "href": "/privacy.html"
+      },
+      {
+        "label": "Documents",
+        "href": "/documents.html"
+      }
+    ],
+    "links": [
+      {
         "label": "Documents",
         "href": "/documents.html"
       },
       {
-        "label": "Privacy Policy",
+        "label": "Privacy policy",
         "href": "/privacy.html"
       }
     ],
-    "copyright": "© 2026 SUPROS. All rights reserved."
+    "copyright": "© 2026 SUPROS Engineering & Supply LLP"
   },
   "contacts": [
     {
@@ -438,7 +653,7 @@
     "cta": {
       "title": "Need several services?",
       "text": "Send isometrics or a line list — an engineer confirms scope and timing.",
-      "href": "#request"
+      "href": "/contacts.html#request"
     }
   },
   "contactSection": {
@@ -454,7 +669,7 @@
         "href": "mailto:sales@supros.kz"
       },
       {
-        "text": "РК, Атырау, пр. К. Сатпаева, 17Б, БЦ Atyrau Plaza, офис №511"
+        "text": "Office 511, Atyrau Plaza Business Center, 17B K. Satpayev Avenue, Atyrau"
       }
     ],
     "form": {

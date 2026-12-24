@@ -4,7 +4,7 @@
 {% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
 {% from "atoms/Icon/Icon.njk" import Icon %}
 {% from "atoms/Tag/Tag.njk" import Tag %}
-{% macro ServiceCard(card, linkLabel='Learn More') -%}
+{% macro ServiceCard(card, linkLabel=ui.learnMore) -%}
 <article class="T_Card T_Service{% if card.tone %} T_Service--{{ card.tone }}{% endif %}">
   {% call CardHead({ title: card.title, titleClass: 'Title Title--xl mHeading', lead: card.lead, leadClass: 'Subtitle mBody' }) %}{% if card.tag %}{{ Tag(card.tag, false) }}{% endif %}{% endcall %}
   {% if card.icon %}{{ Icon(card.icon) }}{% endif %}

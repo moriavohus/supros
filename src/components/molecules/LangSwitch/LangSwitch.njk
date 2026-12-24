@@ -5,7 +5,7 @@
 {% for lang in languages %}{% if lang.current %}{% set current = lang %}{% endif %}{% endfor %}
 {% for lang in languages %}{% if lang.current %}
 <details class="M_MenuGroup U_WideOnly">
-  <summary class="A_MenuSummary Lead" aria-label="Language: {{ lang.name }}">
+  <summary class="A_MenuSummary Lead" aria-label="{{ ui.language }}: {{ lang.name }}">
     {{ lang.label }}
     <span class="A_Chevron" aria-hidden="true"></span>
   </summary>
@@ -17,7 +17,7 @@
 </details>
 {% endif %}{% endfor %}
 {% else %}
-<div class="M_LangSwitch U_NarrowOnly" role="group" aria-label="Language">
+<div class="M_LangSwitch U_NarrowOnly" role="group" aria-label="{{ ui.language }}">
   {% for lang in languages %}
   {% if lang.current %}
   <span class="A_LangOption Lead mBody" aria-current="true">{{ lang.label }}</span>

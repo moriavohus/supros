@@ -1,4 +1,4 @@
 {#- A_Logo: логотип-ссылка на главную -#}
 {% macro Logo(site, class='') -%}
-<a class="A_Logo{% if class %} {{ class }}{% endif %}" href="/" aria-label="{{ site.name }} — home"></a>
+<a class="A_Logo{% if class %} {{ class }}{% endif %}" href="/" aria-label="{{ site.name }} — {{ ui.home }}"></a>
 {%- endmacro %}

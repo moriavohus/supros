@@ -1,30 +1,28 @@
-{#- Главная. Порядок секций — как в макете (Figma HR9r…:2816:34585),
+{#- Главная. Порядок секций — как в финальном макете (Figma 8hM2…:2:4093),
     содержимое — src/data/index.json. -#}
 {% extends "layouts/Base/Base.njk" %}
 {% from "organisms/Hero/Hero.njk" import Hero %}
 {% from "organisms/About/About.njk" import About %}
-{% from "organisms/Numbers/Numbers.njk" import Numbers %}
 {% from "organisms/Clients/Clients.njk" import Clients %}
 {% from "organisms/Band/Band.njk" import Band %}
 {% from "organisms/Disciplines/Disciplines.njk" import Disciplines %}
-{% from "organisms/Chain/Chain.njk" import Chain %}
+{% from "organisms/Process/Process.njk" import Process %}
 {% from "organisms/Training/Training.njk" import Training %}
 {% from "organisms/Materials/Materials.njk" import Materials %}
 {% from "organisms/Social/Social.njk" import Social %}
 {% from "organisms/Projects/Projects.njk" import Projects %}
-{% from "organisms/Contact/Contact.njk" import Contact %}
+{% from "organisms/ContactSection/ContactSection.njk" import ContactSection %}
 
 {% block content %}
 {{ Hero(page.hero) }}
 {{ About(page.about) }}
-{{ Numbers(page.numbers) }}
 {{ Clients(page.clients, site.clientLogos) }}
 {{ Band(page.band) }}
 {{ Disciplines(page.disciplines) }}
-{{ Chain(page.chain) }}
-{{ Training(page.training) }}
+{{ Process(page.process) }}
 {{ Materials(page.materials) }}
+{{ Training(page.training) }}
 {{ Social(page.social) }}
 {{ Projects(page.projects) }}
-{{ Contact(page.contact, site) }}
+{{ ContactSection(site.contactSection, page.contact) }}
 {% endblock %}

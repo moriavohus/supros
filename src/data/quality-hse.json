@@ -49,9 +49,9 @@
   "documents": {
     "title": "Quality documents",
     "files": [
-      { "type": "PDF", "title": "Quality documents", "meta": "PDF · file from client", "href": "/documents.html" },
-      { "type": "PDF", "title": "Certificates and licences", "meta": "PDF · file from client", "href": "/documents.html" },
-      { "type": "PDF", "title": "Company profile", "meta": "PDF · 8 MB", "href": "/supros-presentation.pdf" }
+      { "type": "PDF", "title": "Quality documents", "meta": "PDF", "href": "/documents.html" },
+      { "type": "PDF", "title": "Certificates and licences", "meta": "PDF", "href": "/documents.html" },
+      { "type": "PDF", "title": "Company profile", "meta": "PDF, 8 MB", "href": "/supros-presentation.pdf" }
     ]
   },
   "contact": {

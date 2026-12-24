@@ -28,8 +28,8 @@
     position: absolute;
     z-index: -1;
     top: 0;
-    left: calc(-1 * var(--grid-margin));
-    width: calc(100% + var(--grid-margin));
+    left: calc(-1 * var(--page-margin));
+    width: calc(100% + var(--page-margin));
     max-width: none;
     height: 100%;
     object-fit: cover;
@@ -41,6 +41,11 @@
     grid-column: span 2;
     flex-direction: column;
     background: url('/src/images/supply/aerial.jpg') center / cover;
+
+    /* плитки до края окна, содержимое — в пределах контейнера */
+    > * {
+      padding-right: calc(var(--tile-pad) + var(--wide-gutter));
+    }
   }
 }
 

@@ -1,0 +1,19 @@
+{#- O_Process: How we work на главной (Figma main «How we work»). Слева
+    заголовок Title 28, справа до края окна нумерованные шаги Title 40 на
+    surface-soft, под ними подпись. process: title, steps [строка], note -#}
+{% macro Process(process) -%}
+<section class="O_Process W_Grid" id="{{ process.id }}">
+  <h2 class="M_ProcessTitle Title Title--l mTitle U_BleedStart" data-reveal>{{ process.title }}</h2>
+  <div class="M_ProcessBody U_BleedEnd">
+    <ol class="M_ProcessList">
+      {% for step in process.steps %}
+      <li class="M_ProcessStep">
+        <span class="Title Title--xl mTitleL" aria-hidden="true">{{ loop.index }}</span>
+        <h3 class="Title Title--xl mTitleL" data-reveal>{{ step }}</h3>
+      </li>
+      {% endfor %}
+    </ol>
+    {% if process.note %}<p class="M_ProcessNote Body Body--l mBody">{{ process.note }}</p>{% endif %}
+  </div>
+</section>
+{%- endmacro %}

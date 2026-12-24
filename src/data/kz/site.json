@@ -1,0 +1,720 @@
+{
+  "name": "SUPROS",
+  "url": "https://supros.kz",
+  "languages": [
+    {
+      "code": "ru",
+      "label": "RU",
+      "name": "Русский",
+      "hreflang": "ru",
+      "href": "/ru/"
+    },
+    {
+      "code": "en",
+      "label": "EN",
+      "name": "English",
+      "hreflang": "en",
+      "current": true
+    },
+    {
+      "code": "kk",
+      "label": "KZ",
+      "name": "Қазақша",
+      "hreflang": "kk",
+      "href": "/kz/"
+    }
+  ],
+  "profile": {
+    "label": "Компания презентациясын жүктеу",
+    "href": "/supros-presentation.pdf"
+  },
+  "cta": {
+    "label": "Байланысу",
+    "href": "/contacts.html"
+  },
+  "ui": {
+    "openMenu": "Мәзірді ашу",
+    "closeMenu": "Мәзірді жабу",
+    "mainNav": "Негізгі навигация",
+    "footerNav": "Төменгі навигация",
+    "breadcrumb": "Навигация тізбегі",
+    "language": "Тіл",
+    "learnMore": "Толығырақ",
+    "download": "Жүктеу",
+    "home": "басты бет",
+    "search": "Іздеу",
+    "searchPlaceholder": "Сайт бойынша іздеу",
+    "searchClose": "Іздеуді жабу",
+    "searchEmpty": "Ештеңе табылмады. Басқа сөзді көріңіз.",
+    "searchCount": "Табылды: {n}"
+  },
+  "nav": [
+    {
+      "label": "Қызметтер",
+      "items": [
+        {
+          "label": "Өнеркәсіптік оқшаулау",
+          "href": "/industrial-insulation.html"
+        },
+        {
+          "label": "Отқа төзімді жұмыстар",
+          "href": "/refractory-services.html"
+        },
+        {
+          "label": "Пассивті өрттен қорғау",
+          "href": "/passive-fire-protection.html"
+        },
+        {
+          "label": "Қорғаныш жабындары",
+          "href": "/protective-coatings.html"
+        },
+        {
+          "label": "Инжиниринг",
+          "href": "/engineering.html"
+        },
+        {
+          "label": "Материалдар жеткізу",
+          "href": "/materials-supply.html"
+        },
+        {
+          "label": "Өндіріс",
+          "href": "/fabrication.html"
+        },
+        {
+          "label": "Оқыту",
+          "href": "/trainings.html"
+        }
+      ]
+    },
+    {
+      "label": "Жобалар",
+      "href": "/projects.html"
+    },
+    {
+      "label": "Компания туралы",
+      "items": [
+        {
+          "label": "Компания",
+          "href": "/about.html"
+        },
+        {
+          "label": "Сапа және HSE",
+          "href": "/quality-hse.html"
+        },
+        {
+          "label": "Оқыту",
+          "href": "/trainings.html",
+          "alias": true
+        },
+        {
+          "label": "Мансап",
+          "href": "/careers.html"
+        }
+      ]
+    },
+    {
+      "label": "Әлеуметтік жауапкершілік",
+      "href": "/social-responsibility.html",
+      "match": [
+        "/social-responsibility.html",
+        "/sustainability.html",
+        "/education-science-sports.html",
+        "/internships.html",
+        "/idea-hub.html"
+      ]
+    },
+    {
+      "label": "Байланыс",
+      "contact": true,
+      "items": [
+        {
+          "label": "Инженермен байланысу",
+          "href": "/contacts.html#request"
+        },
+        {
+          "label": "Серіктестік ұсынысы",
+          "href": "/contacts.html#request"
+        },
+        {
+          "label": "Сату бөлімі",
+          "href": "/contacts.html"
+        },
+        {
+          "label": "Кеңсе",
+          "href": "/contacts.html"
+        },
+        {
+          "label": "Қойма",
+          "href": "/contacts.html"
+        }
+      ]
+    }
+  ],
+  "footerNav": [
+    {
+      "label": "Қызметтер",
+      "items": [
+        {
+          "label": "Өнеркәсіптік оқшаулау",
+          "href": "/industrial-insulation.html"
+        },
+        {
+          "label": "Отқа төзімді жұмыстар",
+          "href": "/refractory-services.html"
+        },
+        {
+          "label": "Пассивті өрттен қорғау",
+          "href": "/passive-fire-protection.html"
+        },
+        {
+          "label": "Қорғаныш жабындары",
+          "href": "/protective-coatings.html"
+        },
+        {
+          "label": "Инжиниринг",
+          "href": "/engineering.html"
+        },
+        {
+          "label": "Материалдар жеткізу",
+          "href": "/materials-supply.html"
+        },
+        {
+          "label": "Атыраудағы өндіріс",
+          "href": "/fabrication.html"
+        },
+        {
+          "label": "Оқыту",
+          "href": "/trainings.html"
+        }
+      ]
+    },
+    {
+      "label": "Жобалар",
+      "items": [
+        {
+          "label": "Барлық жобалар",
+          "href": "/projects.html"
+        },
+        {
+          "label": "TCO FGP кейсі",
+          "href": "/project-tco-fgp.html"
+        }
+      ]
+    },
+    {
+      "label": "Компания туралы",
+      "items": [
+        {
+          "label": "Компания",
+          "href": "/about.html"
+        },
+        {
+          "label": "Сапа және HSE",
+          "href": "/quality-hse.html"
+        },
+        {
+          "label": "Мансап",
+          "href": "/careers.html"
+        },
+        {
+          "label": "Әлеуметтік жауапкершілік",
+          "href": "/social-responsibility.html"
+        }
+      ]
+    },
+    {
+      "label": "Байланыс",
+      "items": [
+        {
+          "label": "Бізбен байланысу",
+          "href": "/contacts.html"
+        },
+        {
+          "label": "sales@supros.kz",
+          "href": "mailto:sales@supros.kz"
+        },
+        {
+          "label": "+7 701 054 07 18",
+          "href": "tel:+77010540718"
+        },
+        {
+          "label": "Atyrau Plaza, №511 кеңсе"
+        }
+      ]
+    }
+  ],
+  "footerHome": [
+    {
+      "label": "Қызметтер",
+      "items": [
+        {
+          "label": "Өнеркәсіптік оқшаулау",
+          "href": "/industrial-insulation.html"
+        },
+        {
+          "label": "Отқа төзімді жұмыстар",
+          "href": "/refractory-services.html"
+        },
+        {
+          "label": "Пассивті өрттен қорғау",
+          "href": "/passive-fire-protection.html"
+        },
+        {
+          "label": "Қорғаныш жабындары",
+          "href": "/protective-coatings.html"
+        },
+        {
+          "label": "Инжиниринг",
+          "href": "/engineering.html"
+        },
+        {
+          "label": "Материалдар жеткізу",
+          "href": "/materials-supply.html"
+        },
+        {
+          "label": "Өндіріс",
+          "href": "/fabrication.html"
+        },
+        {
+          "label": "Оқыту",
+          "href": "/trainings.html"
+        }
+      ]
+    },
+    {
+      "label": "Компания туралы",
+      "items": [
+        {
+          "label": "Компания және миссия",
+          "href": "/about.html"
+        },
+        {
+          "label": "Біздің команда",
+          "href": "/about.html#team"
+        },
+        {
+          "label": "Біздің клиенттер",
+          "href": "/about.html#clients"
+        },
+        {
+          "label": "Серіктестер және мүшелік",
+          "href": "/about.html#partners"
+        },
+        {
+          "label": "Сапа және HSE",
+          "href": "/quality-hse.html"
+        },
+        {
+          "label": "Мансап",
+          "href": "/careers.html"
+        },
+        {
+          "label": "Жобалар",
+          "href": "/projects.html"
+        }
+      ]
+    },
+    {
+      "label": "Әлеуметтік жауапкершілік",
+      "items": [
+        {
+          "label": "Тұрақты даму",
+          "href": "/sustainability.html"
+        },
+        {
+          "label": "Білім, ғылым және спорттағы серіктестік",
+          "href": "/education-science-sports.html"
+        },
+        {
+          "label": "Idea Hub",
+          "href": "/idea-hub.html"
+        },
+        {
+          "label": "Тағылымдамалар",
+          "href": "/internships.html"
+        }
+      ]
+    },
+    {
+      "label": "Байланыс",
+      "contact": true,
+      "items": [
+        {
+          "label": "Инженермен байланысу",
+          "href": "/contacts.html#request"
+        },
+        {
+          "label": "Серіктестік ұсынысы",
+          "href": "/contacts.html#request"
+        },
+        {
+          "label": "Сату бөлімі",
+          "href": "/contacts.html"
+        },
+        {
+          "label": "Кеңсе",
+          "href": "/contacts.html"
+        },
+        {
+          "label": "Қойма",
+          "href": "/contacts.html"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "homeLinks": [
+      {
+        "label": "Компания презентациясын жүктеу",
+        "href": "/supros-presentation.pdf",
+        "download": true
+      },
+      {
+        "label": "Құпиялылық саясаты",
+        "href": "/privacy.html"
+      },
+      {
+        "label": "Құжаттар",
+        "href": "/documents.html"
+      }
+    ],
+    "links": [
+      {
+        "label": "Құжаттар",
+        "href": "/documents.html"
+      },
+      {
+        "label": "Құпиялылық саясаты",
+        "href": "/privacy.html"
+      }
+    ],
+    "copyright": "© 2026 «SUPROS Engineering & Supply» ЖШС"
+  },
+  "contacts": [
+    {
+      "title": "Кеңсе",
+      "tone": "pale",
+      "lines": [
+        {
+          "text": "Atyrau Plaza бизнес-орталығы, 511-кеңсе"
+        },
+        {
+          "text": "Қ. Сәтбаев даңғылы, 17Б, Атырау, Қазақстан"
+        }
+      ]
+    },
+    {
+      "title": "Сату бөлімі",
+      "lines": [
+        {
+          "text": "+7 701 054 07 18",
+          "href": "tel:+77010540718"
+        },
+        {
+          "text": "sales@supros.kz",
+          "href": "mailto:sales@supros.kz"
+        }
+      ]
+    },
+    {
+      "title": "Жалпы сұрақтар",
+      "tone": "pale",
+      "lines": [
+        {
+          "text": "+7 775 393 93 25",
+          "href": "tel:+77753939325"
+        },
+        {
+          "text": "info@supros.kz",
+          "href": "mailto:info@supros.kz"
+        }
+      ]
+    },
+    {
+      "title": "Бизнесті дамыту және серіктестік",
+      "lines": [
+        {
+          "text": "+7 777 611 85 96",
+          "href": "tel:+77776118596"
+        },
+        {
+          "text": "bd@supros.kz",
+          "href": "mailto:bd@supros.kz"
+        }
+      ]
+    }
+  ],
+  "clientLogos": [
+    {
+      "src": "/src/images/clients/client-01.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-02.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-03.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-04.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-05.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-06.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-07.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-08.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-09.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-10.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-11.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-12.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-13.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-14.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-15.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-16.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-17.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-18.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-19.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-20.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-21.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-22.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-23.png",
+      "alt": ""
+    },
+    {
+      "src": "/src/images/clients/client-24.png",
+      "alt": ""
+    }
+  ],
+  "requestForm": {
+    "action": "/contacts.html",
+    "fields": [
+      {
+        "name": "name",
+        "label": "Аты-жөні",
+        "type": "text",
+        "autocomplete": "name",
+        "required": true
+      },
+      {
+        "name": "company",
+        "label": "Компания",
+        "type": "text",
+        "autocomplete": "organization"
+      },
+      {
+        "name": "email",
+        "label": "Электрондық пошта",
+        "type": "email",
+        "autocomplete": "email",
+        "required": true,
+        "wide": true
+      },
+      {
+        "name": "request",
+        "label": "Өтінім түрі",
+        "type": "select",
+        "wide": true,
+        "options": [
+          "Инжинирингтік қызметтер",
+          "Материалдар жеткізу",
+          "Оқыту",
+          "Серіктестік",
+          "Басқа"
+        ]
+      },
+      {
+        "name": "message",
+        "label": "Хабарламаңыз",
+        "type": "textarea",
+        "rows": 3,
+        "wide": true
+      }
+    ],
+    "submit": "Өтінім жіберу",
+    "consent": {
+      "text": "Дербес деректерімді өңдеуге келесі құжатқа сәйкес келісім беремін:",
+      "link": {
+        "label": "Құпиялылық саясаты",
+        "href": "/privacy.html"
+      }
+    }
+  },
+  "services": [
+    {
+      "slug": "industrial-insulation",
+      "title": "Өнеркәсіптік оқшаулау",
+      "text": "Құбырларды, ыдыстар мен жабдықтарды жылу және дыбыс оқшаулау.",
+      "illustration": "hot-insulation",
+      "href": "/industrial-insulation.html"
+    },
+    {
+      "slug": "refractory-services",
+      "title": "Отқа төзімді жұмыстар",
+      "text": "Отпен қыздырылатын технологиялық жабдықтың жоғары температуралы футеровкасы.",
+      "illustration": "refractory",
+      "href": "/refractory-services.html"
+    },
+    {
+      "slug": "passive-fire-protection",
+      "title": "Пассивті өрттен қорғау",
+      "text": "Маңызды болат конструкциялар мен жабдықты белгіленген өрт сценарийлерінен қорғау.",
+      "illustration": "fire-protection",
+      "href": "/passive-fire-protection.html"
+    },
+    {
+      "slug": "protective-coatings",
+      "title": "Қорғаныш жабындары",
+      "text": "Өнеркәсіптік металл конструкцияларды, құбырларды, резервуарлар мен құбыр жалғауларын беттік қорғау.",
+      "illustration": "industrial-painting",
+      "href": "/protective-coatings.html"
+    },
+    {
+      "slug": "engineering",
+      "title": "Инжиниринг",
+      "text": "Жылу есептеулері, AI көмегімен материалдар көлемін есептеу (MTO) және оқшаулау аудиті.",
+      "illustration": "engineering",
+      "href": "/engineering.html"
+    },
+    {
+      "slug": "materials-supply",
+      "title": "Материалдар жеткізу",
+      "text": "Жетекші өндірушілердің материалдары — Атыраудағы өз қоймамыздан.",
+      "illustration": "removable-solutions",
+      "href": "/materials-supply.html"
+    },
+    {
+      "slug": "fabrication",
+      "title": "Өндіріс",
+      "text": "Тәжірибелік өнеркәсіптік өндіріс — жобаға жақын, инжинирингпен байланысты.",
+      "illustration": "fabrication",
+      "href": "/fabrication.html"
+    }
+  ],
+  "serviceIndex": {
+    "title": "Барлық бағыттар",
+    "lead": "Бір тізбектегі жеті қызмет — есептеу мен материалдардан бастап Атыраудағы монтаж бен өндіріске дейін.",
+    "cta": {
+      "title": "Бірнеше қызмет керек пе?",
+      "text": "Изометрияны немесе желілер тізімін жіберіңіз — инженер көлем мен мерзімді растайды.",
+      "href": "/contacts.html#request"
+    }
+  },
+  "contactSection": {
+    "id": "request",
+    "title": "Байланысу",
+    "lines": [
+      {
+        "text": "+7 701 054 07 18",
+        "href": "tel:+77010540718"
+      },
+      {
+        "text": "sales@supros.kz",
+        "href": "mailto:sales@supros.kz"
+      },
+      {
+        "text": "ҚР, Атырау, Қ. Сәтбаев даңғылы, 17Б, Atyrau Plaza БО, №511 кеңсе"
+      }
+    ],
+    "form": {
+      "action": "/contacts.html",
+      "fields": [
+        {
+          "name": "name",
+          "label": "Аты-жөні",
+          "type": "text",
+          "autocomplete": "name",
+          "placeholder": "Атыңыз",
+          "required": true
+        },
+        {
+          "name": "company",
+          "label": "Компания",
+          "type": "text",
+          "autocomplete": "organization",
+          "placeholder": "Компания атауы"
+        },
+        {
+          "name": "email",
+          "label": "Электрондық пошта",
+          "type": "email",
+          "autocomplete": "email",
+          "placeholder": "name@company.kz",
+          "required": true,
+          "wide": true
+        },
+        {
+          "name": "request",
+          "label": "Өтінім түрі",
+          "type": "text",
+          "placeholder": "Нысан, жұмыс көлемі, мерзім",
+          "wide": true
+        }
+      ],
+      "submit": "Жіберу",
+      "consent": {
+        "text": "Дербес деректерімді өңдеуге келесі құжатқа сәйкес келісім беремін:",
+        "link": {
+          "label": "Құпиялылық саясаты",
+          "href": "/privacy.html"
+        }
+      }
+    }
+  }
+}

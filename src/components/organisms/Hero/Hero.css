@@ -22,7 +22,7 @@
   position: absolute;
   inset: 0 0 auto;
   display: none;
-  height: var(--stroke-bold);
+  height: var(--stroke);
   overflow: hidden;
   background: var(--color-white-12);
 
@@ -50,7 +50,8 @@
 }
 
 /* ===== T_HeroTitle ===== */
-/* Стеклянная панель первого экрана: бледная бирюза на 30% и размытие 20.
+/* Стеклянная панель первого экрана: то же тёмное стекло, что у внутренних
+   страниц (--color-glass-dark), и размытие 20.
    Поля — поля страницы, текст стоит на кромке первой колонки. */
 
 .T_HeroTitle {
@@ -61,9 +62,15 @@
   align-items: flex-start;
   gap: var(--space-5);
   padding: var(--grid-margin);
-  background: var(--color-glass);
+  background: var(--color-glass-dark);
   color: var(--color-text-inverse);
   backdrop-filter: blur(var(--blur-l));
+
+  /* цифры прижаты к низу панели и идут во всю её ширину */
+  .M_HeroFacts {
+    align-self: stretch;
+    margin-top: auto;
+  }
 }
 
 /* ===== O_Hero ===== */

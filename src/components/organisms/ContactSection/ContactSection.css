@@ -37,7 +37,7 @@
 
   .M_RequestForm {
     grid-column: 3 / 5;
-    padding: var(--space-7-5) var(--space-10) var(--space-7-5) var(--tile-pad);
+    padding: var(--space-7-5) calc(var(--space-10) + var(--wide-gutter)) var(--space-7-5) var(--tile-pad);
   }
 
   .A_Input::placeholder {

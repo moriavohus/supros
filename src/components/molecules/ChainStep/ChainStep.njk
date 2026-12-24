@@ -4,6 +4,6 @@
 {% macro ChainStep(step, bleed='Sm') -%}
 <li class="T_Card T_ChainStep{% if step.tone %} T_ChainStep--{{ step.tone }}{% endif %} U_Bleed{{ bleed }}">
   {{ Icon(step.icon) }}
-  {{ CardHead({ title: step.title, titleClass: 'Title Title--l Title--medium mHeading', lead: step.text, leadClass: 'Body Body--xl' }) }}
+  {{ CardHead({ title: step.title, titleClass: 'Title Title--l mHeading', lead: step.text, leadClass: 'Body Body--xl' }) }}
 </li>
 {%- endmacro %}

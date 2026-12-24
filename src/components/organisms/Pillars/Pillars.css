@@ -18,8 +18,8 @@
     padding: var(--tile-pad);
 
     &:nth-child(1) {
-      margin-left: calc(-1 * var(--grid-margin));
-      padding-left: var(--grid-margin);
+      margin-left: calc(-1 * var(--page-margin));
+      padding-left: var(--page-margin);
       background: var(--color-accent-dark);
       color: var(--color-text-inverse);
 
@@ -34,8 +34,8 @@
     }
 
     &:nth-child(3) {
-      margin-right: calc(-1 * var(--grid-margin));
-      padding-right: var(--grid-margin);
+      margin-right: calc(-1 * var(--page-margin));
+      padding-right: var(--page-margin);
       background: var(--color-surface-muted);
       color: var(--color-ink);
 

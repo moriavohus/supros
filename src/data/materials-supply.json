@@ -5,6 +5,7 @@
   "slug": "materials-supply",
   "scripts": [
     "reveal",
+    "counter",
     "nav",
     "footer"
   ],
@@ -16,18 +17,28 @@
       },
       {
         "label": "Services",
-        "href": "/services.html"
+        "href": "/#services"
       },
       {
         "label": "Materials Supply"
       }
     ],
     "title": "Materials Supply",
-    "chips": [
-      "Own warehouse in Atyrau",
-      "10 manufacturing partners",
-      "100+ products"
+    "facts": [
+      {
+        "value": "900 m²",
+        "caption": "Warehouse area"
+      },
+      {
+        "value": "10",
+        "caption": "Production partners"
+      },
+      {
+        "value": "100+",
+        "caption": "Products"
+      }
     ],
+    "tight": true,
     "button": {
       "label": "View catalog",
       "href": "#catalog",
@@ -40,47 +51,33 @@
       "height": 1280
     }
   },
-  "facts": [
-    {
-      "value": "900 m²",
-      "caption": "Warehouse area"
-    },
-    {
-      "value": "10",
-      "caption": "Production partners",
-      "logos": [
-        {
-          "src": "/src/images/supply/rockwool.png",
-          "alt": "ROCKWOOL",
-          "width": 80,
-          "height": 15
-        },
-        {
-          "src": "/src/images/supply/paroc.png",
-          "alt": "PAROC",
-          "width": 80,
-          "height": 16
-        },
-        {
-          "src": "/src/images/supply/saint-gobain.png",
-          "alt": "Saint-Gobain",
-          "width": 59,
-          "height": 25
-        },
-        {
-          "src": "/src/images/supply/foamglas.png",
-          "alt": "FOAMGLAS",
-          "width": 80,
-          "height": 11
-        }
-      ]
-    }
-  ],
   "intro": {
     "label": "What we supply",
     "paragraphs": [
       "SUPROS supplies thermal insulation materials from leading international manufacturers, matched to your project specifications and delivered on time from our own warehouse in Atyrau.",
       "From our warehouse to your workfront. Traceable supply documentation, packing and site coordination."
+    ]
+  },
+  "chain": {
+    "title": "How we work",
+    "lead": "Three directions — one chain",
+    "steps": [
+      {
+        "icon": "chain-list",
+        "title": "Material Take-off",
+        "text": "Quantities prepared using project isometrics."
+      },
+      {
+        "icon": "chain-search",
+        "title": "Material Selection",
+        "text": "Specification-based selection and approval support.",
+        "tone": "white"
+      },
+      {
+        "icon": "chain-truck",
+        "title": "Material Supply",
+        "text": "Procurement aligned to approved project requirements."
+      }
     ]
   },
   "catalog": {

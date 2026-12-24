@@ -1,6 +1,6 @@
 /* ===== O_FeatureRow ===== */
-/* Белая полоса (Figma 2816:36301): заголовок Title 28 Medium в колонке 1
-   с полем 30 сверху, карточки в колонках 2–4, крайняя дотянута до окна. */
+/* Белая полоса (Figma 2816:36301): заголовок Title 28 в колонке 1 с полем 30
+   сверху, плитки T_ChainStep в колонках 2–4 по сетке, как в How we work. */
 
 .O_FeatureRow {
   background: var(--color-surface);
@@ -14,49 +14,26 @@
   .M_FeatureList {
     display: grid;
     grid-column: 2 / 5;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .T_FeatureCard:last-child {
-    margin-right: calc(-1 * var(--grid-margin));
-    padding-right: var(--grid-margin);
-  }
-}
-
-
-@media (max-width: 1024px) {
-  /* заголовок над карточками */
-  .O_FeatureRow {
-    h2 {
-      grid-column: 1 / -1;
-      padding-block: var(--space-5) 0;
-    }
-
-    .M_FeatureList {
-      grid-column: 1 / -1;
-    }
-
-    .T_FeatureCard:first-child {
-      margin-left: calc(-1 * var(--grid-margin));
-      padding-left: var(--grid-margin);
-    }
+    grid-template-columns: subgrid;
+    margin-block: 0;
+    padding: 0;
+    color: var(--color-accent-deep);
+    list-style: none;
   }
 }
+
 
 @media (max-width: 768px) {
-  /* карточки в столбик */
+  /* заголовок над плитками, плитки столбиком */
   .O_FeatureRow {
     h2 {
-      padding-top: var(--space-6-25);
+      grid-column: 1 / -1;
+      padding-block: var(--space-6-25) var(--tile-pad);
     }
 
     .M_FeatureList {
-      grid-template-columns: minmax(0, 1fr);
-    }
-
-    .T_FeatureCard:nth-child(n) {
-      margin-inline: calc(-1 * var(--grid-margin));
-      padding-inline: var(--grid-margin);
+      grid-column: 1 / -1;
+      grid-template-columns: 1fr;
     }
   }
 }

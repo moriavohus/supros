@@ -12,11 +12,11 @@
     'head text' auto
     'ill text' auto / var(--size-system-head) minmax(0, 1fr);
   row-gap: var(--space-10);
-  padding: var(--space-2-5) var(--grid-margin) var(--space-2-5) var(--tile-pad);
+  padding: var(--space-2-5) var(--page-margin) var(--space-2-5) var(--tile-pad);
   color: var(--color-text-inverse);
 
   & + & {
-    border-top: var(--hairline) solid var(--color-white-30);
+    border-top: var(--stroke) solid var(--color-white-30);
   }
 
   .A_Illustration {

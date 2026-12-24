@@ -13,14 +13,15 @@
   transition: background var(--transition-base);
 }
 
-/* бирюзовая: Contact Us в шапке, Send в форме */
+/* бирюзовая: Contact Us в шапке, Send в форме. Заливка accent-strong, а не
+   accent из макета: белый на accent — 3.3:1, ниже AA; на accent-strong 4.65:1 */
 .A_Button--accent {
-  background: var(--color-accent);
+  background: var(--color-accent-strong);
   color: var(--color-text-inverse);
 
   &:hover,
   &:focus-visible {
-    background: var(--color-accent-strong);
+    background: var(--color-accent-dark);
   }
 }
 

@@ -84,6 +84,7 @@
 @import './components/organisms/StatBand/StatBand.css';
 @import './components/organisms/FeatureRow/FeatureRow.css';
 @import './components/organisms/PhotoPair/PhotoPair.css';
+@import './components/organisms/Gallery/Gallery.css';
 @import './components/organisms/CaseExample/CaseExample.css';
 @import './components/organisms/SplitIntro/SplitIntro.css';
 @import './components/organisms/HeadRows/HeadRows.css';
@@ -107,6 +108,8 @@
 @import './components/organisms/Audience/Audience.css';
 @import './components/organisms/ProjectRequest/ProjectRequest.css';
 @import './components/organisms/Catalog/Catalog.css';
+@import './components/organisms/Process/Process.css';
 @import './components/organisms/Footer/Footer.css';
 @import './components/molecules/MenuSections/MenuSections.css';
+@import './components/molecules/Facts/Facts.css';
 @import './stylesheets/utilities.css';

@@ -7,7 +7,7 @@
 .T_Service {
   position: relative;
   min-height: var(--height-block);
-  padding-right: var(--grid-margin);
+  padding-right: var(--page-margin);
   background: var(--color-accent-dark);
   color: var(--color-text-inverse);
 }

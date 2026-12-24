@@ -1,0 +1,79 @@
+{
+  "title": "Проекты — SUPROS",
+  "description": "Завершённые проекты SUPROS: инжиниринг, поставка материалов и монтаж на промышленных объектах Казахстана.",
+  "path": "/projects.html",
+  "head": {
+    "breadcrumbs": [
+      {
+        "label": "Главная",
+        "href": "/"
+      },
+      {
+        "label": "Проекты"
+      }
+    ],
+    "title": "Проекты"
+  },
+  "grid": {
+    "image": {
+      "src": "/src/images/pages/projects-grid.jpg",
+      "alt": "",
+      "width": 1376,
+      "height": 768
+    },
+    "items": [
+      {
+        "title": "Проект TCO FGP",
+        "text": "Объёмы подсчитаны по проектным изометриям.",
+        "href": "/project-tco-fgp.html",
+        "tone": "solid"
+      },
+      {
+        "title": "Проект TCO FGP",
+        "text": "Объёмы подсчитаны по проектным изометриям.",
+        "href": "/project-tco-fgp.html",
+        "tone": "glass"
+      },
+      {
+        "figure": {
+          "value": "300+",
+          "caption": "Завершённых проектов"
+        }
+      },
+      {
+        "title": "Проект TCO FGP",
+        "text": "Объёмы подсчитаны по проектным изометриям.",
+        "href": "/project-tco-fgp.html",
+        "tone": "solid"
+      },
+      {
+        "title": "Проект TCO FGP",
+        "text": "Объёмы подсчитаны по проектным изометриям.",
+        "href": "/project-tco-fgp.html",
+        "tone": "clear",
+        "wide": true
+      },
+      {
+        "title": "Проект TCO FGP",
+        "text": "Объёмы подсчитаны по проектным изометриям.",
+        "href": "/project-tco-fgp.html",
+        "tone": "solid"
+      },
+      {
+        "title": "Проект TCO FGP",
+        "text": "Объёмы подсчитаны по проектным изометриям.",
+        "href": "/project-tco-fgp.html",
+        "tone": "clear"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Нужны рекомендации для тендера?",
+    "lead": "Подробности проектов предоставим по запросу.",
+    "request": {
+      "label": "Запрос",
+      "placeholder": "Объект, объём, срок"
+    },
+    "submit": "Запросить рекомендации"
+  }
+}

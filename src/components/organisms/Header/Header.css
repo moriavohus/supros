@@ -1,13 +1,12 @@
 /* ===== O_Header ===== */
 /* Шапка (Figma 2136:41124): стекло — белый на 90% с размытием. Вне потока,
-   лежит поверх первого экрана и не уезжает при скролле; ширину держит
-   контейнер страницы. Бренд и меню занимают по две колонки, поэтому разделы
-   начинаются с той же вертикали, что и блоки под шапкой.
+   лежит поверх первого экрана, не уезжает при скролле и идёт во всю ширину
+   окна. Бренд и меню занимают по две колонки, поэтому разделы начинаются
+   с той же вертикали, что и блоки под шапкой.
 
-   Стекло нарисовано псевдоэлементом, а центрируется шапка полями, без
-   transform: и backdrop-filter, и transform на самой шапке сделали бы её
-   рамкой для фиксированных потомков, и полноэкранное меню на узких экранах
-   сжалось бы до высоты шапки. */
+   Стекло нарисовано псевдоэлементом, а не на самой шапке: backdrop-filter
+   и transform на шапке сделали бы её рамкой для фиксированных потомков,
+   и полноэкранное меню на узких экранах сжалось бы до высоты шапки. */
 
 .O_Header {
   position: fixed;
@@ -16,9 +15,7 @@
   left: 0;
   z-index: 10;
   align-items: center;
-  width: min(100%, var(--container-max));
   height: var(--size-header);
-  margin-inline: auto;
 
   &::before {
     content: '';
@@ -46,23 +43,35 @@
 
     /* выбор языка — во всю высоту шапки, панель раскрывается от её кромки */
     .M_MenuGroup {
+      display: flex;
       align-self: stretch;
+      align-items: center;
+    }
+
+    /* язык — плашка surface-soft 4/8 (Figma Lang · EN), список своей ширины */
+    .A_MenuSummary {
+      height: auto;
+      padding: var(--space-half) var(--space-1);
+      background: var(--color-surface-soft);
+      color: var(--color-accent-dark);
+    }
+
+    .M_MenuLinks {
+      width: auto;
     }
   }
 
-  /* знак сидит на акцентной плитке во всю высоту шапки, сам он белый */
+  /* знак бирюзой на белом (Figma Web/Header v3, Web/Logo 82) */
   .A_Logo {
     display: grid;
     place-items: center;
     align-self: stretch;
-    padding-right: var(--space-2-5);
-    background: var(--color-accent);
 
     &::before {
       content: '';
       width: var(--size-logo);
       aspect-ratio: 120 / 25;
-      background: var(--color-surface);
+      background: var(--color-accent-strong);
       mask: url('/src/images/logos/supros.svg') no-repeat center / contain;
     }
   }
@@ -140,7 +149,7 @@
   display: flex;
   grid-column: span 2;
   align-self: stretch;
-  margin-right: calc(-1 * var(--grid-margin));
+  margin-right: calc(-1 * var(--page-margin));
 
   .M_MenuSections {
     display: flex;
@@ -151,11 +160,18 @@
     flex: 1 0 auto;
   }
 
-  /* кнопка — до края окна во всю высоту шапки */
+  /* кнопка — до края окна во всю высоту шапки; на окне шире контейнера
+     подпись остаётся по центру своей части, в пределах контейнера */
   .A_Button--accent {
     flex: 1 0 auto;
     align-self: stretch;
+    padding-right: calc(var(--space-3-5) + var(--wide-gutter));
     border-radius: 0;
+  }
+
+  /* на странице контактов кнопка тёмная (Figma Header v3, Active=Contact) */
+  .A_Button--current {
+    background: var(--color-accent-dark);
   }
 }
 
@@ -173,19 +189,149 @@ html[data-menu-open] {
   }
 }
 
-/* ===== ноутбук ===== */
-/* Разделы с кнопкой занимают около 670px и в две колонки сетки влезают только
-   от ~1460px. Уже этого шапка раскладывается по краям: логотип слева, меню
-   справа своей шириной, кнопка по-прежнему до края окна. */
-@media (max-width: 1440px) {
-  .O_Header {
-    display: flex;
-    justify-content: space-between;
+/* ===== раскладка ===== */
+/* Поиск и четыре раздела с кнопкой занимают около 730px — в две колонки
+   сетки не влезают ни на какой ширине. Поэтому шапка раскладывается по
+   краям: логотип слева, меню справа своей шириной, кнопка до края окна. */
+.O_Header {
+  display: flex;
+  justify-content: space-between;
 
-    .M_Brand,
-    .O_Menu {
-      flex: none;
+  .M_Brand,
+  .O_Menu {
+    flex: none;
+  }
+}
+
+/* ===== A_SearchToggle ===== */
+/* Лупа в ячейке во всю высоту шапки (Figma Header v3, Search 64 × 64);
+   уже 1280 стоит перед бургером */
+.A_SearchToggle {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--size-header);
+  align-self: stretch;
+  color: var(--color-ink);
+  transition: color var(--transition-fast);
+
+  &:hover,
+  &:focus-visible,
+  &[aria-expanded='true'] {
+    color: var(--color-accent-deep);
+  }
+}
+
+/* ===== O_Search ===== */
+/* Панель поиска под шапкой: белая во всю ширину, поле Title 28 с линией
+   2px снизу, ниже результаты строками как пункты выпадающего меню —
+   название Body 16 бирюзой, под ним отрывок с найденным словом. */
+.O_Search {
+  position: fixed;
+  top: var(--size-header);
+  right: 0;
+  left: 0;
+  max-height: calc(100dvh - var(--size-header));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-2) var(--page-margin) var(--space-5);
+  background: var(--color-surface);
+  border-bottom: var(--stroke) solid var(--color-accent-mid-15);
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.M_SearchForm {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  border-bottom: var(--stroke) solid var(--color-accent-mid-15);
+  transition: border-color var(--transition-fast);
+
+  /* фокус поля виден по линии под ним */
+  &:focus-within {
+    border-color: var(--color-accent-deep);
+  }
+}
+
+.A_SearchInput {
+  flex: 1;
+  min-width: 0;
+  padding-block: var(--space-2);
+  border: 0;
+  background: none;
+  color: var(--color-ink);
+  outline: none;
+
+  &::placeholder {
+    color: var(--color-text-muted);
+  }
+
+  &::-webkit-search-cancel-button {
+    appearance: none;
+  }
+}
+
+.A_SearchClose {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--size-icon-l);
+  height: var(--size-icon-l);
+  color: var(--color-ink);
+  transition: color var(--transition-fast);
+
+  &:hover,
+  &:focus-visible {
+    color: var(--color-accent-deep);
+  }
+}
+
+.A_SearchStatus {
+  margin-top: var(--space-2);
+  color: var(--color-text-muted);
+
+  &:empty {
+    display: none;
+  }
+}
+
+.M_SearchResults {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  a {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-half);
+    padding: var(--space-1-5) 0 var(--space-1);
+    border-bottom: var(--stroke) solid var(--color-accent-mid-15);
+    color: var(--color-accent-deep);
+    transition: color var(--transition-fast), border-color var(--transition-fast);
+
+    &:hover,
+    &:focus-visible {
+      color: var(--color-accent-dark);
+      border-color: var(--color-accent-deep);
     }
+  }
+
+  /* отрывок — не длиннее двух строк */
+  .A_SearchSnippet {
+    display: -webkit-box;
+    overflow: hidden;
+    max-width: var(--size-measure-l);
+    color: var(--color-text-muted);
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  mark {
+    background: var(--color-accent-soft);
+    color: inherit;
   }
 }
 
@@ -200,8 +346,9 @@ html[data-menu-open] {
     justify-content: space-between;
     padding-right: 0;
 
-    .A_Logo {
-      margin-right: 0;
+    /* лупа прижата к бургеру справа */
+    .A_SearchToggle {
+      margin-left: auto;
     }
 
     .A_NavToggle {
@@ -266,9 +413,3 @@ html[data-menu-open] {
   }
 }
 
-@media (max-width: 768px) {
-  /* знак в шапке — 20 от краёв плитки с обеих сторон */
-  .O_Header .A_Logo {
-    padding-left: var(--space-2-5);
-  }
-}

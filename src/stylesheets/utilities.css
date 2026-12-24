@@ -11,17 +11,17 @@
    плитки: её текст стоит на тех же вертикалях, что заголовки секций. */
 
 .U_BleedStart {
-  margin-left: calc(-1 * var(--grid-margin));
-  padding-left: var(--grid-margin);
+  margin-left: calc(-1 * var(--page-margin));
+  padding-left: var(--page-margin);
 }
 
 .U_BleedEnd {
-  margin-right: calc(-1 * var(--grid-margin));
-  padding-right: var(--grid-margin);
+  margin-right: calc(-1 * var(--page-margin));
+  padding-right: var(--page-margin);
 }
 
 .U_ExtendEnd {
-  margin-right: calc(-1 * var(--grid-margin));
+  margin-right: calc(-1 * var(--page-margin));
 }
 
 /* ===== U_Layer ===== */

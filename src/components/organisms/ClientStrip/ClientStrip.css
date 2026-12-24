@@ -12,8 +12,8 @@
   color: var(--color-ink);
 
   h2 {
-    max-width: calc(var(--size-strip-title) + 2 * var(--grid-margin));
-    padding: var(--space-7-5) var(--grid-margin) var(--tile-pad);
+    max-width: calc(var(--size-strip-title) + 2 * var(--page-margin));
+    padding: var(--space-7-5) var(--page-margin) var(--tile-pad);
   }
 }
 

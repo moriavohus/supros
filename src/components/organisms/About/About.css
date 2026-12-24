@@ -10,20 +10,10 @@
   mask: url('/src/images/logos/monogram.svg') no-repeat center / contain;
 }
 
-/* ===== M_TextStack ===== */
-/* Несколько абзацев подряд (About): первый — крупным кеглем,
-   остальные наборным, шаг 16. */
-
-.M_TextStack {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-}
-
 /* ===== O_About ===== */
 /* Белая плашка на все четыре колонки (Figma 2373:24344): метка в первой,
-   миссия со второй, монограмма занимает четвёртую. Текст стоит на кромке
-   колонки, ссылка прижата к низу — высоту ряда даёт монограмма. */
+   миссия со второй, монограмма занимает четвёртую. Ссылка через 40 под
+   текстом, высоту ряда даёт монограмма. */
 
 .O_About {
   padding-block: var(--grid-margin);
@@ -41,9 +31,9 @@
     grid-column: span 2;
     min-width: 0;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
     align-items: flex-start;
-    gap: var(--space-8);
+    gap: var(--space-5);
 
     /* до монограммы в макете 60 */
     padding-right: var(--grid-margin);

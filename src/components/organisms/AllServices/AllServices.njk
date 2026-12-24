@@ -1,5 +1,6 @@
-{#- O_AllServices: все услуги плитками (Figma «Service disciplines» 2814:30137). Плитка текущей услуги
-    бледная, остальные бирюзовые, последняя — серый призыв.
+{#- O_AllServices: все услуги плитками (Figma «Service disciplines» 2814:30137). Все плитки услуг
+    одинаковые — бирюзовые, бледнеют при наведении; текущая отмечена только aria-current.
+    Последняя — серый призыв.
     index: title, lead, cta {title, text, href}; services: [{slug, title, text, illustration, href}]; current — slug страницы -#}
 {% from "molecules/InfoTile/InfoTile.njk" import InfoTile %}
 {% macro AllServices(index, services, current) -%}
@@ -10,7 +11,7 @@
   </div>
   <ul class="M_InfoTiles">
     {% for service in services %}
-    {{ InfoTile(service, 'accent' if service.slug == current else 'strong', ('0' if loop.index < 10 else '') ~ loop.index) }}
+    {{ InfoTile(service, 'strong', ('0' if loop.index < 10 else '') ~ loop.index, { current: service.slug == current }) }}
     {% endfor %}
     {{ InfoTile(index.cta, 'light') }}
   </ul>

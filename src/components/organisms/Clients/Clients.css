@@ -7,7 +7,7 @@
 
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  padding: var(--grid-margin);
+  padding: var(--grid-margin) var(--page-margin);
   background: var(--color-surface);
   color: var(--color-ink);
 
@@ -19,7 +19,7 @@
 
   .W_Marquee {
     order: 1;
-    margin: var(--tile-pad) calc(-1 * var(--grid-margin)) 0;
+    margin: var(--tile-pad) calc(-1 * var(--page-margin)) 0;
   }
 
   .M_ClientsLink {

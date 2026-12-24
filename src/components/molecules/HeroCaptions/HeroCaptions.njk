@@ -1,5 +1,7 @@
 {#- M_HeroCaptions: подписи к снимкам слайдера первого экрана, по одной на
-    снимок, в том же порядке (hero.js переключает data-active) -#}
+    снимок, в том же порядке (hero.js переключает data-active). Подпись:
+    заголовок, ярлык (tag), внизу широкая ссылка со стрелкой, как «Learn More»
+    у карточек услуг: заявка (button), без неё — страница услуги (link) -#}
 {% from "atoms/Tag/Tag.njk" import Tag %}
 {% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
 {% macro HeroCaptions(captions) -%}
@@ -8,7 +10,8 @@
   <div class="M_HeroCaption"{% if loop.first %} data-active{% endif %}>
     <h3 class="Title Title--l" data-reveal>{{ caption.title }}</h3>
     {% if caption.tag %}{{ Tag(caption.tag) }}{% endif %}
-    {{ LinkLine(caption.link) }}
+    {% set cta = caption.button or caption.link %}
+    {{ LinkLine({ label: cta.label, href: cta.href, icon: 'diagonal-l', wide: true }) }}
   </div>
   {% endfor %}
 </div>

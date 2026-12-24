@@ -1,0 +1,91 @@
+{
+  "title": "Документы — SUPROS",
+  "description": "Презентация SUPROS, сертификаты и лицензии, технические листы производителей и документы по качеству.",
+  "path": "/documents.html",
+  "head": {
+    "breadcrumbs": [
+      {
+        "label": "Главная",
+        "href": "/"
+      },
+      {
+        "label": "Документы"
+      }
+    ],
+    "title": "Документы",
+    "lead": "Презентация компании, сертификаты и технические листы."
+  },
+  "groups": [
+    {
+      "title": "Компания",
+      "files": [
+        {
+          "type": "PDF",
+          "title": "Презентация компании",
+          "meta": "PDF, 8 МБ",
+          "href": "/supros-presentation.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Сертификаты и лицензии",
+      "files": [
+        {
+          "type": "PDF",
+          "title": "Сертификат",
+          "meta": "PDF",
+          "href": "#"
+        },
+        {
+          "type": "PDF",
+          "title": "Лицензия",
+          "meta": "PDF",
+          "href": "#"
+        }
+      ]
+    },
+    {
+      "title": "Технические листы производителей",
+      "files": [
+        {
+          "type": "PDF",
+          "title": "Paroc — технический лист",
+          "meta": "PDF",
+          "href": "#"
+        },
+        {
+          "type": "PDF",
+          "title": "Rockwool ProRox — технический лист",
+          "meta": "PDF",
+          "href": "#"
+        },
+        {
+          "type": "PDF",
+          "title": "Saint-Gobain ISOTEC — технический лист",
+          "meta": "PDF",
+          "href": "#"
+        }
+      ]
+    },
+    {
+      "title": "Документы по качеству",
+      "files": [
+        {
+          "type": "PDF",
+          "title": "Сертификат соответствия",
+          "meta": "PDF",
+          "href": "#"
+        }
+      ]
+    }
+  ],
+  "statement": {
+    "label": "Нет в списке?",
+    "text": "Нужен документ, которого нет в списке? Напишите на",
+    "link": {
+      "label": "info@supros.kz",
+      "href": "mailto:info@supros.kz"
+    },
+    "size": "display"
+  }
+}

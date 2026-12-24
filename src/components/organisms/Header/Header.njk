@@ -1,33 +1,55 @@
 {#- O_Header: шапка и меню. Меню одно на все ширины: на десктопе разделы
     стоят в строку и раскрываются выпадающими панелями, уже 1280 — та же
     разметка становится полноэкранной панелью под бургером (nav.js).
-    TODO: адрес презентации и языковые версии /ru/ и /kz/. -#}
+    TODO: адрес презентации. -#}
 {% from "atoms/Logo/Logo.njk" import Logo %}
 {% from "atoms/Button/Button.njk" import Button %}
 {% from "molecules/MenuSections/MenuSections.njk" import MenuSections %}
 {% from "molecules/LangSwitch/LangSwitch.njk" import LangSwitch %}
-{% macro Header(site) -%}
+{% from "atoms/Icon/Icon.njk" import Icon %}
+
+{#- кнопка поиска: на десктопе — ячейка 64 перед разделами меню (Figma Header v3,
+    Search), уже 1280 — рядом с бургером. Обе открывают одну панель O_Search. -#}
+{% macro SearchToggle(class) -%}
+<button class="A_SearchToggle {{ class }}" type="button" aria-expanded="false" aria-controls="site-search" aria-label="{{ ui.search }}">
+  {{ Icon('search') }}
+</button>
+{%- endmacro %}
+{% macro Header(site, current='', prefix='') -%}
 <header class="O_Header W_Grid">
   <div class="M_Brand">
     {{ Logo(site, 'U_BleedStart') }}
     {{ LangSwitch(site.languages, 'dropdown') }}
   </div>
+  {{ SearchToggle('U_NarrowOnly') }}
   <button
     class="A_NavToggle"
     type="button"
     aria-expanded="false"
     aria-controls="site-menu"
-    aria-label="Open menu"
+    aria-label="{{ ui.openMenu }}"
+    data-label-open="{{ ui.openMenu }}"
+    data-label-close="{{ ui.closeMenu }}"
   >
     <span class="A_Burger" aria-hidden="true"></span>
   </button>
   <div class="O_Menu" id="site-menu">
-    {{ MenuSections(site.nav, 'header', 'Main navigation') }}
+    {{ SearchToggle('U_WideOnly') }}
+    {{ MenuSections(site.nav, 'header', ui.mainNav, current) }}
     <div class="M_MenuActions">
-      {{ Button({ label: site.cta.label, href: site.cta.href }) }}
+      {{ Button({ label: site.cta.label, href: site.cta.href, class: 'A_Button--current' if current == site.cta.href else '' }) }}
       {{ Button({ label: site.profile.label, href: site.profile.href, variant: 'ghost', class: 'U_NarrowOnly', icon: 'download', download: true }) }}
       {{ LangSwitch(site.languages, 'inline') }}
     </div>
+  </div>
+  <div class="O_Search" id="site-search" role="search" hidden>
+    <form class="M_SearchForm" action="{{ prefix }}/" data-index="{{ prefix }}/search-index.json" data-empty="{{ ui.searchEmpty }}" data-count="{{ ui.searchCount }}">
+      <label class="U_VisuallyHidden" for="site-search-input">{{ ui.search }}</label>
+      <input class="A_SearchInput Title Title--l mHeading" id="site-search-input" type="search" name="q" placeholder="{{ ui.searchPlaceholder }}" autocomplete="off" />
+      <button class="A_SearchClose" type="button" aria-label="{{ ui.searchClose }}">{{ Icon('close') }}</button>
+    </form>
+    <p class="A_SearchStatus Note" aria-live="polite"></p>
+    <ul class="M_SearchResults"></ul>
   </div>
 </header>
 {%- endmacro %}

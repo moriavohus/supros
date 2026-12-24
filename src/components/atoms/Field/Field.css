@@ -79,7 +79,7 @@ textarea.A_Input {
   flex-shrink: 0;
   appearance: none;
   background: var(--color-surface);
-  border: var(--hairline) solid var(--color-control-line);
+  border: var(--stroke) solid var(--color-control-line);
   border-radius: var(--radius-xs);
   transition:
     background var(--transition-fast),

@@ -2,7 +2,7 @@
 {% from "molecules/Marquee/Marquee.njk" import Marquee %}
 {% macro ClientStrip(strip, logos) -%}
 <section class="O_ClientStrip" id="{{ strip.id }}">
-  <h2 class="Title Title--l Title--medium mHeading" data-reveal>{{ strip.title }}</h2>
+  <h2 class="Title Title--l mHeading" data-reveal>{{ strip.title }}</h2>
   {{ Marquee({ logos: logos, variant: 'clients', itemClass: 'A_ClientLogo', label: strip.listLabel, copies: 2 }) }}
 </section>
 {%- endmacro %}

@@ -2,7 +2,7 @@
     tone: inverse — на фото первого экрана (пройденные шаги белые 50%, текущая белая), accent — на белой шапке -#}
 {% from "atoms/Icon/Icon.njk" import Icon %}
 {% macro Breadcrumbs(items, tone='') -%}
-<nav class="M_Breadcrumbs{% if tone %} M_Breadcrumbs--{{ tone }}{% endif %}" aria-label="Breadcrumb">
+<nav class="M_Breadcrumbs{% if tone %} M_Breadcrumbs--{{ tone }}{% endif %}" aria-label="{{ ui.breadcrumb }}">
   <ol class="Caps">
     {% for item in items %}
     {% if loop.last %}

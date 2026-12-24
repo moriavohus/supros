@@ -34,6 +34,18 @@
   --icon-size: var(--size-icon-xs);
 }
 
+/* поиск в шапке (Figma Web/Icon/Search 24) */
+.A_Icon--search {
+  --icon: url('/src/images/icons/search.svg');
+  --icon-size: var(--size-icon-s);
+}
+
+/* закрыть поиск — тем же штрихом, что лупа */
+.A_Icon--close {
+  --icon: url('/src/images/icons/close.svg');
+  --icon-size: var(--size-icon-s);
+}
+
 .A_Icon--check {
   --icon: url('/src/images/icons/check.svg');
   --icon-size: var(--size-icon-xxs);
@@ -74,7 +86,10 @@
 /* иконки шагов How we work (Figma Deck v2/Icon/*): линии 2px, 34 × 34 */
 .A_Icon--chain-list,
 .A_Icon--chain-search,
-.A_Icon--chain-truck {
+.A_Icon--chain-truck,
+.A_Icon--chain-cut,
+.A_Icon--chain-layers,
+.A_Icon--chain-square {
   --icon-size: var(--size-icon-chain);
 }
 
@@ -88,6 +103,19 @@
 
 .A_Icon--chain-truck {
   --icon: url('/src/images/icons/chain-truck.svg');
+}
+
+/* возможности Fabrication — нарисованы в том же стиле, в наборе Deck v2 таких нет */
+.A_Icon--chain-cut {
+  --icon: url('/src/images/icons/chain-cut.svg');
+}
+
+.A_Icon--chain-layers {
+  --icon: url('/src/images/icons/chain-layers.svg');
+}
+
+.A_Icon--chain-square {
+  --icon: url('/src/images/icons/chain-square.svg');
 }
 
 /* раздел меню и колонка футера на телефоне: плюс и минус в одинаковом

@@ -1,0 +1,88 @@
+{
+  "title": "Контакты — SUPROS",
+  "description": "Контакты SUPROS в Атырау: отдел продаж, общие вопросы, развитие бизнеса и партнёрства, офис в БЦ Atyrau Plaza.",
+  "path": "/contacts.html",
+  "head": {
+    "breadcrumbs": [
+      {
+        "label": "Главная",
+        "href": "/"
+      },
+      {
+        "label": "Контакты"
+      }
+    ],
+    "title": "Свяжитесь с нами",
+    "lead": "Расскажите о своём проекте. Мы поможем подобрать инженерное решение, рассчитать количество материалов или подготовить предложение на поставку."
+  },
+  "departments": [
+    {
+      "title": "Отдел продаж",
+      "tone": "soft",
+      "lines": [
+        {
+          "text": "+7 701 054 07 18",
+          "href": "tel:+77010540718"
+        },
+        {
+          "text": "sales@supros.kz",
+          "href": "mailto:sales@supros.kz"
+        }
+      ]
+    },
+    {
+      "title": "Общие вопросы",
+      "tone": "accent",
+      "lines": [
+        {
+          "text": "+7 775 393 93 25",
+          "href": "tel:+77753939325"
+        },
+        {
+          "text": "info@supros.kz",
+          "href": "mailto:info@supros.kz"
+        }
+      ]
+    },
+    {
+      "title": "Развитие бизнеса и партнёрства",
+      "tone": "soft",
+      "lines": [
+        {
+          "text": "+7 777 611 85 96",
+          "href": "tel:+77776118596"
+        },
+        {
+          "text": "bd@supros.kz",
+          "href": "mailto:bd@supros.kz"
+        }
+      ]
+    },
+    {
+      "title": "Офис",
+      "tone": "accent",
+      "lines": [
+        {
+          "text": "БЦ Atyrau Plaza, офис 511, пр. К. Сатпаева, 17Б, Атырау, Казахстан"
+        }
+      ]
+    }
+  ],
+  "map": {
+    "place": "Офис SUPROS",
+    "address": "Atyrau Plaza, офис 511",
+    "action": {
+      "label": "Open in maps",
+      "href": "https://www.google.com/maps/search/?api=1&query=Atyrau+Plaza+17B+Satpayev+Avenue+Atyrau"
+    }
+  },
+  "contact": {
+    "title": "Расскажите о проекте",
+    "lead": "Тип заявки: инжиниринговые услуги, поставка материалов, производство, обучение или партнёрство.",
+    "request": {
+      "label": "Сообщение",
+      "placeholder": "Объект, объём, срок"
+    },
+    "submit": "Отправить заявку"
+  }
+}

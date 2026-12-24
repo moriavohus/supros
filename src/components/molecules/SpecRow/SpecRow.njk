@@ -1,7 +1,7 @@
-{#- M_SpecRow: пара «название — значение» (Figma Web/Spec row 2656:15296). Ставится в <dl>. row: label, value -#}
-{% macro SpecRow(row) -%}
+{#- M_SpecRow: пара «название — значение» (Figma Web/Spec row 2656:15296). Ставится в <dl>. row: label, value; valueClass — кегль значения (крупные цифры в O_CaseExample) -#}
+{% macro SpecRow(row, valueClass='') -%}
 <div class="M_SpecRow Note">
   <dt>{{ row.label }}</dt>
-  <dd>{{ row.value }}</dd>
+  <dd{% if valueClass %} class="{{ valueClass }}"{% endif %}>{{ row.value }}</dd>
 </div>
 {%- endmacro %}

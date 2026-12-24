@@ -9,10 +9,10 @@
   <div class="M_CaseExampleText U_BleedStart">
     {{ Eyebrow(example.eyebrow) }}
     <h2 class="Title Title--xl Title--tight mHeading" data-reveal>{{ example.title }}</h2>
-    <p class="Subtitle mBody">{{ example.text }}</p>
+    <p class="Subtitle mBody M_CaseExampleLead">{{ example.text }}</p>
     <dl class="M_Specs">
       {% for row in example.specs %}
-      {{ SpecRow(row) }}
+      {{ SpecRow(row, 'Title Title--l mHeading') }}
       {% endfor %}
     </dl>
   </div>

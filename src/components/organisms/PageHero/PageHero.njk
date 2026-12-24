@@ -1,7 +1,7 @@
 {#- O_PageHero: первый экран внутренней страницы на фото (Figma «Hero» 2816:36279, Web/Page head 2816:36688).
     Слева стеклянная панель: крошки, название, лид, кнопка. Справа — то же фото под стеклом
     или своё фото (aside) с плитками цифр или бирюзовой карточкой внизу.
-    hero: breadcrumbs, title, lead, chips (плашки с галочкой на стекле), leadStyle (body — Body 16), leadWidth (m — 515), badge, button {label, href, variant},
+    hero: breadcrumbs, title, lead, facts [{value, caption}] (цифры под лидом), chips (плашки с галочкой на стекле), leadStyle (body — Body 16), leadWidth (m — 515), badge, button {label, href, variant},
           background {src, width, height}, tight (поля панели 30 вместо 32 / 64),
           aside {image, stats [StatTile], promo {title, link {label, href}}} -#}
 {% from "molecules/Breadcrumbs/Breadcrumbs.njk" import Breadcrumbs %}
@@ -10,6 +10,7 @@
 {% from "atoms/Image/Image.njk" import Image %}
 {% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
 {% from "molecules/StatTile/StatTile.njk" import StatTile %}
+{% from "molecules/Facts/Facts.njk" import Facts %}
 {% macro PageHero(hero) -%}
 {% set cards = hero.aside and (hero.aside.stats or hero.aside.promo) %}
 <section class="O_PageHero W_Grid{% if cards %} O_PageHero--cards{% endif %}">
@@ -27,10 +28,11 @@
         </ul>
       </div>
       {% endif %}
-      {% if hero.lead or hero.badge %}
+      {% if hero.lead or hero.badge or hero.facts %}
       <div class="M_PageHeroLead">
         {% if hero.badge %}{{ Chip(hero.badge, { icon: false, tone: 'glass', tag: 'span' }) }}{% endif %}
         {% if hero.lead %}<p class="{{ 'Body Body--l' if hero.leadStyle == 'body' else 'Subtitle mBody' }}{% if hero.leadWidth %} M_PageHeroLead--{{ hero.leadWidth }}{% endif %}">{{ hero.lead }}</p>{% endif %}
+        {% if hero.facts %}{{ Facts(hero.facts, 'M_PageHeroFacts') }}{% endif %}
       </div>
       {% endif %}
       {% if hero.button %}{{ Button(hero.button) }}{% endif %}
@@ -48,7 +50,7 @@
     {% endif %}
     {% if hero.aside.promo %}
     <div class="M_PageHeroPromo">
-      <p class="Title Title--l Title--medium mHeading">{{ hero.aside.promo.title }}</p>
+      <p class="Title Title--l mHeading">{{ hero.aside.promo.title }}</p>
       {{ LinkLine({ label: hero.aside.promo.link.label, href: hero.aside.promo.link.href, icon: 'diagonal-l', wide: true }) }}
     </div>
     {% endif %}

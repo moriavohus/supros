@@ -1,20 +1,22 @@
 /* ===== M_MenuGroup ===== */
-/* Раздел меню в шапке — <details>: строка с названием и стрелкой, по
-   наведению или клику под ней раскрывается панель в стиле мобильного меню —
-   затемнение с размытием, пункты по 48. Так устроены разделы O_Menu и выбор
-   языка у логотипа; ссылка без подпунктов оформлена той же строкой. */
+/* Раздел меню в шапке (Figma Web/Header v3, Web/Nav item) — <details>:
+   строка Body 16 цветом ink, по наведению или клику под ней раскрывается
+   белая панель Web/Nav dropdown. Раздел, в котором лежит страница, и
+   открытый раздел — бирюзой с линией 2px по низу шапки. Ссылка без
+   подпунктов (Projects, Social Responsibility) оформлена той же строкой. */
 
 .M_MenuGroup {
   position: relative;
 }
 
 .A_MenuSummary {
+  position: relative;
   display: flex;
   height: 100%;
   align-items: center;
   gap: var(--space-1);
   padding-inline: var(--space-2-75);
-  color: var(--color-accent-deep);
+  color: var(--color-ink);
   white-space: nowrap;
   list-style: none;
   cursor: pointer;
@@ -26,7 +28,7 @@
 
   &:hover,
   &:focus-visible {
-    color: var(--color-accent);
+    color: var(--color-accent-deep);
   }
 }
 
@@ -43,12 +45,8 @@
   min-width: 100%;
   max-width: var(--size-dropdown);
   margin: 0;
-  padding: var(--space-1) var(--space-2);
+  padding: 0;
   list-style: none;
-  background: var(--color-scrim);
-  color: var(--color-text-inverse);
-  border-radius: 0 0 var(--radius-m) var(--radius-m);
-  backdrop-filter: blur(var(--blur-l));
 }
 
 .A_MenuLink {
@@ -59,12 +57,59 @@
   color: inherit;
   transition: opacity var(--transition-fast);
 
-  &:hover,
-  &:focus-visible {
+  &:is(a):hover,
+  &:is(a):focus-visible {
     opacity: 0.7;
   }
 }
 
+
+@media (min-width: 1280px) {
+  /* активный и открытый раздел: бирюза и линия 2px по низу шапки */
+  .O_Menu {
+    :is(.M_MenuGroup--active, .M_MenuGroup[open]) > .A_MenuSummary,
+    .A_MenuSummary--active {
+      color: var(--color-accent-deep);
+
+      &::after {
+        content: '';
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        height: var(--stroke);
+        background: var(--color-accent-mid-15);
+      }
+    }
+  }
+
+  .O_Header {
+    /* панель (Web/Nav dropdown): белая, 320, сверху 8; пункт 46 — поле 12
+       сверху, подпись 24, через 8 линия 2px */
+    .M_MenuLinks {
+      width: var(--size-dropdown);
+      padding-top: var(--space-1);
+      background: var(--color-surface);
+      color: var(--color-accent-deep);
+    }
+
+    .A_MenuLink {
+      display: block;
+      min-height: 0;
+      padding: var(--space-1-5) var(--space-1-5) var(--space-1);
+      border-bottom: var(--stroke) solid var(--color-accent-mid-15);
+      transition: color var(--transition-fast), border-color var(--transition-fast);
+
+      &:hover,
+      &:focus-visible,
+      &[aria-current='page'] {
+        opacity: 1;
+        color: var(--color-accent-dark);
+        border-color: var(--color-accent-deep);
+      }
+    }
+  }
+}
 
 @media (max-width: 1279px) {
   /* Аккордеон разделов — один и тот же в раскрытом меню и в футере: строка

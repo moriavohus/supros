@@ -1,15 +1,23 @@
-{#- M_MenuSections: разделы сайта из site.nav. Один и тот же список —
-    в шапке (variant 'header': пункты Lead, разделы строкой / бургер) и в
-    футере (variant 'footer': пункты Note, колонки / аккордеон).
-    headerOnly / footerOnly у пункта — где он показывается. -#}
-{% macro MenuSections(nav, variant='header', label='Main navigation') -%}
-{% set summaryClass = 'A_MenuSummary Lead mSubtitle' if variant == 'header' else 'A_MenuSummary Subtitle' %}
-{% set linkClass = 'A_MenuLink Lead mBody' if variant == 'header' else 'A_MenuLink Note mBody' %}
+{#- M_MenuSections: разделы сайта. В шапке (variant 'header', site.nav) разделы
+    стоят строкой и раскрываются белыми панелями, уже 1280 — аккордеон под
+    бургером; в футере (variant 'footer', site.footerNav / footerHome) — колонки.
+    current — путь страницы: раздел, в котором она лежит (по href пунктов или
+    group.match), получает активное состояние, сама страница — aria-current.
+    Пункт без href (адрес) выводится текстом; alias — ссылка на страницу
+    другого раздела (Trainings в About), раздел по ней не подсвечивается. -#}
+{% macro MenuSections(nav, variant='header', label=ui.mainNav, current='') -%}
+{% set summaryClass = 'A_MenuSummary Body Body--l mSubtitle' if variant == 'header' else 'A_MenuSummary Subtitle' %}
+{% set linkClass = 'A_MenuLink Body Body--l mBody' if variant == 'header' else 'A_MenuLink Note mBody' %}
 <nav class="M_MenuSections" aria-label="{{ label }}">
   {% for group in nav %}
-  {% if not (group.headerOnly and variant != 'header') and not (group.footerOnly and variant != 'footer') %}
+  {#- set внутри for в Nunjucks не меняет внешнюю переменную — копим попадания в список -#}
+  {% set hits = [] %}
+  {% for item in group.items or [] %}
+  {% if current and item.href == current and not item.alias %}{% set _ = hits.push(item) %}{% endif %}
+  {% endfor %}
+  {% set active = current and (group.href == current or current in (group.match or []) or hits.length) %}
   {% if group.items %}
-  <details class="M_MenuGroup{% if group.contact %} M_MenuGroup--contact{% endif %}">
+  <details class="M_MenuGroup{% if group.contact %} M_MenuGroup--contact{% endif %}{% if active %} M_MenuGroup--active{% endif %}">
     <summary class="{{ summaryClass }}">
       {{ group.label }}
       <span class="A_Chevron U_WideOnly" aria-hidden="true"></span>
@@ -17,15 +25,18 @@
     </summary>
     <ul class="M_MenuLinks">
       {% for item in group.items %}
-      {% if not (item.headerOnly and variant != 'header') and not (item.footerOnly and variant != 'footer') %}
-      <li><a class="{{ linkClass }}" href="{{ item.href }}">{{ item.label }}</a></li>
-      {% endif %}
+      <li>
+        {% if item.href %}
+        <a class="{{ linkClass }}" href="{{ item.href }}"{% if current and item.href == current and item == hits[0] %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {% else %}
+        <span class="{{ linkClass }}">{{ item.label }}</span>
+        {% endif %}
+      </li>
       {% endfor %}
     </ul>
   </details>
   {% else %}
-  <a class="{{ summaryClass }}" href="{{ group.href }}">{{ group.label }}</a>
-  {% endif %}
+  <a class="{{ summaryClass }}{% if active %} A_MenuSummary--active{% endif %}" href="{{ group.href }}"{% if current and group.href == current %} aria-current="page"{% endif %}>{{ group.label }}</a>
   {% endif %}
   {% endfor %}
 </nav>

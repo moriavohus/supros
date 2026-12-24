@@ -39,7 +39,7 @@ if (toggle && menu) {
 
   const setOpen = (open) => {
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    toggle.setAttribute('aria-label', open ? toggle.dataset.labelClose : toggle.dataset.labelOpen);
     menu.toggleAttribute('data-open', open);
     document.documentElement.toggleAttribute('data-menu-open', open);
   };

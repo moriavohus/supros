@@ -90,11 +90,11 @@
 
   /* у крайних карточек поле — поле страницы (см. U_Bleed*) */
   &.U_BleedStart .A_SocialPhoto {
-    margin-left: calc(-1 * var(--grid-margin));
+    margin-left: calc(-1 * var(--page-margin));
   }
 
   &.U_BleedEnd .A_SocialPhoto {
-    margin-right: calc(-1 * var(--grid-margin));
+    margin-right: calc(-1 * var(--page-margin));
   }
 }
 

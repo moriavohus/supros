@@ -7,7 +7,7 @@
 .T_ProjectTile {
   display: flex;
   min-height: var(--height-value);
-  border: var(--hairline) solid var(--color-white-72);
+  border: var(--stroke) solid var(--color-white-72);
   background: var(--tile-bg, transparent);
   color: var(--tile-fg, var(--color-text-inverse));
   transition: background var(--transition-base);
@@ -86,19 +86,19 @@
 
 /* у края окна: плитка шире на поле страницы, текст — на поле от края */
 .T_ProjectTile--start {
-  margin-left: calc(-1 * var(--grid-margin));
+  margin-left: calc(-1 * var(--page-margin));
 
   a,
   &.T_ProjectTile--figure {
-    padding-left: var(--grid-margin);
+    padding-left: var(--page-margin);
   }
 }
 
 .T_ProjectTile--end {
-  margin-right: calc(-1 * var(--grid-margin));
+  margin-right: calc(-1 * var(--page-margin));
 
   a,
   &.T_ProjectTile--figure {
-    padding-right: var(--grid-margin);
+    padding-right: var(--page-margin);
   }
 }

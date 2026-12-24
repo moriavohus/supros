@@ -5,12 +5,12 @@
 {% if row.label %}
 <li class="M_NumberedRow M_NumberedRow--labelled">
   <h3 class="Caps">{{ row.label }}</h3>
-  <p class="Title Title--l Title--medium mHeading">{{ row.text }}</p>
+  <p class="Title Title--l mHeading">{{ row.text }}</p>
 </li>
 {% else %}
 <li class="M_NumberedRow">
   <span class="Caps" aria-hidden="true">{{ number }}</span>
-  <p class="Title Title--l Title--medium mHeading">{{ row.text or row }}</p>
+  <p class="Title Title--l mHeading">{{ row.text or row }}</p>
 </li>
 {% endif %}
 {%- endmacro %}

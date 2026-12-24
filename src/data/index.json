@@ -29,93 +29,75 @@
         "height": 648
       }
     ],
+    "badge": "Only NIA member in Kazakhstan",
     "title": "Smarter engineering \nfor industry",
     "lead": "Engineering, digital technologies and advanced insulation solutions for safer, more energy-efficient industrial operations.",
     "button": {
       "label": "Explore Solutions",
-      "href": "/solutions.html"
+      "href": "/#services"
     },
+    "facts": [
+      {
+        "value": "500+",
+        "caption": "Completed projects"
+      },
+      {
+        "value": "50+",
+        "caption": "Qualified specialists"
+      },
+      {
+        "value": "826 m²",
+        "caption": "Warehouse in Atyrau"
+      }
+    ],
     "captions": [
       {
         "title": "Efficiency begins with calculations",
         "tag": "AI-powered",
+        "button": {
+          "label": "Send drawings",
+          "href": "/#request"
+        },
         "link": {
           "label": "Explore AI-powered MTO",
-          "href": "/solutions.html#material-take-off"
+          "href": "/engineering.html"
         }
       },
       {
         "title": "The right insulation for every line",
+        "button": {
+          "label": "Request a calculation",
+          "href": "/#request"
+        },
         "link": {
           "label": "Explore Thermal Calculations",
-          "href": "/solutions.html#thermal-calculations"
+          "href": "/engineering.html"
         }
       },
       {
         "title": "Insulation from our own warehouse in Atyrau",
+        "button": {
+          "label": "Request a quote",
+          "href": "/#request"
+        },
         "link": {
           "label": "Explore Materials Supply",
-          "href": "/solutions.html#materials-supply"
+          "href": "/materials-supply.html"
         }
       }
     ]
   },
   "about": {
     "label": "About SUPROS",
-    "lead": "SUPROS is a Kazakhstan-based engineering and supply company specializing in industrial thermal insulation and energy efficiency.",
-    "paragraphs": [
-      "We combine engineering expertise, digital technologies and advanced insulation materials to help industrial companies reduce heat loss, optimize resource consumption and improve operational efficiency.",
-      "Our solutions support major projects across Kazakhstan's oil and gas, petrochemical and other industrial sectors."
-    ],
+    "text": "SUPROS is a Kazakhstan-based engineering and supply company specializing in industrial thermal insulation and energy efficiency. We combine engineering expertise, digital technologies and advanced insulation materials to help industrial companies reduce heat loss, optimize resource consumption and improve operational efficiency.",
     "link": {
       "label": "Read More",
       "href": "/about.html"
     }
   },
-  "numbers": {
-    "label": "SUPROS \nin numbers",
-    "stats": [
-      {
-        "value": "NIA",
-        "caption": "Only NIA member in Kazakhstan",
-        "mods": [
-          "pale"
-        ],
-        "mobileOnly": true,
-        "count": false
-      },
-      {
-        "value": "500+",
-        "caption": "Completed projects",
-        "mods": [
-          "pale",
-          "m-white"
-        ],
-        "bleed": "Sm"
-      },
-      {
-        "value": "50+",
-        "caption": "Qualified specialists",
-        "mods": [
-          "mid"
-        ],
-        "bleed": "Sm"
-      },
-      {
-        "value": "826 m²",
-        "caption": "Warehouse in Atyrau",
-        "mods": [
-          "pale",
-          "low"
-        ],
-        "bleed": "End"
-      }
-    ]
-  },
   "clients": {
     "id": "clients",
     "title": "Trusted by",
-    "lead": "Leading companies in Kazakhstan's oil and gas, petrochemical and energy sectors.",
     "link": {
       "label": "View Our Clients",
       "href": "/about.html#clients"
@@ -126,7 +108,7 @@
     "title": "Our service areas"
   },
   "disciplines": {
-    "badge": "1",
+    "id": "services",
     "title": "Service \ndisciplines",
     "lead": "Three directions — one chain: engineering produces an accurate materials list, our warehouse supplies it, and training confirms our expertise.",
     "cards": [
@@ -140,63 +122,39 @@
         "title": "Refractory services",
         "lead": "High-temperature lining work for fired process equipment.",
         "tone": "pale",
+        "icon": "audit",
         "href": "/refractory-services.html"
       },
       {
         "title": "Passive fire protection",
         "lead": "Protection of critical steel and equipment against specified fire scenarios.",
         "tone": "bright",
+        "icon": "mto",
         "href": "/passive-fire-protection.html"
       },
       {
         "title": "Protective coatings",
         "lead": "Surface protection for industrial steelwork, piping, tanks and pipeline joints.",
+        "icon": "thermal",
         "href": "/protective-coatings.html"
       }
     ],
     "linkLabel": "Learn More"
   },
-  "chain": {
+  "process": {
+    "id": "process",
     "title": "How we work",
-    "lead": "Three directions — one chain",
     "steps": [
-      {
-        "icon": "chain-list",
-        "title": "Material Take-off",
-        "text": "Quantities prepared using project isometrics."
-      },
-      {
-        "icon": "chain-search",
-        "title": "Material Selection",
-        "text": "Specification-based selection and approval support.",
-        "tone": "white"
-      },
-      {
-        "icon": "chain-truck",
-        "title": "Material Supply",
-        "text": "Procurement aligned to approved project requirements."
-      }
-    ]
-  },
-  "training": {
-    "id": "training",
-    "badge": "2",
-    "title": "We train \nthe industry",
-    "text": "SUPROS trains industry professionals and technical university students in industrial thermal insulation — from thermal calculations and material selection to system design and installation. As Kazakhstan's only member of the National Insulation Association (NIA), we bring international best practices to local industry.",
-    "link": {
-      "label": "Explore Training Programs",
-      "href": "/solutions.html#training"
-    },
-    "image": {
-      "src": "/src/images/training/pipe-insulation.svg",
-      "alt": "Isometric drawing of an insulated pipe",
-      "width": 393,
-      "height": 450
-    }
+      "Engineer",
+      "Source",
+      "Prefabricate",
+      "Execute",
+      "Verify"
+    ],
+    "note": "A connected technical and execution chain."
   },
   "materials": {
     "id": "materials",
-    "badge": "3",
     "title": "Materials supply",
     "lead": "SUPROS supplies thermal insulation materials from leading international manufacturers, matched to your project specifications and delivered on time from our own warehouse in Atyrau.",
     "video": {
@@ -302,14 +260,28 @@
       ],
       "link": {
         "label": "Explore Materials",
-        "href": "/solutions.html#materials-supply"
+        "href": "/materials-supply.html#catalog"
       }
+    }
+  },
+  "training": {
+    "id": "training",
+    "title": "We train \nthe industry",
+    "text": "SUPROS trains industry professionals and technical university students in industrial thermal insulation — from thermal calculations and material selection to system design and installation. As Kazakhstan's only member of the National Insulation Association (NIA), we bring international best practices to local industry.",
+    "link": {
+      "label": "Explore Training Programs",
+      "href": "/trainings.html"
+    },
+    "image": {
+      "src": "/src/images/training/pipe-insulation.svg",
+      "alt": "Isometric drawing of an insulated pipe",
+      "width": 393,
+      "height": 450
     }
   },
   "social": {
     "id": "social",
     "title": "Social responsibility is our work, \nnot a programme",
-    "lead": "At SUPROS, social responsibility is part of how we operate: we invest in education, support engineering innovation, create opportunities for young professionals and help local communities grow.",
     "cards": [
       {
         "title": "Sustainability",
@@ -418,6 +390,11 @@
   "contact": {
     "id": "request",
     "title": "Contact us",
-    "lead": "Tell us about your project. Our team will help you identify the right engineering solution, estimate material quantities or prepare a supply proposal."
+    "lead": "Tell us about your project. Our team will help you identify the right engineering solution, estimate material quantities or prepare a supply proposal.",
+    "request": {
+      "label": "Request Type",
+      "placeholder": "Engineering Services"
+    },
+    "submit": "Send Request"
   }
 }

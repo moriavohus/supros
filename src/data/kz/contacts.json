@@ -1,0 +1,88 @@
+{
+  "title": "Байланыс — SUPROS",
+  "description": "Атыраудағы SUPROS байланыстары: сату бөлімі, жалпы сұрақтар, бизнесті дамыту және серіктестік, Atyrau Plaza-дағы кеңсе.",
+  "path": "/contacts.html",
+  "head": {
+    "breadcrumbs": [
+      {
+        "label": "Басты бет",
+        "href": "/"
+      },
+      {
+        "label": "Байланыс"
+      }
+    ],
+    "title": "Бізбен байланысыңыз",
+    "lead": "Жобаңыз туралы айтып беріңіз. Біздің команда лайықты инженерлік шешімді таңдауға, материалдар көлемін бағалауға немесе жеткізу ұсынысын дайындауға көмектеседі."
+  },
+  "departments": [
+    {
+      "title": "Сату бөлімі",
+      "tone": "soft",
+      "lines": [
+        {
+          "text": "+7 701 054 07 18",
+          "href": "tel:+77010540718"
+        },
+        {
+          "text": "sales@supros.kz",
+          "href": "mailto:sales@supros.kz"
+        }
+      ]
+    },
+    {
+      "title": "Жалпы сұрақтар",
+      "tone": "accent",
+      "lines": [
+        {
+          "text": "+7 775 393 93 25",
+          "href": "tel:+77753939325"
+        },
+        {
+          "text": "info@supros.kz",
+          "href": "mailto:info@supros.kz"
+        }
+      ]
+    },
+    {
+      "title": "Бизнесті дамыту және серіктестік",
+      "tone": "soft",
+      "lines": [
+        {
+          "text": "+7 777 611 85 96",
+          "href": "tel:+77776118596"
+        },
+        {
+          "text": "bd@supros.kz",
+          "href": "mailto:bd@supros.kz"
+        }
+      ]
+    },
+    {
+      "title": "Кеңсе",
+      "tone": "accent",
+      "lines": [
+        {
+          "text": "Atyrau Plaza бизнес-орталығы, 511-кеңсе, Қ. Сәтбаев даңғылы, 17Б, Атырау, Қазақстан"
+        }
+      ]
+    }
+  ],
+  "map": {
+    "place": "SUPROS кеңсесі",
+    "address": "Atyrau Plaza, 511-кеңсе",
+    "action": {
+      "label": "Open in maps",
+      "href": "https://www.google.com/maps/search/?api=1&query=Atyrau+Plaza+17B+Satpayev+Avenue+Atyrau"
+    }
+  },
+  "contact": {
+    "title": "Жобаңыз туралы айтып беріңіз",
+    "lead": "Өтінім түрі: инжинирингтік қызметтер, материалдар жеткізу, өндіріс, оқыту немесе серіктестік.",
+    "request": {
+      "label": "Хабарлама",
+      "placeholder": "Нысан, жұмыс көлемі, мерзім"
+    },
+    "submit": "Өтінім жіберу"
+  }
+}

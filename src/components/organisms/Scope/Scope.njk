@@ -3,7 +3,7 @@
 {% from "molecules/ScopeCard/ScopeCard.njk" import ScopeCard %}
 {% macro Scope(scope) -%}
 <section class="O_Scope W_Grid{% if scope.variant %} O_Scope--{{ scope.variant }}{% endif %}">
-  <h2 class="Title Title--l Title--medium mHeading">{{ scope.title }}</h2>
+  <h2 class="Title Title--l mHeading">{{ scope.title }}</h2>
   <ol class="M_ScopeList">
     {% for item in scope.items %}
     {{ ScopeCard(item, loop.index, 'rule' if scope.variant == 'values' else '') }}

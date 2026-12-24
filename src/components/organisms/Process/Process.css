@@ -1,0 +1,73 @@
+/* ===== O_Process ===== */
+/* How we work (Figma main): белая колонка с заголовком (поля 60) и серая
+   часть на три колонки до края окна. Шаг — строка 120: поля 30, номер и
+   название Title 40 через 20, цвет accent-dark; строки разделены белой
+   линией. Под шагами подпись Body 16 с полями 30. */
+
+.O_Process {
+  background: var(--color-surface);
+
+  .M_ProcessTitle {
+    grid-column: 1 / 2;
+    padding-block: var(--grid-margin);
+    padding-right: var(--tile-pad);
+    color: var(--color-ink);
+  }
+
+  .M_ProcessBody {
+    grid-column: 2 / 5;
+    background: var(--color-surface-soft);
+    color: var(--color-accent-dark);
+  }
+
+  .M_ProcessList {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .M_ProcessStep {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-2-5);
+    padding: var(--tile-pad);
+    border-bottom: var(--stroke) solid var(--color-surface);
+
+    h3 {
+      color: inherit;
+    }
+  }
+
+  .M_ProcessNote {
+    padding: var(--tile-pad);
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .O_Process {
+    .M_ProcessTitle,
+    .M_ProcessBody {
+      grid-column: 1 / -1;
+    }
+
+    .M_ProcessTitle {
+      padding-block: var(--space-6-25) var(--space-3);
+    }
+  }
+}
+
+/* серая часть уже с полями страницы (U_BleedEnd на телефоне) — у строк
+   остаются только вертикальные поля */
+@media (max-width: 768px) {
+  .O_Process {
+    .M_ProcessStep {
+      gap: var(--space-2);
+      padding: var(--space-3) 0;
+    }
+
+    .M_ProcessNote {
+      padding: var(--space-3) 0;
+    }
+  }
+}

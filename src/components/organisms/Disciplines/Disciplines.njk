@@ -2,7 +2,7 @@
 {% from "molecules/SectionHead/SectionHead.njk" import SectionHead %}
 {% from "molecules/ServiceCard/ServiceCard.njk" import ServiceCard %}
 {% macro Disciplines(section) -%}
-<section class="O_Solutions W_Grid">
+<section class="O_Solutions W_Grid"{% if section.id %} id="{{ section.id }}"{% endif %}>
   {{ SectionHead({ class: 'M_SolutionsIntro', badge: section.badge, badgeTone: 'accent', title: section.title, lead: section.lead }) }}
   <div class="M_SolutionCards U_ExtendEnd">
     {% for card in section.cards %}

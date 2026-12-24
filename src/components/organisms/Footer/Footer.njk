@@ -1,20 +1,24 @@
-{#- O_Footer: разделы сайта — тот же M_MenuSections, что в шапке: на десктопе
-    колонками, уже 1280 — аккордеоном (footer.js). Ниже логотип-подложка,
-    файлы, политика и копирайт. -#}
+{#- O_Footer: разделы сайта колонками (уже 1280 — аккордеоном, footer.js), под
+    ними логотип-подложка и нижняя строка.
+    Внутренние страницы — Figma Web/Footer v2: колонки site.footerNav, логотип в
+    полях страницы, под ним Documents · Privacy policy · копирайт.
+    Главная (variant 'home') — прежний футер макета: колонки site.footerHome,
+    логотип во всю ширину, поверх его низа ссылки на файлы, без копирайта. -#}
 {% from "molecules/MenuSections/MenuSections.njk" import MenuSections %}
-{% macro Footer(site) -%}
-<footer class="O_Footer">
-  {{ MenuSections(site.nav, 'footer', 'Footer navigation') }}
+{% macro Footer(site, variant='') -%}
+{% set home = variant == 'home' %}
+<footer class="O_Footer{% if home %} O_Footer--home{% endif %}">
+  {{ MenuSections(site.footerHome if home else site.footerNav, 'footer', ui.footerNav) }}
 
   <span class="A_FooterMark" aria-hidden="true"></span>
 
   <div class="M_FooterBottom">
     <ul class="M_FooterLinks">
-      {% for link in site.footer.links %}
-      <li><a class="Note mBody" href="{{ link.href }}"{% if link.download %} download{% endif %}>{{ link.label }}</a></li>
+      {% for link in (site.footer.homeLinks if home else site.footer.links) %}
+      <li><a class="Note Inter mBody" href="{{ link.href }}"{% if link.download %} download{% endif %}>{{ link.label }}</a></li>
       {% endfor %}
     </ul>
-    <p class="A_Copyright Note Inter mBody">{{ site.footer.copyright }}</p>
+    {% if not home %}<p class="A_Copyright Note Inter mBody">{{ site.footer.copyright }}</p>{% endif %}
   </div>
 </footer>
 {%- endmacro %}

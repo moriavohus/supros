@@ -3,7 +3,7 @@
   "description": "Practical industrial fabrication in Atyrau — close to the project, connected to engineering: CNC cutting, metal cladding and non-standard parts.",
   "path": "/fabrication.html",
   "slug": "fabrication",
-  "scripts": ["reveal", "nav", "footer"],
+  "scripts": ["reveal", "counter", "nav", "footer"],
   "hero": {
     "breadcrumbs": [
       { "label": "Home", "href": "/" },
@@ -12,26 +12,27 @@
     ],
     "title": "Fabrication in Atyrau",
     "lead": "Practical industrial fabrication — close to the project, connected to engineering.",
+    "facts": [
+      { "value": "640 m²", "caption": "Production area" },
+      { "value": "900 m²", "caption": "Warehouse area" }
+    ],
     "leadWidth": "m",
     "tight": true,
     "button": { "label": "Request fabrication", "href": "#request", "variant": "strong" },
     "background": { "src": "/src/images/pages/fabrication-hero.jpg", "alt": "", "width": 972, "height": 1688 }
   },
-  "facts": [
-    { "value": "640 m²", "caption": "Production area" },
-    { "value": "900 m²", "caption": "Warehouse area" }
-  ],
   "capabilities": {
     "title": "Local manufacturing & prefabrication",
     "cards": [
-      { "title": "CNC cutting", "text": "Mineral-wool and cellular-glass pipe insulation parts." },
-      { "title": "Metal cladding", "text": "Preparation of metal jacketing components from sheet and coil." },
-      { "title": "Non-standard parts", "text": "Prototype development and project-specific geometry." }
+      { "icon": "chain-cut", "title": "CNC cutting", "text": "Mineral-wool and cellular-glass pipe insulation parts." },
+      { "icon": "chain-layers", "title": "Metal cladding", "text": "Preparation of metal jacketing components from sheet and coil.", "tone": "white" },
+      { "icon": "chain-square", "title": "Non-standard parts", "text": "Prototype development and project-specific geometry." }
     ]
   },
   "photos": [
     { "src": "/src/images/pages/fabrication-workshop.jpg", "alt": "SUPROS workshop in Atyrau with metal coils for cladding", "width": 1440, "height": 960 },
-    { "src": "/src/images/pages/fabrication-warehouse.jpg", "alt": "Insulation materials and metal coils in the SUPROS warehouse", "width": 1440, "height": 960 }
+    { "src": "/src/images/pages/fabrication-warehouse.jpg", "alt": "Insulation materials and metal coils in the SUPROS warehouse", "width": 1440, "height": 960 },
+    { "src": "/src/images/supply/warehouse.jpg", "alt": "Inside the SUPROS warehouse in Atyrau: pallets of materials and a forklift", "width": 2400, "height": 1171 }
   ],
   "example": {
     "eyebrow": "Example of our work",

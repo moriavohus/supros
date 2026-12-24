@@ -1,0 +1,13 @@
+{#- M_Facts: цифры на стекле первого экрана — над рядом белая линия, крупное
+    значение (отсчёт counter.js), под ним подпись. В разметке подпись первая
+    (dt), значение второе (dd). facts [{value, caption}], class — место в родителе -#}
+{% macro Facts(facts, class='') -%}
+<dl class="M_Facts{% if class %} {{ class }}{% endif %}">
+  {% for fact in facts %}
+  <div class="M_Fact">
+    <dt class="Body Body--l mBody">{{ fact.caption }}</dt>
+    <dd class="Title Title--xl Title--tight mTitleL" data-count>{{ fact.value }}</dd>
+  </div>
+  {% endfor %}
+</dl>
+{%- endmacro %}

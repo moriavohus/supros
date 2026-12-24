@@ -18,8 +18,8 @@
   }
 
   .T_ScopeCard:nth-child(3n) {
-    margin-right: calc(-1 * var(--grid-margin));
-    padding-right: var(--grid-margin);
+    margin-right: calc(-1 * var(--page-margin));
+    padding-right: var(--page-margin);
   }
 }
 

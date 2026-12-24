@@ -30,7 +30,7 @@
   flex: 1;
   flex-direction: column;
   justify-content: space-between;
-  padding: var(--space-3) var(--grid-margin) var(--tile-pad) var(--tile-pad);
+  padding: var(--space-3) var(--page-margin) var(--tile-pad) var(--tile-pad);
 }
 
 .M_DirectionCopy {

@@ -9,6 +9,21 @@
 body {
   background: var(--color-bg);
   color: var(--color-text);
+  /* русские и казахские слова длиннее английских: длинное слово
+     переносится по слогам (где браузер знает язык), иначе рвётся, но не вылезает */
+  overflow-wrap: break-word;
+}
+
+:lang(ru),
+:lang(kk) {
+  hyphens: auto;
+  /* переносим только длинные слова: «покров-ные» в заголовке хуже, чем строка короче */
+  hyphenate-limit-chars: 12 5 5;
+}
+
+/* для казахского у браузеров нет словаря переносов: слово рвётся по ширине колонки */
+:lang(kk) {
+  overflow-wrap: anywhere;
 }
 
 ::selection {
@@ -16,8 +31,13 @@ body {
   color: var(--color-text-inverse);
 }
 
+/* наборный текст не растягивается во всю колонку: длинную строку трудно читать */
+p:is(.Body, .Note, .Subtitle) {
+  max-width: var(--size-measure-text);
+}
+
 :focus-visible {
-  outline: var(--hairline) solid var(--color-accent);
+  outline: var(--stroke) solid var(--color-accent);
   outline-offset: var(--focus-offset);
 }
 

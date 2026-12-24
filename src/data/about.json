@@ -56,13 +56,20 @@
   "partners": {
     "id": "partners",
     "title": "Partners and memberships",
+    "lead": "We provide services in engineering, material supply, and training",
     "memberships": [
       { "title": "NIA", "text": "The only member of the National Insulation Association in Kazakhstan." },
       { "title": "Kazakhstan content", "text": "Member of KazService and Petrocouncil." }
     ],
     "manufacturers": {
       "title": "Manufacturers",
-      "items": ["Rockwool", "Paroc", "Saint-Gobain", "Foamglas", "IPS"]
+      "items": [
+        { "name": "Rockwool", "logo": { "src": "/src/images/partners/rockwool.png", "width": 960, "height": 176 } },
+        { "name": "Paroc", "logo": { "src": "/src/images/partners/paroc.png", "width": 1024, "height": 368 } },
+        { "name": "Saint-Gobain", "logo": { "src": "/src/images/partners/saint-gobain.png", "width": 1280, "height": 544 } },
+        { "name": "Foamglas", "logo": { "src": "/src/images/partners/foamglas.png", "width": 1844, "height": 257 } },
+        { "name": "IPS" }
+      ]
     }
   },
   "team": {

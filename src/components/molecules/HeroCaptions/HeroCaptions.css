@@ -41,17 +41,9 @@
     position: static;
   }
 
+  /* внизу широкая ссылка со стрелкой во всю ширину карточки */
   .A_LinkLine {
     grid-column: 1 / -1;
     align-self: end;
-    justify-self: start;
-  }
-}
-
-
-@media (max-width: 768px) {
-  /* ссылка подписи — во всю ширину, как остальные на телефоне */
-  .M_HeroCaption .A_LinkLine {
-    justify-self: stretch;
   }
 }

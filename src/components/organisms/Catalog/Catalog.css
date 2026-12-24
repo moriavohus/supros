@@ -30,18 +30,18 @@
   }
 
   .T_CatalogCard:nth-child(4n + 1) {
-    margin-left: calc(-1 * var(--grid-margin));
+    margin-left: calc(-1 * var(--page-margin));
 
     .M_CatalogBody {
-      padding-left: var(--grid-margin);
+      padding-left: var(--page-margin);
     }
   }
 
   .T_CatalogCard:nth-child(4n) {
-    margin-right: calc(-1 * var(--grid-margin));
+    margin-right: calc(-1 * var(--page-margin));
 
     .M_CatalogBody {
-      padding-right: var(--grid-margin);
+      padding-right: var(--page-margin);
     }
   }
 
@@ -54,9 +54,9 @@
     align-items: flex-start;
     justify-content: space-between;
     gap: var(--space-5);
-    margin-right: calc(-1 * var(--grid-margin));
-    padding: var(--tile-pad) var(--grid-margin) var(--tile-pad) var(--tile-pad);
-    border: var(--hairline) solid var(--color-surface);
+    margin-right: calc(-1 * var(--page-margin));
+    padding: var(--tile-pad) var(--page-margin) var(--tile-pad) var(--tile-pad);
+    border: var(--stroke) solid var(--color-surface);
     background: var(--color-accent-strong);
     color: var(--color-text-inverse);
 

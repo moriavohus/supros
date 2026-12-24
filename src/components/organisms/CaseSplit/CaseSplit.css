@@ -76,6 +76,12 @@
   .O_CaseSplit {
     min-height: 0;
 
+    /* колонки из правил планшета иначе перебивают сброс сетки */
+    .M_CaseText,
+    .M_CasePhoto {
+      grid-column: 1 / -1;
+    }
+
     .M_CaseText {
       padding-block: var(--space-6);
     }

@@ -1,0 +1,79 @@
+{
+  "title": "Жобалар — SUPROS",
+  "description": "SUPROS аяқтаған жобалар: Қазақстандағы өнеркәсіптік нысандарға арналған инжиниринг, материалдар жеткізу және монтаж.",
+  "path": "/projects.html",
+  "head": {
+    "breadcrumbs": [
+      {
+        "label": "Басты бет",
+        "href": "/"
+      },
+      {
+        "label": "Жобалар"
+      }
+    ],
+    "title": "Жобалар"
+  },
+  "grid": {
+    "image": {
+      "src": "/src/images/pages/projects-grid.jpg",
+      "alt": "",
+      "width": 1376,
+      "height": 768
+    },
+    "items": [
+      {
+        "title": "TCO FGP жобасы",
+        "text": "Көлемдер жобалық изометрия бойынша есептелді.",
+        "href": "/project-tco-fgp.html",
+        "tone": "solid"
+      },
+      {
+        "title": "TCO FGP жобасы",
+        "text": "Көлемдер жобалық изометрия бойынша есептелді.",
+        "href": "/project-tco-fgp.html",
+        "tone": "glass"
+      },
+      {
+        "figure": {
+          "value": "300+",
+          "caption": "Аяқталған жобалар"
+        }
+      },
+      {
+        "title": "TCO FGP жобасы",
+        "text": "Көлемдер жобалық изометрия бойынша есептелді.",
+        "href": "/project-tco-fgp.html",
+        "tone": "solid"
+      },
+      {
+        "title": "TCO FGP жобасы",
+        "text": "Көлемдер жобалық изометрия бойынша есептелді.",
+        "href": "/project-tco-fgp.html",
+        "tone": "clear",
+        "wide": true
+      },
+      {
+        "title": "TCO FGP жобасы",
+        "text": "Көлемдер жобалық изометрия бойынша есептелді.",
+        "href": "/project-tco-fgp.html",
+        "tone": "solid"
+      },
+      {
+        "title": "TCO FGP жобасы",
+        "text": "Көлемдер жобалық изометрия бойынша есептелді.",
+        "href": "/project-tco-fgp.html",
+        "tone": "clear"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Тендерге ұсынымхат керек пе?",
+    "lead": "Кейс мәліметтерін сұрау бойынша ұсынамыз.",
+    "request": {
+      "label": "Сұрау",
+      "placeholder": "Нысан, жұмыс көлемі, мерзім"
+    },
+    "submit": "Ұсынымхат сұрау"
+  }
+}

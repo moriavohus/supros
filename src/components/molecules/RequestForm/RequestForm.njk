@@ -8,13 +8,13 @@
 <form class="M_RequestForm{% if class %} {{ class }}{% endif %}" method="post" action="{{ form.action }}">
   <div class="M_FieldList">
     {% for field in form.fields %}
-    {{ Field(field, opts.fieldClass or 'Body') }}
+    {{ Field(field, opts.fieldClass or 'Body Body--l') }}
     {% endfor %}
   </div>
 
   <div class="M_FormActions">
     {{ Button({ label: form.submit, type: 'submit', variant: opts.buttonVariant }) }}
-    {{ Consent(form.consent, opts.consentClass or 'Body mInput') }}
+    {{ Consent(form.consent, opts.consentClass or 'Body Body--l mInput') }}
   </div>
 </form>
 {%- endmacro %}

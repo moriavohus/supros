@@ -11,11 +11,11 @@
   object-fit: cover;
 
   &:first-child {
-    margin-left: calc(-1 * var(--grid-margin));
+    margin-left: calc(-1 * var(--page-margin));
   }
 
   &:last-child {
-    margin-right: calc(-1 * var(--grid-margin));
+    margin-right: calc(-1 * var(--page-margin));
   }
 }
 

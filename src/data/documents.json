@@ -13,19 +13,19 @@
   },
   "groups": [
     { "title": "Company", "files": [
-      { "type": "PDF", "title": "Company profile", "meta": "PDF · 8 MB", "href": "/supros-presentation.pdf" }
+      { "type": "PDF", "title": "Company profile", "meta": "PDF, 8 MB", "href": "/supros-presentation.pdf" }
     ] },
     { "title": "Certificates and licences", "files": [
-      { "type": "PDF", "title": "Certificate", "meta": "PDF · file from client", "href": "#" },
-      { "type": "PDF", "title": "Licence", "meta": "PDF · file from client", "href": "#" }
+      { "type": "PDF", "title": "Certificate", "meta": "PDF", "href": "#" },
+      { "type": "PDF", "title": "Licence", "meta": "PDF", "href": "#" }
     ] },
     { "title": "Manufacturer data sheets", "files": [
-      { "type": "PDF", "title": "Paroc — technical data sheet", "meta": "PDF · file from manufacturer", "href": "#" },
-      { "type": "PDF", "title": "Rockwool ProRox — technical data sheet", "meta": "PDF · file from manufacturer", "href": "#" },
-      { "type": "PDF", "title": "Saint-Gobain ISOTEC — technical data sheet", "meta": "PDF · file from manufacturer", "href": "#" }
+      { "type": "PDF", "title": "Paroc — technical data sheet", "meta": "PDF", "href": "#" },
+      { "type": "PDF", "title": "Rockwool ProRox — technical data sheet", "meta": "PDF", "href": "#" },
+      { "type": "PDF", "title": "Saint-Gobain ISOTEC — technical data sheet", "meta": "PDF", "href": "#" }
     ] },
     { "title": "Quality documents", "files": [
-      { "type": "PDF", "title": "Certificate of conformity", "meta": "PDF · file from client", "href": "#" }
+      { "type": "PDF", "title": "Certificate of conformity", "meta": "PDF", "href": "#" }
     ] }
   ],
   "statement": {

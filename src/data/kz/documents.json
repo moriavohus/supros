@@ -1,0 +1,91 @@
+{
+  "title": "Құжаттар — SUPROS",
+  "description": "SUPROS компания презентациясы, сертификаттар мен лицензиялар, өндірушілердің техникалық деректер парақтары және сапа құжаттары.",
+  "path": "/documents.html",
+  "head": {
+    "breadcrumbs": [
+      {
+        "label": "Басты бет",
+        "href": "/"
+      },
+      {
+        "label": "Құжаттар"
+      }
+    ],
+    "title": "Құжаттар",
+    "lead": "Компания презентациясы, сертификаттар және техникалық деректер парақтары."
+  },
+  "groups": [
+    {
+      "title": "Компания",
+      "files": [
+        {
+          "type": "PDF",
+          "title": "Компания презентациясы",
+          "meta": "PDF, 8 МБ",
+          "href": "/supros-presentation.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Сертификаттар мен лицензиялар",
+      "files": [
+        {
+          "type": "PDF",
+          "title": "Сертификат",
+          "meta": "PDF",
+          "href": "#"
+        },
+        {
+          "type": "PDF",
+          "title": "Лицензия",
+          "meta": "PDF",
+          "href": "#"
+        }
+      ]
+    },
+    {
+      "title": "Өндірушілердің деректер парақтары",
+      "files": [
+        {
+          "type": "PDF",
+          "title": "Paroc — техникалық деректер парағы",
+          "meta": "PDF",
+          "href": "#"
+        },
+        {
+          "type": "PDF",
+          "title": "Rockwool ProRox — техникалық деректер парағы",
+          "meta": "PDF",
+          "href": "#"
+        },
+        {
+          "type": "PDF",
+          "title": "Saint-Gobain ISOTEC — техникалық деректер парағы",
+          "meta": "PDF",
+          "href": "#"
+        }
+      ]
+    },
+    {
+      "title": "Сапа құжаттары",
+      "files": [
+        {
+          "type": "PDF",
+          "title": "Сәйкестік сертификаты",
+          "meta": "PDF",
+          "href": "#"
+        }
+      ]
+    }
+  ],
+  "statement": {
+    "label": "Тізімде жоқ па?",
+    "text": "Тізімде жоқ құжат керек пе? Мына мекенжайға жазыңыз:",
+    "link": {
+      "label": "info@supros.kz",
+      "href": "mailto:info@supros.kz"
+    },
+    "size": "display"
+  }
+}

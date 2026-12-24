@@ -6,7 +6,7 @@
   background: var(--color-surface);
 
   .M_SectionHead {
-    padding: var(--grid-margin);
+    padding: var(--grid-margin) var(--page-margin);
     color: var(--color-accent-deep);
 
     /* лид — до середины экрана: половина ширины секции без левого поля,

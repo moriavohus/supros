@@ -8,7 +8,7 @@
   display: grid;
   grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
   column-gap: var(--grid-gap);
-  padding-inline: var(--grid-margin);
+  padding-inline: var(--page-margin);
 }
 
 

@@ -3,7 +3,7 @@
    заголовок на полях страницы. */
 
 .O_Band {
-  padding: var(--grid-margin);
+  padding: var(--grid-margin) var(--page-margin);
   background: var(--color-accent-bright);
   color: var(--color-text-inverse);
 }

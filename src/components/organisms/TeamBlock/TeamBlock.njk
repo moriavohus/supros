@@ -5,14 +5,14 @@
 {% macro TeamBlock(team) -%}
 <section class="O_TeamBlock W_Grid"{% if team.id %} id="{{ team.id }}"{% endif %}>
   <div class="M_TeamIntro">
-    <h2 class="Title Title--l Title--medium mHeading">{{ team.title }}</h2>
+    <h2 class="Title Title--l mHeading">{{ team.title }}</h2>
     <div class="M_TeamText">
       <p class="Body Body--l">{{ team.text }}</p>
       {{ Button(team.button) }}
     </div>
   </div>
   <figure class="M_TeamQuote">
-    <blockquote class="Title Title--l Title--medium mHeading">{{ team.quote.text }}</blockquote>
+    <blockquote class="Title Title--l mHeading">{{ team.quote.text }}</blockquote>
     <figcaption>
       <span class="Body Body--l">{{ team.quote.name }}</span>
       <span class="Note">{{ team.quote.role }}</span>

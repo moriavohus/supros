@@ -1,6 +1,6 @@
 {#- A_Consent: обязательная галочка согласия со ссылкой на политику.
-    textClass — кегль подписи (на главной Body, в Web/Contact section Note) -#}
-{% macro Consent(consent, textClass='Body mInput') -%}
+    textClass — кегль подписи (на главной Body Body--l, в Web/Contact section Note) -#}
+{% macro Consent(consent, textClass='Body Body--l mInput') -%}
 <label class="A_Consent">
   <input class="A_Checkbox" type="checkbox" name="consent" required />
   <span class="{{ textClass }}">

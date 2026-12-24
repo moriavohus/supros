@@ -1,16 +1,11 @@
-{#- O_About: метка, первый абзац крупным кеглем, остальные наборным,
-    ссылка; монограмма фоном справа -#}
+{#- O_About (Figma main «About SUPROS»): метка, один абзац Title 28 цветом
+    text-deep, через 40 ссылка; монограмма справа -#}
 {% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
 {% macro About(about) -%}
 <section class="O_About W_Grid">
   <p class="M_AboutLabel Label">{{ about.label }}</p>
   <div class="M_AboutBody">
-    <div class="M_TextStack">
-      <h2 class="Subhead Subhead--regular mHeading" data-reveal>{{ about.lead }}</h2>
-      {% for paragraph in about.paragraphs %}
-      <p class="Body Body--l mBody" data-reveal>{{ paragraph }}</p>
-      {% endfor %}
-    </div>
+    <h2 class="Title Title--l mHeading" data-reveal>{{ about.text }}</h2>
     {{ LinkLine(about.link) }}
   </div>
   <span class="A_Mark" aria-hidden="true"></span>

@@ -7,7 +7,7 @@
     display: grid;
     grid-column: 1 / -1;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    margin-inline: calc(-1 * var(--grid-margin));
+    margin-inline: calc(-1 * var(--page-margin));
   }
 
   .T_AudienceTile {
@@ -20,6 +20,15 @@
     gap: var(--space-1);
     padding: var(--tile-pad) var(--grid-margin) var(--space-5);
     overflow: hidden;
+
+    /* у края окна поле — поле страницы */
+    &:nth-child(odd) {
+      padding-left: var(--page-margin);
+    }
+
+    &:nth-child(even) {
+      padding-right: var(--page-margin);
+    }
     color: var(--color-text-inverse);
 
     img {

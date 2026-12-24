@@ -7,8 +7,8 @@
   grid-template-columns: var(--size-row-number) minmax(0, 1fr);
   align-items: start;
   gap: var(--space-3-75);
-  padding: var(--tile-pad) var(--grid-margin) var(--tile-pad) var(--tile-pad);
-  border-bottom: var(--hairline) solid var(--color-line-accent);
+  padding: var(--tile-pad) var(--page-margin) var(--tile-pad) var(--tile-pad);
+  border-bottom: var(--stroke) solid var(--color-line-accent);
   color: var(--color-accent-deep);
 
   .Caps {

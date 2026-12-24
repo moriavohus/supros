@@ -2,19 +2,20 @@
     заголовок Subtitle 20 и текст Note 14 снизу. Вся плитка — ссылка, если есть href.
     tile: title, text, illustration, href; tone: strong (бирюзовая) | accent (бледная, текущая) | light (серая);
     number — «01», у плитки-призыва без номера. Ставится в <ul>.
-    opts: numberClass (Note по умолчанию; в ценностях Company — Subtitle), class (U_BleedStart | U_BleedEnd и раскладка),
+    opts: numberClass (Note по умолчанию; в ценностях Company — Subtitle), titleClass (Subtitle по умолчанию; в членстве Company — Title 28), class (U_BleedStart | U_BleedEnd и раскладка),
+    current — ссылка на текущую страницу (aria-current, вид не меняется),
     tone также deep (тёмная бирюза) и glass (серое стекло на фото) — плитки ценностей. -#}
 {% from "atoms/Illustration/Illustration.njk" import Illustration %}
 {% macro InfoTile(tile, tone='strong', number='', opts={}) -%}
 {% set tag = 'a' if tile.href else 'div' %}
 <li class="T_InfoTile T_InfoTile--{{ tone }}{% if opts.class %} {{ opts.class }}{% endif %}">
-  <{{ tag }} class="M_InfoTileBody"{% if tile.href %} href="{{ tile.href }}"{% endif %}{% if tone == 'accent' %} aria-current="page"{% endif %}>
+  <{{ tag }} class="M_InfoTileBody"{% if tile.href %} href="{{ tile.href }}"{% endif %}{% if opts.current or tone == 'accent' %} aria-current="page"{% endif %}>
     <span class="M_InfoTileTop">
       {% if number %}<span class="{{ opts.numberClass or 'Note' }} M_InfoTileNumber">{{ number }}</span>{% endif %}
       {% if tile.illustration %}{{ Illustration(tile.illustration, 'light' if tone == 'accent' else '') }}{% endif %}
     </span>
     <span class="M_InfoTileText">
-      <span class="Subtitle">{{ tile.title }}</span>
+      <span class="{{ opts.titleClass or 'Subtitle' }}">{{ tile.title }}</span>
       <span class="Note">{{ tile.text }}</span>
     </span>
   </{{ tag }}>

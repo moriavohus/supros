@@ -1,17 +1,17 @@
 /* ===== O_Footer ===== */
-/* Футер (Figma 2392:2786): бирюзовая плашка, сверху разделы сайта, под
-   ними логотип SUPROS во всю ширину бледной подложкой, поверх его низа —
-   копирайт. Разделы — тот же компонент M_MenuSections, что в меню шапки, с
-   тем же содержимым. Вариант десктопа — колонки, все разделы открыты;
-   вариант уже 1280 — аккордеон раскрытого меню (responsive.css). */
+/* Футер (Figma Web/Footer v2): бирюзовая плашка, сверху разделы сайта
+   колонками, ниже логотип SUPROS бледной подложкой в полях страницы, под ним
+   Documents · Privacy policy · копирайт через 40. На главной (O_Footer--home)
+   прежний вариант: логотип во всю ширину, ссылки поверх его низа.
+   Разделы — тот же M_MenuSections, что в меню шапки; уже 1280 — аккордеон. */
 
 .O_Footer {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: var(--space-5);
+  gap: var(--space-3-5);
   overflow: hidden;
-  padding: var(--space-2-5) var(--grid-margin) 0;
+  padding: var(--space-2-5) var(--page-margin);
   background: var(--color-accent-deep);
   color: var(--color-text-inverse);
 
@@ -75,35 +75,46 @@
     min-height: 0;
   }
 
-  /* логотип — та же маска, что в шапке, растянутая на всю ширину */
+  /* логотип — та же маска, что в шапке, на ширину полей страницы */
   .A_FooterMark {
     display: block;
-    margin-inline: calc(-1 * var(--grid-margin));
     aspect-ratio: 120 / 25;
     background: var(--color-footer-mark);
     mask: url('/src/images/logos/supros.svg') no-repeat center / 100% 100%;
   }
 
-  /* нижняя строка поверх низа логотипа: ссылки и копирайт */
+  /* нижняя строка под логотипом: ссылки и копирайт через 40 */
   .M_FooterBottom {
-    position: absolute;
-    right: var(--grid-margin);
-    bottom: var(--space-2-5);
-    left: var(--grid-margin);
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
-    gap: var(--space-2) var(--space-3);
+    gap: var(--space-2) var(--space-5);
   }
 
   .M_FooterLinks {
     display: flex;
     flex-wrap: wrap;
-    gap: var(--space-3);
+    gap: var(--space-2) var(--space-5);
     margin: 0;
     padding: 0;
     list-style: none;
+  }
+}
+
+/* главная: логотип во всю ширину, ссылки поверх его низа */
+.O_Footer--home {
+  gap: var(--space-5);
+  padding-bottom: 0;
+
+  .A_FooterMark {
+    margin-inline: calc(-1 * var(--grid-margin));
+  }
+
+  .M_FooterBottom {
+    position: absolute;
+    right: var(--page-margin);
+    bottom: var(--space-2-5);
+    left: var(--page-margin);
   }
 }
 
@@ -145,6 +156,7 @@
 
     .M_FooterBottom {
       position: static;
+      gap: var(--space-2);
       flex-direction: column;
       align-items: stretch;
       padding-inline: var(--grid-margin);
