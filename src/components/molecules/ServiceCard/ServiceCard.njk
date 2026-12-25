@@ -1,13 +1,13 @@
-{#- T_Service: плашка услуги. card: title, lead, href, tone (pale | bright), icon (рисунок),
-    tag (ярлык); linkLabel — подпись ссылки -#}
-{% from "molecules/CardHead/CardHead.njk" import CardHead %}
-{% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
+{#- T_Service: плашка услуги (Figma 8hM2…:2:4207) — вся плашка ссылка: название сверху,
+    бирюзовый рисунок в правом верхнем углу, описание внизу.
+    card: title, lead, href, icon (рисунок), tag (ярлык) -#}
 {% from "atoms/Icon/Icon.njk" import Icon %}
 {% from "atoms/Tag/Tag.njk" import Tag %}
-{% macro ServiceCard(card, linkLabel=ui.learnMore) -%}
-<article class="T_Card T_Service{% if card.tone %} T_Service--{{ card.tone }}{% endif %}">
-  {% call CardHead({ title: card.title, titleClass: 'Title Title--xl mHeading', lead: card.lead, leadClass: 'Subtitle mBody' }) %}{% if card.tag %}{{ Tag(card.tag, false) }}{% endif %}{% endcall %}
+{% macro ServiceCard(card) -%}
+<a class="T_Card T_Service" href="{{ card.href }}">
+  <h3 class="Title Title--l mHeading">{{ card.title }}</h3>
   {% if card.icon %}{{ Icon(card.icon) }}{% endif %}
-  {{ LinkLine({ label: card.linkLabel or linkLabel, href: card.href, icon: 'diagonal-l', wide: true }) }}
-</article>
+  {% if card.tag %}{{ Tag(card.tag, false) }}{% endif %}
+  <p class="A_CardLead Subtitle mBody">{{ card.lead }}</p>
+</a>
 {%- endmacro %}

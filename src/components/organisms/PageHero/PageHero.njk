@@ -1,18 +1,17 @@
 {#- O_PageHero: первый экран внутренней страницы на фото (Figma «Hero» 2816:36279, Web/Page head 2816:36688).
     Слева стеклянная панель: крошки, название, лид, кнопка. Справа — то же фото под стеклом
-    или своё фото (aside) с плитками цифр или бирюзовой карточкой внизу.
+    или своё фото (aside), под ним может стоять бирюзовая карточка.
     hero: breadcrumbs, title, lead, facts [{value, caption}] (цифры под лидом), chips (плашки с галочкой на стекле), leadStyle (body — Body 16), leadWidth (m — 515), badge, button {label, href, variant},
           background {src, width, height}, tight (поля панели 30 вместо 32 / 64),
-          aside {image, stats [StatTile], promo {title, link {label, href}}} -#}
+          aside {image, promo {title, link {label, href}}} -#}
 {% from "molecules/Breadcrumbs/Breadcrumbs.njk" import Breadcrumbs %}
 {% from "atoms/Chip/Chip.njk" import Chip %}
 {% from "atoms/Button/Button.njk" import Button %}
 {% from "atoms/Image/Image.njk" import Image %}
 {% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
-{% from "molecules/StatTile/StatTile.njk" import StatTile %}
 {% from "molecules/Facts/Facts.njk" import Facts %}
 {% macro PageHero(hero) -%}
-{% set cards = hero.aside and (hero.aside.stats or hero.aside.promo) %}
+{% set cards = hero.aside and hero.aside.promo %}
 <section class="O_PageHero W_Grid{% if cards %} O_PageHero--cards{% endif %}">
   {{ Image(hero.background, { priority: true, class: 'U_Layer M_PageHeroBg' }) }}
   <div class="M_PageHeroText U_BleedStart{% if hero.tight %} M_PageHeroText--tight{% endif %}">
@@ -41,13 +40,6 @@
   {% if hero.aside %}
   <div class="M_PageHeroAside U_ExtendEnd">
     {{ Image(hero.aside.image, { priority: true, class: 'M_PageHeroPhoto' }) }}
-    {% if hero.aside.stats %}
-    <div class="M_PageHeroStats">
-      {% for stat in hero.aside.stats %}
-      {{ StatTile(stat) }}
-      {% endfor %}
-    </div>
-    {% endif %}
     {% if hero.aside.promo %}
     <div class="M_PageHeroPromo">
       <p class="Title Title--l mHeading">{{ hero.aside.promo.title }}</p>

@@ -1,9 +1,10 @@
 {#- A_Button: ссылка или кнопка формы.
-    props: label, href | type, variant (accent | strong | light | white | ghost), size ('mSubtitle' | 'mLabel'),
+    Текст у всех кнопок — «Supros Web/Caps 20» (класс Caps), на всех экранах один.
+    props: label, href | type, variant (accent | strong | light | white | ghost),
            icon (имя A_Icon после текста), download, class -#}
 {% from "atoms/Icon/Icon.njk" import Icon %}
 {% macro Button(props) -%}
-{% set cls = 'A_Button A_Button--' ~ (props.variant or 'accent') ~ ' Lead ' ~ (props.size or 'mSubtitle') ~ (' ' ~ props.class if props.class else '') %}
+{% set cls = 'A_Button A_Button--' ~ (props.variant or 'accent') ~ ' Caps' ~ (' ' ~ props.class if props.class else '') %}
 {% if props.type %}
 <button class="{{ cls }}" type="{{ props.type }}">{{ props.label }}</button>
 {% elif props.icon %}

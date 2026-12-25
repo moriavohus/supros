@@ -19,7 +19,7 @@
   <div class="T_Card T_HeroTitle U_BleedStart">
     {% if hero.badge %}{{ Chip(hero.badge, { icon: false, tone: 'glass', tag: 'span' }) }}{% endif %}
     {{ SectionHead({ tag: 'h1', title: hero.title, lead: hero.lead, leadClass: 'Body Body--l mBody' }) }}
-    {{ Button({ label: hero.button.label, href: hero.button.href, variant: 'light', size: 'mLabel' }) }}
+    {{ Button({ label: hero.button.label, href: hero.button.href, variant: 'light' }) }}
     {% if hero.facts %}{{ Facts(hero.facts, 'M_HeroFacts') }}{% endif %}
   </div>
 

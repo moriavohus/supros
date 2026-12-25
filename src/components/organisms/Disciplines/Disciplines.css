@@ -1,35 +1,118 @@
 /* ===== O_Solutions ===== */
-/* Белая панель (Figma 2380:2543): слева шапка секции, справа плашки услуг.
-   Шапка липкая — стоит под шапкой сайта, пока мимо едут плашки;
-   align-self: start обязателен, иначе прилипать было бы нечему. */
+/* Серая секция (Figma 8hM2…:2:4207): шапка с полями 60 — название Display
+   капсом в колонках 1–2, лид в колонках 3–4 по нижней линии; под ней
+   четыре плашки услуг по колонкам сетки, встык, через одну белые и
+   бледно-бирюзовые; крайние дотянуты до краёв окна. На планшете шапка столбиком и плашки 2 × 2, на телефоне
+   плашки столбиком. */
 
 .O_Solutions {
-  background: var(--color-surface);
+  padding-bottom: var(--grid-margin);
+  background: var(--color-surface-soft);
   color: var(--color-accent-deep);
 
   .M_SolutionsIntro {
-    position: sticky;
-    top: var(--pin-top);
-    grid-column: span 2;
-    align-self: start;
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: end;
+    gap: 0;
     padding-block: var(--grid-margin);
-    padding-right: var(--grid-margin);
+
+    /* лид на одной вертикали с текстом третьей плашки */
+    p {
+      padding-left: var(--space-2-5);
+    }
   }
 
   .M_SolutionCards {
-    display: flex;
-    grid-column: span 2;
-    flex-direction: column;
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .T_Service:nth-child(2n) {
+    --service-fill: var(--color-accent-soft);
+  }
+
+  /* крайние плашки: заливка до края окна, текст на линии поля страницы */
+  .T_Service:first-child {
+    margin-left: calc(-1 * var(--page-margin));
+    padding-left: var(--page-margin);
+  }
+
+  .T_Service:last-child {
+    margin-right: calc(-1 * var(--page-margin));
+    padding-right: var(--page-margin);
   }
 }
 
 
-@media (max-width: 768px) {
-  /* ----- O_Solutions (2414:3799 + 2414:3807) ----- */
-  .O_Solutions .M_SolutionsIntro {
-    --head-gap: var(--space-2);
+@media (max-width: 1024px) {
+  .O_Solutions {
+    .M_SolutionsIntro {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--head-gap, var(--space-3));
 
-    position: static;
-    padding: var(--grid-margin) 0;
+      p {
+        padding-left: 0;
+      }
+    }
+
+    .M_SolutionCards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .T_Service:nth-child(n) {
+      margin: 0;
+      padding-inline: var(--space-2-5);
+    }
+
+    .T_Service:nth-child(2n + 1) {
+      margin-left: calc(-1 * var(--page-margin));
+      padding-left: var(--page-margin);
+    }
+
+    .T_Service:nth-child(2n) {
+      margin-right: calc(-1 * var(--page-margin));
+      padding-right: var(--page-margin);
+    }
+
+    /* плашки 2 × 2: шахматный порядок — бледные 2 и 3 */
+    .T_Service:nth-child(3) {
+      --service-fill: var(--color-accent-soft);
+    }
+
+    .T_Service:nth-child(4) {
+      --service-fill: initial;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .O_Solutions {
+    .M_SolutionsIntro {
+      --head-gap: var(--space-2);
+
+      padding: var(--grid-margin) 0;
+    }
+
+    .M_SolutionCards {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .T_Service:nth-child(n) {
+      margin-inline: calc(-1 * var(--page-margin));
+      padding-inline: var(--page-margin);
+    }
+
+    /* столбиком: снова через одну */
+    .T_Service:nth-child(3) {
+      --service-fill: initial;
+    }
+
+    .T_Service:nth-child(4) {
+      --service-fill: var(--color-accent-soft);
+    }
   }
 }

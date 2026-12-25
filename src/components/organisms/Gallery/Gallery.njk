@@ -1,8 +1,8 @@
-{#- O_Gallery: галерея фото по сетке встык. Первое фото — большое на две колонки
-    и две строки, остальные — справа друг под другом. photos: [{src, alt, width, height}] -#}
+{#- O_Gallery: полоса фото по сетке встык. Первое фото — на две колонки,
+    остальные — по колонке справа. photos: [{src, alt, width, height}] -#}
 {% from "atoms/Image/Image.njk" import Image %}
 {% macro Gallery(photos) -%}
-<section class="O_Gallery W_Grid" style="--rows: {{ (photos | length - 1) if photos | length > 2 else 1 }}">
+<section class="O_Gallery W_Grid">
   {% for photo in photos %}
   {{ Image(photo, { class: 'A_GalleryPhoto' ~ (' A_GalleryPhoto--main' if loop.first else '') }) }}
   {% endfor %}

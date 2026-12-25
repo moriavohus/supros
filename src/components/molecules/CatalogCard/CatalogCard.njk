@@ -1,14 +1,18 @@
-{#- T_CatalogCard: группа каталога (Figma Web/Catalog card 2758:4458) — номер, фото изделия, название и подпись.
-    card: title, text, image, href (страница группы — когда появится); number — «01». Ставится в <ul>. -#}
+{#- T_CatalogCard: группа каталога — сверху номер и стрелка, фото изделия, внизу название и подпись.
+    card: title, text, image; number — «01»; href — вся плитка ссылка (без него нет и стрелки). Ставится в <ul>. -#}
 {% from "atoms/Image/Image.njk" import Image %}
-{% macro CatalogCard(card, number='') -%}
-{% set tag = 'a' if card.href else 'div' %}
+{% from "atoms/Icon/Icon.njk" import Icon %}
+{% macro CatalogCard(card, number='', href='') -%}
+{% set tag = 'a' if href else 'div' %}
 <li class="T_CatalogCard">
-  <{{ tag }} class="M_CatalogBody"{% if card.href %} href="{{ card.href }}"{% endif %}>
-    <span class="Note">{{ number }}</span>
+  <{{ tag }} class="M_CatalogBody"{% if href %} href="{{ href }}"{% endif %}>
+    <span class="M_CatalogTop">
+      <span class="Caps">{{ number }}</span>
+      {% if href %}{{ Icon('diagonal-glyph') }}{% endif %}
+    </span>
     <span class="M_CatalogImage">{{ Image(card.image) }}</span>
     <span class="M_CatalogText">
-      <span class="Lead Lead--medium">{{ card.title }}</span>
+      <span class="Subtitle mBody">{{ card.title }}</span>
       <span class="Note">{{ card.text }}</span>
     </span>
   </{{ tag }}>

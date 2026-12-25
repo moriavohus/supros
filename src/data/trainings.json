@@ -11,13 +11,13 @@
     ],
     "title": "Trainings",
     "lead": "Industrial thermal insulation training for industry professionals and technical university students.",
+    "facts": [
+      { "value": "2", "caption": "Formats: companies and universities" },
+      { "value": "NIA", "caption": "Only member in Kazakhstan" }
+    ],
     "background": { "src": "/src/images/pages/trainings-hero.jpg", "alt": "", "width": 1920, "height": 1280 },
     "aside": {
-      "image": { "src": "/src/images/pages/trainings-photo.jpg", "alt": "SUPROS engineer in a hard hat and safety vest in the Atyrau workshop", "width": 1440, "height": 960 },
-      "stats": [
-        { "value": "2", "caption": "Formats: companies and universities", "tone": "muted" },
-        { "value": "NIA", "caption": "Only member in Kazakhstan", "tone": "dark" }
-      ]
+      "image": { "src": "/src/images/pages/trainings-photo.jpg", "alt": "SUPROS engineer in a hard hat and safety vest in the Atyrau workshop", "width": 1440, "height": 960 }
     }
   },
   "intro": {

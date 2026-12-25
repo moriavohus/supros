@@ -18,6 +18,17 @@
   --icon-size: var(--size-icon-s);
 }
 
+/* плюс и минус без подложки: раскрывающиеся строки */
+.A_Icon--plus-line {
+  --icon: url('/src/images/icons/plus-line.svg');
+  --icon-size: var(--size-icon-s);
+}
+
+.A_Icon--minus-line {
+  --icon: url('/src/images/icons/minus-line.svg');
+  --icon-size: var(--size-icon-s);
+}
+
 .A_Icon--diagonal-s {
   --icon: url('/src/images/icons/arrow-diagonal-s.svg');
   --icon-size: var(--size-icon-xs);

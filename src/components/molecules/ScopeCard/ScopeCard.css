@@ -1,6 +1,8 @@
 /* ===== T_ScopeCard ===== */
 /* Белая карточка 200, поле 30: номер сверху, подпись внизу. Подпись —
-   A_LinkLine без ссылки, полоска chip-on-light. */
+   по левому краю номера, под ней полоска chip-on-light во всю ширину
+   карточки: у всех пунктов одной длины. Не ссылка — без отступов и
+   наведения, как у A_LinkLine. */
 
 .T_ScopeCard {
   --line-color: var(--color-accent-mid-15);
@@ -16,6 +18,20 @@
   color: var(--color-accent-deep);
 }
 
+.M_ScopeLabel {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  gap: var(--space-1);
+
+  &::after {
+    content: '';
+    height: var(--stroke);
+    background: var(--line-color);
+    border-radius: var(--radius-pill);
+  }
+}
+
 /* полоска между номером и подписью, все три разведены по высоте */
 .T_ScopeCard--rule {
   align-items: stretch;
@@ -24,9 +40,5 @@
     height: var(--stroke);
     background: var(--line-color);
     border-radius: var(--radius-pill);
-  }
-
-  .Subtitle {
-    padding-inline: var(--space-1-5);
   }
 }

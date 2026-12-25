@@ -1,11 +1,11 @@
 /* ===== O_AllServices ===== */
-/* Белая шапка: заголовок Display 64 слева, лид 500 справа по нижней
+/* Светло-серая шапка, тёмный текст: заголовок Display 64 слева, лид 500 справа по нижней
    линии, поля 60 / 40. Под ней плитки по четыре в ряд, крайние дотянуты
    до краёв окна (Figma 2814:30137). */
 
 .O_AllServices {
-  background: var(--color-surface);
-  color: var(--color-accent-deep);
+  background: var(--color-surface-soft);
+  color: var(--color-ink);
 
   .M_AllServicesHead {
     display: flex;

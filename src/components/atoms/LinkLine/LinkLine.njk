@@ -1,11 +1,11 @@
-{#- A_LinkLine: текстовая ссылка с полоской снизу.
+{#- A_LinkLine: текстовая ссылка с полоской снизу, текст стилем кнопок «Supros Web/Caps 20» (Caps).
     props: label, href (без href — <span> внутри ссылки-карточки),
            icon (A_Icon справа: diagonal-l, diagonal-s), pad (иконка в подложке A_IconPad),
            wide (полоска во всю ширину), class -#}
 {% from "atoms/Icon/Icon.njk" import Icon %}
 {% macro LinkLine(props) -%}
 {% set tag = 'a' if props.href else 'span' %}
-{% set cls = (props.class ~ ' ' if props.class else '') ~ 'A_LinkLine' ~ (' A_LinkLine--wide' if props.wide else '') ~ ' Subtitle' %}
+{% set cls = (props.class ~ ' ' if props.class else '') ~ 'A_LinkLine' ~ (' A_LinkLine--wide' if props.wide else '') ~ ' Caps' %}
 {% if props.icon %}
 <{{ tag }} class="{{ cls }}"{% if props.href %} href="{{ props.href }}"{% endif %}>
   {{ props.label }}

@@ -1,40 +1,86 @@
 /* ===== T_Service ===== */
-/* Плашка услуги (Figma 2380:2552): название и описание сверху, ссылка со
-   стрелкой и полоской снизу. Плашка стоит у правого края окна, поэтому
-   справа у неё поле страницы. Заливка — модификатором, цвет полоски и
-   ярлыка — переменными плашки. */
+/* Плашка услуги (Figma 8hM2…:2:4207): высотой 400, поле 20, белая;
+   другую заливку задаёт секция (--service-fill).
+   Название Title 28 тёмной бирюзой сверху, описание Subtitle 20 внизу,
+   рисунок — бирюзовый, в правом верхнем углу. Вся плашка — ссылка:
+   при наведении и фокусе сверху наезжает тёмная заливка, текст белеет. */
 
 .T_Service {
   position: relative;
+  isolation: isolate;
+  overflow: hidden;
   min-height: var(--height-block);
-  padding-right: var(--page-margin);
-  background: var(--color-accent-dark);
-  color: var(--color-text-inverse);
-}
-
-/* светлая: текст тёмной бирюзой, полоска бирюзовая */
-.T_Service--pale {
-  --line-color: var(--color-accent-30);
-
-  background: var(--color-accent-soft);
+  padding: var(--space-2-5);
+  background: var(--service-fill, var(--color-surface));
   color: var(--color-accent-dark);
+  transition: color var(--transition-base);
+
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: var(--color-accent-dark);
+    transform: scaleY(0);
+    transform-origin: center top;
+    transition: transform var(--transition-base);
+  }
+
+  h3 {
+    max-width: var(--size-measure-s);
+  }
+
+  /* рисунок не участвует в раскладке: силуэт за названием, у правого края */
+  .A_Icon {
+    --icon-size: var(--size-illustration);
+
+    position: absolute;
+    z-index: -1;
+    top: var(--space-2-5);
+    right: 0;
+    color: var(--color-accent-dark);
+    transition: color var(--transition-base);
+  }
+
+  /* этот рисунок залит плотно, остальные — тонкой полупрозрачной линией:
+     цвет светлее, чтобы на вид они были равны */
+  .A_Icon--mto {
+    color: var(--color-accent-mid);
+  }
+
+  .A_CardLead {
+    color: var(--color-accent-deep);
+    transition: color var(--transition-base);
+  }
 }
 
-/* яркая: ярлык набран цветом заливки */
-.T_Service--bright {
-  --tag-color: var(--color-accent-bright);
+.T_Service:hover,
+.T_Service:focus-visible {
+  color: var(--color-text-inverse);
 
-  background: var(--color-accent-bright);
+  &::before {
+    transform: scaleY(1);
+  }
+
+  .A_Icon {
+    color: var(--color-white-60);
+  }
+
+  .A_CardLead {
+    color: var(--color-text-inverse);
+  }
 }
 
 
 @media (max-width: 768px) {
-  /* описание плашки — 17/22 на 40% (Figma 1Zd6…:1:1943) */
   .T_Service {
-    min-height: 0;
+    min-height: var(--height-scope);
 
-    .A_CardLead {
-      opacity: 0.4;
+    /* мельче, чтобы не заходить на описание */
+    .A_Icon {
+      --icon-size: var(--space-10);
+
+      right: var(--space-2);
     }
   }
 }

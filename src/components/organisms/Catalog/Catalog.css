@@ -1,20 +1,35 @@
 /* ===== O_Catalog ===== */
-/* Серая полоса (Figma 2816:37632): шапка — метка бирюзой, Title 40 и
-   подводка Note, поля 60 / 30; плитки 400 по четыре в ряд, крайние до
-   краёв окна; призыв занимает оставшиеся колонки последнего ряда. */
+/* Каталог материалов на светлом фоне. Метка в колонке 1, заголовок Title 40
+   и подводка — с колонки 2. Ниже плитки по четыре в ряд встык, между ними
+   линии, крайние плитки до краёв окна; бирюзовый призыв занимает остаток
+   последнего ряда. */
 
 .O_Catalog {
-  background: var(--color-surface-muted);
+  row-gap: var(--space-5);
+  padding-top: var(--grid-margin);
+  background: var(--color-surface-case);
   color: var(--color-ink);
 
   .M_CatalogHead {
-    display: flex;
+    display: grid;
     grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    align-items: start;
+
+    .Label {
+      padding-right: var(--tile-pad);
+      color: var(--color-text-label);
+    }
+  }
+
+  .M_CatalogIntro {
+    display: flex;
+    grid-column: 2 / -1;
     flex-direction: column;
     gap: var(--space-2);
-    padding-block: var(--space-7-5) var(--space-5);
+    padding-left: var(--tile-pad);
 
-    .Caps {
+    h2 {
       color: var(--color-accent-deep);
     }
 
@@ -27,6 +42,9 @@
     display: grid;
     grid-column: 1 / -1;
     grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-inline: calc(-1 * var(--page-margin));
+    padding-inline: var(--page-margin);
+    border-top: var(--stroke) solid var(--color-surface-muted);
   }
 
   .T_CatalogCard:nth-child(4n + 1) {
@@ -39,6 +57,7 @@
 
   .T_CatalogCard:nth-child(4n) {
     margin-right: calc(-1 * var(--page-margin));
+    border-right-width: 0;
 
     .M_CatalogBody {
       padding-right: var(--page-margin);
@@ -49,14 +68,12 @@
   .M_CatalogCta {
     display: flex;
     grid-column: span 3;
-    min-height: var(--height-block);
     flex-direction: column;
     align-items: flex-start;
     justify-content: space-between;
     gap: var(--space-5);
     margin-right: calc(-1 * var(--page-margin));
     padding: var(--tile-pad) var(--page-margin) var(--tile-pad) var(--tile-pad);
-    border: var(--stroke) solid var(--color-surface);
     background: var(--color-accent-strong);
     color: var(--color-text-inverse);
 
@@ -74,13 +91,25 @@
 
 
 @media (max-width: 1024px) {
+  /* две в ряд, призыв рядом с девятой плиткой */
   .O_Catalog {
+    .M_CatalogHead {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+
+    .M_CatalogIntro {
+      padding-left: 0;
+    }
+
     .M_CatalogList {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .T_CatalogCard:nth-child(n) {
       margin-inline: 0;
+      border-right-width: var(--stroke);
 
       .M_CatalogBody {
         padding-inline: var(--tile-pad);
@@ -88,18 +117,19 @@
     }
 
     .T_CatalogCard:nth-child(odd) {
-      margin-left: calc(-1 * var(--grid-margin));
+      margin-left: calc(-1 * var(--page-margin));
 
       .M_CatalogBody {
-        padding-left: var(--grid-margin);
+        padding-left: var(--page-margin);
       }
     }
 
     .T_CatalogCard:nth-child(even) {
-      margin-right: calc(-1 * var(--grid-margin));
+      margin-right: calc(-1 * var(--page-margin));
+      border-right-width: 0;
 
       .M_CatalogBody {
-        padding-right: var(--grid-margin);
+        padding-right: var(--page-margin);
       }
     }
 
@@ -111,19 +141,38 @@
 
 @media (max-width: 768px) {
   .O_Catalog {
-    .M_CatalogHead {
-      padding-top: var(--space-6-25);
+    row-gap: var(--space-3);
+    padding-top: var(--space-6-25);
+
+    .M_CatalogHead .Label {
+      color: var(--color-ink);
     }
 
-    .T_CatalogCard:nth-child(n),
-    .M_CatalogCta {
-      min-height: var(--height-scope);
+    .T_CatalogCard:nth-child(n) .M_CatalogBody {
+      padding: var(--space-2);
+    }
+
+    /* девятая плитка без пары — строкой во всю ширину: фото слева, текст справа */
+    .T_CatalogCard:nth-last-child(2):nth-child(odd) {
+      grid-column: 1 / -1;
+      margin-right: calc(-1 * var(--page-margin));
+      border-right-width: 0;
+
+      .M_CatalogBody {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+      }
+
+      .M_CatalogTop {
+        grid-column: 1 / -1;
+      }
     }
 
     .M_CatalogCta {
       grid-column: 1 / -1;
-      margin-left: calc(-1 * var(--grid-margin));
-      padding-left: var(--grid-margin);
+      margin-left: calc(-1 * var(--page-margin));
+      padding-inline: var(--page-margin);
     }
   }
 }

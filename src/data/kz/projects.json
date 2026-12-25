@@ -24,46 +24,15 @@
     "items": [
       {
         "title": "TCO FGP жобасы",
-        "text": "Көлемдер жобалық изометрия бойынша есептелді.",
+        "text": "Denholm Zholdas үшін оқшаулау көлемін есептеу, материалдарды таңдау және жеткізу.",
         "href": "/project-tco-fgp.html",
         "tone": "solid"
-      },
-      {
-        "title": "TCO FGP жобасы",
-        "text": "Көлемдер жобалық изометрия бойынша есептелді.",
-        "href": "/project-tco-fgp.html",
-        "tone": "glass"
       },
       {
         "figure": {
-          "value": "300+",
+          "value": "500+",
           "caption": "Аяқталған жобалар"
         }
-      },
-      {
-        "title": "TCO FGP жобасы",
-        "text": "Көлемдер жобалық изометрия бойынша есептелді.",
-        "href": "/project-tco-fgp.html",
-        "tone": "solid"
-      },
-      {
-        "title": "TCO FGP жобасы",
-        "text": "Көлемдер жобалық изометрия бойынша есептелді.",
-        "href": "/project-tco-fgp.html",
-        "tone": "clear",
-        "wide": true
-      },
-      {
-        "title": "TCO FGP жобасы",
-        "text": "Көлемдер жобалық изометрия бойынша есептелді.",
-        "href": "/project-tco-fgp.html",
-        "tone": "solid"
-      },
-      {
-        "title": "TCO FGP жобасы",
-        "text": "Көлемдер жобалық изометрия бойынша есептелді.",
-        "href": "/project-tco-fgp.html",
-        "tone": "clear"
       }
     ]
   },

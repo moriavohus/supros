@@ -12,6 +12,7 @@
     .M_HeadTile {
       position: sticky;
       top: var(--pin-top);
+      transition: top var(--transition-base);
       padding: var(--space-8) var(--tile-pad) var(--tile-pad) 0;
     }
   }

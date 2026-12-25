@@ -61,7 +61,7 @@
   justify-content: flex-start;
   align-items: flex-start;
   gap: var(--space-5);
-  padding: var(--grid-margin);
+  padding: calc(var(--hero-top) + var(--grid-margin)) var(--grid-margin) var(--grid-margin); /* сверху — ещё и шапка */
   background: var(--color-glass-dark);
   color: var(--color-text-inverse);
   backdrop-filter: blur(var(--blur-l));
@@ -74,24 +74,20 @@
 }
 
 /* ===== O_Hero ===== */
-/* Первый экран (Figma 2373:24319): ровно вьюпорт под шапкой. Фон секции —
+/* Первый экран (Figma 2373:24319): ровно вьюпорт, шапка лежит поверх. Фон секции —
    слайдер снимков. Слева на две колонки стеклянная панель с заголовком,
    справа снимок виден как есть, у нижнего края — акцентная карточка. */
 
 .O_Hero {
   position: relative;
   isolation: isolate;
-  box-sizing: content-box;
-  height: var(--hero-h);
+  height: calc(var(--hero-h) + var(--hero-top));
   align-items: stretch;
-  padding-top: var(--hero-top);
 
   /* clip, а не hidden: hidden сделал бы секцию скролл-контейнером */
   overflow: clip;
 
-  /* слой снимков начинается под шапкой */
   .M_HeroSlider {
-    top: var(--hero-top);
     background: var(--color-surface-muted);
   }
 }
@@ -106,7 +102,7 @@
 
   .T_HeroTitle {
     gap: var(--space-5);
-    padding: var(--space-2-5) var(--grid-margin) var(--space-3-75);
+    padding: calc(var(--hero-top) + var(--space-2-5)) var(--grid-margin) var(--space-3-75);
 
     .A_Button {
       align-self: stretch;
@@ -129,6 +125,6 @@
 @media (max-height: 600px) {
   .O_Hero {
     height: auto;
-    min-height: var(--hero-h);
+    min-height: calc(var(--hero-h) + var(--hero-top));
   }
 }

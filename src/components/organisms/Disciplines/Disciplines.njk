@@ -1,12 +1,13 @@
-{#- O_Solutions: Service disciplines — слева липкая шапка, справа плашки услуг -#}
+{#- O_Solutions: Service disciplines (Figma 8hM2…:2:4207) — шапка секции (название слева,
+    лид справа), под ней плашки услуг в один ряд -#}
 {% from "molecules/SectionHead/SectionHead.njk" import SectionHead %}
 {% from "molecules/ServiceCard/ServiceCard.njk" import ServiceCard %}
 {% macro Disciplines(section) -%}
 <section class="O_Solutions W_Grid"{% if section.id %} id="{{ section.id }}"{% endif %}>
-  {{ SectionHead({ class: 'M_SolutionsIntro', badge: section.badge, badgeTone: 'accent', title: section.title, lead: section.lead }) }}
-  <div class="M_SolutionCards U_ExtendEnd">
+  {{ SectionHead({ class: 'M_SolutionsIntro', title: section.title, titleClass: 'Display Display--caps mTitle', lead: section.lead }) }}
+  <div class="M_SolutionCards">
     {% for card in section.cards %}
-    {{ ServiceCard(card, section.linkLabel) }}
+    {{ ServiceCard(card) }}
     {% endfor %}
   </div>
 </section>

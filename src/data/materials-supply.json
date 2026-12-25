@@ -82,6 +82,7 @@
   },
   "catalog": {
     "id": "catalog",
+    "cardsHref": "#request",
     "eyebrow": "Catalogue",
     "title": "Nine material groups",
     "lead": "Each group has its own page with product types, brands and data sheets.",

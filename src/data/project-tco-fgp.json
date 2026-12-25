@@ -26,9 +26,11 @@
   "project": {
     "contributionLabel": "What SUPROS contributed",
     "contribution": [
-      "Material Take-off. Quantities prepared using project isometrics.",
-      "Material Selection. Specification-based selection and approval support.",
-      "Material Supply. Procurement aligned to approved project requirements."
+      "Task. Prepare insulation specifications, then select and supply the materials.",
+      "Material take-off. MTO for thermal insulation materials based on ISO 3000 working drawings.",
+      "Material selection. Materials that met both efficiency criteria and the budget, with prompt client approval.",
+      "Material supply. Delivery in line with the project schedule.",
+      "Result. Precise material supply with minimal excess and waste, plus a database for tracking material sources and changes, used by the client's material team during storage and issue for installation."
     ],
     "facts": [
       {
@@ -38,10 +40,6 @@
       {
         "label": "Disciplines",
         "value": "Engineering · Materials Supply"
-      },
-      {
-        "label": "Status",
-        "value": "Pending client approval"
       }
     ],
     "image": {

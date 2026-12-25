@@ -9,6 +9,7 @@
     "video",
     "nav",
     "hero",
+    "process",
     "footer"
   ],
   "hero": {
@@ -31,7 +32,7 @@
     ],
     "badge": "Only NIA member in Kazakhstan",
     "title": "Smarter engineering \nfor industry",
-    "lead": "Engineering, digital technologies and advanced insulation solutions for safer, more energy-efficient industrial operations.",
+    "lead": "Engineering, materials supply and installation of insulation for industrial facilities: piping, vessels and process equipment.",
     "button": {
       "label": "Explore Solutions",
       "href": "/#services"
@@ -90,10 +91,47 @@
   "about": {
     "label": "About SUPROS",
     "text": "SUPROS is a Kazakhstan-based engineering and supply company specializing in industrial thermal insulation and energy efficiency. We combine engineering expertise, digital technologies and advanced insulation materials to help industrial companies reduce heat loss, optimize resource consumption and improve operational efficiency.",
+    "points": [
+      "Specification review and thickness checks",
+      "Thermal calculations",
+      "AI-assisted MTO with engineer verification",
+      "Audit of existing insulation"
+    ],
     "link": {
       "label": "Read More",
       "href": "/about.html"
     }
+  },
+  "numbers": {
+    "label": "SUPROS \nin numbers",
+    "stats": [
+      {
+        "value": "500+",
+        "caption": "Completed projects",
+        "mods": [
+          "pale",
+          "m-white"
+        ],
+        "bleed": "Sm"
+      },
+      {
+        "value": "50+",
+        "caption": "Qualified specialists",
+        "mods": [
+          "mid"
+        ],
+        "bleed": "Sm"
+      },
+      {
+        "value": "826 m²",
+        "caption": "Warehouse in Atyrau",
+        "mods": [
+          "pale",
+          "low"
+        ],
+        "bleed": "End"
+      }
+    ]
   },
   "clients": {
     "id": "clients",
@@ -103,9 +141,6 @@
       "href": "/about.html#clients"
     },
     "listLabel": "Clients"
-  },
-  "band": {
-    "title": "Our service areas"
   },
   "disciplines": {
     "id": "services",
@@ -121,14 +156,12 @@
       {
         "title": "Refractory services",
         "lead": "High-temperature lining work for fired process equipment.",
-        "tone": "pale",
         "icon": "audit",
         "href": "/refractory-services.html"
       },
       {
         "title": "Passive fire protection",
         "lead": "Protection of critical steel and equipment against specified fire scenarios.",
-        "tone": "bright",
         "icon": "mto",
         "href": "/passive-fire-protection.html"
       },
@@ -138,20 +171,33 @@
         "icon": "thermal",
         "href": "/protective-coatings.html"
       }
-    ],
-    "linkLabel": "Learn More"
+    ]
   },
   "process": {
     "id": "process",
     "title": "How we work",
     "steps": [
-      "Engineer",
-      "Source",
-      "Prefabricate",
-      "Execute",
-      "Verify"
-    ],
-    "note": "A connected technical and execution chain."
+      {
+        "title": "Engineer",
+        "text": "We review the specification and drawings, calculate insulation thickness and prepare an accurate material take-off before anything is ordered."
+      },
+      {
+        "title": "Source",
+        "text": "Materials from leading international manufacturers are selected to the specification, approved with the client and supplied from our own warehouse in Atyrau."
+      },
+      {
+        "title": "Prefabricate",
+        "text": "Insulation parts and metal jacketing are prepared in our Atyrau workshop — close to the project and connected to engineering."
+      },
+      {
+        "title": "Execute",
+        "text": "Work on site runs under supervision, to the approved method statements and the project schedule."
+      },
+      {
+        "title": "Verify",
+        "text": "Every stage is checked against the inspection and test plan, and the work is handed over with full records."
+      }
+    ]
   },
   "materials": {
     "id": "materials",

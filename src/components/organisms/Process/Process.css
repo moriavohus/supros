@@ -1,73 +1,207 @@
 /* ===== O_Process ===== */
-/* How we work (Figma main): белая колонка с заголовком (поля 60) и серая
-   часть на три колонки до края окна. Шаг — строка 120: поля 30, номер и
-   название Title 40 через 20, цвет accent-dark; строки разделены белой
-   линией. Под шагами подпись Body 16 с полями 30. */
+/* How we work (Figma 8hM2…:2:4269). Белая секция с полями 60: в колонке 1
+   метка, в колонках 2–4 этапы строками с полями 30 и линией снизу. Номер в
+   колонке 70, название Title 28. Открытый этап — плашка accent-soft с
+   описанием. Открыт не больше чем один этап (process.js). */
 
 .O_Process {
+  padding-block: var(--grid-margin);
   background: var(--color-surface);
+}
 
-  .M_ProcessTitle {
-    grid-column: 1 / 2;
-    padding-block: var(--grid-margin);
-    padding-right: var(--tile-pad);
-    color: var(--color-ink);
+.M_ProcessTitle {
+  grid-column: 1 / 2;
+  padding-right: var(--tile-pad);
+  color: var(--color-text-label);
+}
+
+.M_ProcessList {
+  grid-column: 2 / 5;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.M_ProcessStep {
+  --number-column: calc(var(--size-row-number) + var(--tile-pad));
+
+  border-bottom: var(--stroke) solid var(--color-line-accent);
+  color: var(--color-accent-deep);
+  transition: background-color var(--transition-base);
+}
+
+.M_ProcessName button {
+  display: grid;
+  width: 100%;
+  grid-template-columns: var(--number-column) minmax(0, 1fr) auto;
+  align-items: center;
+  padding: var(--tile-pad);
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline-color: currentcolor;
+    outline-offset: calc(-1 * var(--space-1));
+  }
+}
+
+.A_ProcessNumber {
+  color: var(--color-accent-mid);
+}
+
+/* плюс и минус в одной клетке, видно один; подложка 44 — у открытого этапа
+   и при наведении. Она выше строки названия, поэтому на высоту не влияет */
+.A_ProcessSign {
+  display: grid;
+  width: var(--size-icon-l);
+  height: var(--size-icon-l);
+  margin-block: calc(-1 * var(--space-1-25));
+  place-items: center;
+  border-radius: var(--radius-s);
+  transition: background-color var(--transition-base);
+
+  .A_Icon {
+    grid-area: 1 / 1;
   }
 
-  .M_ProcessBody {
-    grid-column: 2 / 5;
-    background: var(--color-surface-soft);
-    color: var(--color-accent-dark);
+  .A_Icon--minus-line {
+    visibility: hidden;
+  }
+}
+
+.M_ProcessStep.is-active {
+  background: var(--color-accent-soft);
+
+  .A_ProcessSign {
+    background: var(--color-accent-10);
   }
 
-  .M_ProcessList {
-    margin: 0;
-    padding: 0;
-    list-style: none;
+  .A_Icon--plus-line {
+    visibility: hidden;
   }
 
-  .M_ProcessStep {
-    display: flex;
-    align-items: baseline;
-    gap: var(--space-2-5);
-    padding: var(--tile-pad);
-    border-bottom: var(--stroke) solid var(--color-surface);
+  .A_Icon--minus-line {
+    visibility: visible;
+  }
+}
 
-    h3 {
-      color: inherit;
+@media (hover: hover) {
+  .M_ProcessStep:not(.is-active):hover {
+    background: var(--color-accent-soft);
+
+    .A_ProcessSign {
+      background: var(--color-accent-10);
     }
   }
+}
 
-  .M_ProcessNote {
-    padding: var(--tile-pad);
+.M_ProcessBody {
+  display: grid;
+  grid-template-rows: 1fr;
+}
+
+.M_ProcessDetail {
+  display: flex;
+  min-height: 0;
+  overflow: hidden;
+  flex-direction: column;
+  gap: var(--tile-pad);
+  padding-right: var(--tile-pad);
+  padding-left: calc(var(--tile-pad) + var(--number-column));
+  color: var(--color-accent-dark);
+
+  > p {
+    max-width: var(--size-measure-xl);
+  }
+
+  /* нижнее поле плашки: у самого блока оно не дало бы свернуть строку в ноль */
+  &::after {
+    content: '';
+  }
+}
+
+/* сворачиваем, только если скрипт сможет открыть */
+@media (scripting: enabled) {
+  .M_ProcessBody {
+    transition:
+      grid-template-rows var(--transition-base),
+      visibility var(--transition-base);
+  }
+
+  .M_ProcessDetail {
+    transition: opacity var(--transition-base);
+  }
+
+  .M_ProcessStep:not(.is-active) {
+    .M_ProcessBody {
+      grid-template-rows: 0fr;
+      visibility: hidden;
+    }
+
+    .M_ProcessDetail {
+      opacity: 0;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .M_ProcessBody,
+  .M_ProcessDetail {
+    transition: none;
   }
 }
 
 
 @media (max-width: 1024px) {
+  /* метка над этапами, этапы до краёв окна, текст на линии поля страницы */
   .O_Process {
-    .M_ProcessTitle,
-    .M_ProcessBody {
-      grid-column: 1 / -1;
-    }
+    row-gap: var(--tile-pad);
+  }
 
-    .M_ProcessTitle {
-      padding-block: var(--space-6-25) var(--space-3);
-    }
+  .M_ProcessTitle {
+    grid-column: 1 / -1;
+  }
+
+  .M_ProcessList {
+    grid-column: 1 / -1;
+    margin-inline: calc(-1 * var(--page-margin));
+  }
+
+  .M_ProcessName button {
+    padding-inline: var(--page-margin);
+  }
+
+  .M_ProcessDetail {
+    padding-right: var(--page-margin);
+    padding-left: calc(var(--page-margin) + var(--number-column));
   }
 }
 
-/* серая часть уже с полями страницы (U_BleedEnd на телефоне) — у строк
-   остаются только вертикальные поля */
 @media (max-width: 768px) {
   .O_Process {
-    .M_ProcessStep {
-      gap: var(--space-2);
-      padding: var(--space-3) 0;
-    }
+    row-gap: var(--space-2);
+    padding-block: var(--space-6-25);
+  }
 
-    .M_ProcessNote {
-      padding: var(--space-3) 0;
-    }
+  .M_ProcessTitle {
+    color: var(--color-ink);
+  }
+
+  .M_ProcessStep {
+    --number-column: var(--space-5);
+  }
+
+  .M_ProcessName button {
+    padding-block: var(--space-2-5);
+  }
+
+  /* с отступом под номер колонка текста слишком узкая */
+  .M_ProcessDetail {
+    padding-left: var(--page-margin);
   }
 }

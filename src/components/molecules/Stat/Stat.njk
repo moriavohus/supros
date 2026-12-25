@@ -2,7 +2,7 @@
     bleed (Start | Sm | End), mobileOnly, count (false — не анимировать) -#}
 {% macro Stat(stat) -%}
 <article class="T_Card T_Stat{% for m in stat.mods %} T_Stat--{{ m }}{% endfor %}{% if stat.mobileOnly %} U_MobileOnly{% endif %}{% if stat.bleed %} U_Bleed{{ stat.bleed }}{% endif %}">
-  <span class="Display mHeading"{% if stat.count !== false %} data-count{% endif %}>{{ stat.value }}</span>
+  <span class="Display Display--m mHeading"{% if stat.count !== false %} data-count{% endif %}>{{ stat.value }}</span>
   <span class="Subtitle mCaption">{{ stat.caption }}</span>
 </article>
 {%- endmacro %}

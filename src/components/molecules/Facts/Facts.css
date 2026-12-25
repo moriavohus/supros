@@ -22,8 +22,10 @@
     color: var(--color-text-inverse-muted);
   }
 
+  /* «900 м²» не рвётся: двойка не уходит на новую строку */
   dd {
     margin: 0;
+    white-space: nowrap;
   }
 }
 

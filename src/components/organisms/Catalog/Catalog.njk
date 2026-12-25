@@ -1,18 +1,20 @@
-{#- O_Catalog: каталог групп материалов (Figma «Catalogue» 2816:37632) — шапка раздела, плитки по четыре
+{#- O_Catalog: каталог групп материалов — шапка раздела, карточки по четыре
     в ряд и бирюзовый призыв на оставшиеся колонки последнего ряда.
-    catalog: id, eyebrow, title, lead, cards [CatalogCard], cta {title, text, button {label, href}} -#}
+    catalog: id, eyebrow, title, lead, cards [CatalogCard], cardsHref (куда ведут плитки), cta {title, text, button {label, href}} -#}
 {% from "molecules/CatalogCard/CatalogCard.njk" import CatalogCard %}
 {% from "atoms/Button/Button.njk" import Button %}
 {% macro Catalog(catalog) -%}
 <section class="O_Catalog W_Grid"{% if catalog.id %} id="{{ catalog.id }}"{% endif %}>
   <div class="M_CatalogHead">
-    <p class="Caps">{{ catalog.eyebrow }}</p>
-    <h2 class="Title Title--xl Title--tight mHeading">{{ catalog.title }}</h2>
-    <p class="Note">{{ catalog.lead }}</p>
+    <p class="Label mLabel">{{ catalog.eyebrow }}</p>
+    <div class="M_CatalogIntro">
+      <h2 class="Title Title--xl Title--tight mTitleL">{{ catalog.title }}</h2>
+      <p class="Note">{{ catalog.lead }}</p>
+    </div>
   </div>
   <ul class="M_CatalogList">
     {% for card in catalog.cards %}
-    {{ CatalogCard(card, ('0' if loop.index < 10 else '') ~ loop.index) }}
+    {{ CatalogCard(card, ('0' if loop.index < 10 else '') ~ loop.index, catalog.cardsHref) }}
     {% endfor %}
     <li class="M_CatalogCta">
       <div>

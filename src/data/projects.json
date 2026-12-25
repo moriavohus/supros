@@ -29,46 +29,15 @@
     "items": [
       {
         "title": "TCO FGP Project",
-        "text": "Quantities prepared using project isometrics.",
+        "text": "Insulation take-off, material selection and supply for Denholm Zholdas.",
         "href": "/project-tco-fgp.html",
         "tone": "solid"
-      },
-      {
-        "title": "TCO FGP Project",
-        "text": "Quantities prepared using project isometrics.",
-        "href": "/project-tco-fgp.html",
-        "tone": "glass"
       },
       {
         "figure": {
-          "value": "300+",
+          "value": "500+",
           "caption": "Completed projects"
         }
-      },
-      {
-        "title": "TCO FGP Project",
-        "text": "Quantities prepared using project isometrics.",
-        "href": "/project-tco-fgp.html",
-        "tone": "solid"
-      },
-      {
-        "title": "TCO FGP Project",
-        "text": "Quantities prepared using project isometrics.",
-        "href": "/project-tco-fgp.html",
-        "tone": "clear",
-        "wide": true
-      },
-      {
-        "title": "TCO FGP Project",
-        "text": "Quantities prepared using project isometrics.",
-        "href": "/project-tco-fgp.html",
-        "tone": "solid"
-      },
-      {
-        "title": "TCO FGP Project",
-        "text": "Quantities prepared using project isometrics.",
-        "href": "/project-tco-fgp.html",
-        "tone": "clear"
       }
     ]
   },

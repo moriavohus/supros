@@ -4,8 +4,8 @@
    стеклянная панель — серый 32% с размытием 16, поля 32 / 60 / 64 (у
    Fabrication 30 / 60 / 30). В панели крошки (под ними ещё 24), через 24
    название Display 80 капсом, лид через 16, цифры через 64, кнопка через 48.
-   Если у страницы своё фото справа (aside), под ним могут стоять плитки
-   цифр или бирюзовая карточка — тогда экран высотой 460. */
+   Если у страницы своё фото справа (aside), под ним может стоять
+   бирюзовая карточка — тогда экран высотой 460. */
 
 .O_PageHero {
   position: relative;
@@ -44,7 +44,11 @@
   .M_PageHeroBody {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
+
+    > :is(.Display, .A_Button) {
+      align-self: flex-start;
+    }
   }
 
   /* группы с контрастом отступов: крошки → название 64, название → лид 16,
@@ -67,8 +71,9 @@
     gap: var(--space-1);
   }
 
-  /* цифры (M_Facts) — через 40 под лидом */
+  /* цифры (M_Facts) — через 40 под лидом, во всю ширину панели */
   .M_PageHeroFacts {
+    align-self: stretch;
     margin-top: var(--space-5);
   }
 
@@ -76,7 +81,7 @@
     max-width: var(--size-measure-m);
   }
 
-  /* своё фото справа; плитки и карточка прижаты к низу */
+  /* своё фото справа; карточка прижата к низу */
   .M_PageHeroAside {
     position: relative;
     isolation: isolate;
@@ -89,20 +94,6 @@
       position: absolute;
       z-index: -1;
       inset: 0;
-    }
-  }
-
-  /* две плитки по колонкам сетки: левая шириной колонки, правая до края окна */
-  .M_PageHeroStats {
-    display: grid;
-    grid-template-columns: calc((100% - var(--page-margin)) / 2) minmax(0, 1fr);
-
-    .T_StatTile {
-      height: var(--height-stat-tile);
-    }
-
-    .T_StatTile:last-child {
-      padding-right: var(--page-margin);
     }
   }
 
@@ -122,7 +113,7 @@
   }
 }
 
-/* экран с плитками или карточкой под фото — 460 */
+/* экран с карточкой под фото — 460 */
 .O_PageHero--cards {
   min-height: var(--height-page-hero-m);
 }
@@ -141,14 +132,6 @@
       grid-column: 1 / -1;
       min-height: var(--height-page-hero-m);
       margin-left: calc(-1 * var(--grid-margin));
-    }
-
-    .M_PageHeroStats {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-
-      .T_StatTile:first-child {
-        padding-left: var(--grid-margin);
-      }
     }
 
     .M_PageHeroPromo {
@@ -189,7 +172,7 @@
     }
 
     /* своё фото под панелью растягивало первый экран до полутора: на телефоне
-       фото остаётся только фоном панели, плитки и карточка встают сразу под ней */
+       фото остаётся только фоном панели, карточка встаёт сразу под ней */
     .M_PageHeroAside {
       min-height: 0;
 
@@ -198,13 +181,8 @@
       }
     }
 
-    .M_PageHeroAside:not(:has(.M_PageHeroStats, .M_PageHeroPromo)) {
+    .M_PageHeroAside:not(:has(.M_PageHeroPromo)) {
       display: none;
-    }
-
-    .M_PageHeroStats .T_StatTile {
-      height: auto;
-      min-height: var(--height-stat-m);
     }
 
     .M_PageHeroPromo {

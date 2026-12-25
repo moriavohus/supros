@@ -11,6 +11,10 @@
  *
  * Выбор языка у логотипа — такой же раскрывающийся раздел.
  *
+ * При прокрутке вниз шапка прячется, при прокрутке вверх возвращается
+ * (data-header-hidden на <html>, переход в Header.css). Не прячется у
+ * самого верха страницы и пока открыто меню, раздел или поиск.
+ *
  * Везде открыт не больше чем один раздел. Esc, клик по ссылке, клик мимо
  * меню и смена раскладки всё сворачивают.
  */
@@ -95,4 +99,31 @@ if (toggle && menu) {
   });
 
   narrow.addEventListener('change', reset);
+
+  const STEP = 8; // мелкое дрожание прокрутки не считается
+  const search = header.querySelector('.O_Search');
+  let lastY = window.scrollY;
+  let frame = 0;
+
+  const setHidden = (hidden) =>
+    document.documentElement.toggleAttribute('data-header-hidden', hidden);
+
+  const isBusy = () => isOpen() || !search.hidden || groups.some((group) => group.open);
+
+  const onScroll = () => {
+    frame = 0;
+    // отскок за нижний край страницы — не прокрутка вверх
+    const maxY = document.documentElement.scrollHeight - window.innerHeight;
+    const y = Math.min(Math.max(window.scrollY, 0), maxY);
+    if (y <= header.offsetHeight) setHidden(false);
+    else if (Math.abs(y - lastY) < STEP) return;
+    else setHidden(y > lastY && !isBusy());
+    lastY = y;
+  };
+
+  window.addEventListener('scroll', () => (frame ||= requestAnimationFrame(onScroll)), {
+    passive: true,
+  });
+  // с клавиатуры в спрятанную шапку попасть можно — она выезжает
+  header.addEventListener('focusin', () => setHidden(false));
 }

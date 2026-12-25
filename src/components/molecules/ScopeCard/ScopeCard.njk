@@ -1,6 +1,5 @@
-{#- T_ScopeCard: пункт объёма работ — номер Display 64 и подпись с полоской (Figma 2816:35097). Ставится в <ol>.
+{#- T_ScopeCard: пункт объёма работ — номер Display 64 и подпись с полоской во всю ширину карточки (Figma 2816:35097). Ставится в <ol>.
     variant: rule — полоска между номером и подписью, подпись отбита на 12 (ценности Careers, Figma 2816:37201) -#}
-{% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
 {% macro ScopeCard(label, number, variant='') -%}
 <li class="T_ScopeCard{% if variant %} T_ScopeCard--{{ variant }}{% endif %}">
   <span class="Display Display--m" aria-hidden="true">{{ number }}</span>
@@ -8,7 +7,7 @@
   <span class="M_ScopeRule" aria-hidden="true"></span>
   <span class="Subtitle">{{ label }}</span>
   {% else %}
-  {{ LinkLine({ label: label }) }}
+  <span class="Subtitle M_ScopeLabel">{{ label }}</span>
   {% endif %}
 </li>
 {%- endmacro %}
