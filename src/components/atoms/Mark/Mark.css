@@ -1,5 +1,7 @@
 /* ===== A_Mark ===== */
-/* Монограмма маской, цвет surface-soft, квадрат по ширине места. */
+/* Монограмма маской, на всех страницах одним ровным серым, квадрат по
+   ширине места. На телефоне лежит за текстом секции, в правом
+   нижнем углу. */
 
 .A_Mark {
   display: block;
@@ -7,4 +9,25 @@
   aspect-ratio: 475.7 / 474.3;
   background: var(--color-surface-soft);
   mask: url('/src/images/logos/monogram.svg') no-repeat center / contain;
+}
+
+
+@media (max-width: 768px) {
+  .W_Grid:has(> .A_Mark) {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+
+  /* колонки сетки снимаем: иначе рамкой слою была бы область без полей,
+     а не вся секция. :nth-child(n) — вес выше правил секций */
+  .W_Grid > .A_Mark:nth-child(n) {
+    position: absolute;
+    z-index: -1;
+    right: 0;
+    bottom: 0;
+    grid-area: auto;
+    width: 57%;
+    height: auto;
+  }
 }

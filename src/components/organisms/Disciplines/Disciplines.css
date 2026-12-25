@@ -91,6 +91,8 @@
 
 @media (max-width: 768px) {
   .O_Solutions {
+    padding-bottom: 0;
+
     .M_SolutionsIntro {
       --head-gap: var(--space-2);
 

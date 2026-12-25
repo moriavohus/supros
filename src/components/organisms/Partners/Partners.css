@@ -9,7 +9,7 @@
   background: var(--color-surface);
   color: var(--color-accent-deep);
 
-  /* заголовок и подводка Lead 17 через 10 (Figma 2-7471) */
+  /* заголовок и подводка (стиль лидов секций) через 10 (Figma 2-7471) */
   .M_PartnersHead {
     display: flex;
     grid-column: 1 / -1;
@@ -44,13 +44,6 @@
       padding: var(--tile-pad) var(--space-2) var(--tile-pad) var(--tile-pad);
     }
 
-    ul {
-      display: grid;
-      flex: 1;
-      grid-auto-flow: column;
-      grid-auto-columns: minmax(0, 1fr);
-    }
-
     li {
       display: grid;
       place-items: center;
@@ -79,6 +72,30 @@
   --tile-muted: var(--color-accent-dark);
 }
 
+/* на широком экране лента стоит: один список ячейками, копии скрыты */
+@media (min-width: 769px) {
+  .O_Partners .M_Manufacturers {
+    .W_Marquee {
+      flex: 1;
+    }
+
+    .M_MarqueeList {
+      display: grid;
+      flex: 1;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(0, 1fr);
+      align-items: stretch;
+      gap: 0;
+      padding: 0;
+      animation: none;
+    }
+
+    .M_MarqueeList[aria-hidden] {
+      display: none;
+    }
+  }
+}
+
 
 @media (max-width: 1024px) {
   .O_Partners {
@@ -102,7 +119,7 @@
         padding-left: var(--grid-margin);
       }
 
-      ul {
+      .M_MarqueeList {
         min-height: var(--height-scope);
       }
     }
@@ -110,8 +127,10 @@
 }
 
 @media (max-width: 768px) {
+  /* снизу поля нет: секция кончается серым полем производителей, а дальше
+     идёт белая секция со своим полем */
   .O_Partners {
-    padding-block: var(--space-6-25);
+    padding-block: var(--space-6-25) 0;
 
     .M_PartnersHead {
       padding-block: 0 var(--space-5);
@@ -131,14 +150,50 @@
       }
     }
 
-    .M_Manufacturers ul {
-      grid-auto-flow: row;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      min-height: 0;
+    /* номера и рисунка у этих плиток нет: пустая верхняя строка давала дыру */
+    .M_InfoTileTop {
+      display: none;
     }
 
-    .M_Manufacturers li {
-      min-height: var(--height-stat-m);
+    .M_Memberships .T_InfoTile + .T_InfoTile {
+      border-top: var(--stroke) solid var(--color-line-accent);
+    }
+
+    /* производители — светлое поле без рамок, логотипы бегущей строкой от
+       края до края. Белый фон снимков прячет умножение: оно на всей ленте,
+       внутри движущегося списка не сработало бы */
+    .M_Manufacturers {
+      gap: var(--tile-pad);
+      padding-block: var(--tile-pad);
+      background: var(--color-surface-case);
+
+      h3 {
+        padding: 0 var(--grid-margin);
+      }
+
+      .W_Marquee {
+        --marquee-gap: var(--space-5);
+        --marquee-time: var(--marquee-fast);
+
+        mix-blend-mode: multiply;
+      }
+
+      .M_MarqueeList {
+        min-height: 0;
+      }
+
+      li {
+        flex: none;
+        padding: 0;
+        border: 0;
+        background: none;
+      }
+
+      img {
+        width: auto;
+        max-width: calc(2 * var(--space-10));
+        max-height: var(--space-5);
+      }
     }
   }
 }

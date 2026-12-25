@@ -1,5 +1,6 @@
 {#- O_Quotes: письма-рекомендации (Figma «Letters grid» 2816:36803) — заголовок и плитки отзывов по четыре.
-    quotes: id, title, items [{text, name, role}] -#}
+    quotes: id, title, items [{text, name, role}]. Перевод строки в title — обычный пробел: он не даёт
+    приклеить предлог к длинному слову, иначе на телефоне слово рвётся -#}
 {% from "molecules/QuoteTile/QuoteTile.njk" import QuoteTile %}
 {% macro Quotes(quotes) -%}
 <section class="O_Quotes W_Grid"{% if quotes.id %} id="{{ quotes.id }}"{% endif %}>

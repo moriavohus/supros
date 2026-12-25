@@ -1,7 +1,8 @@
 {#- T_Service: плашка услуги (Figma 8hM2…:2:4207) — вся плашка ссылка: название сверху,
-    бирюзовый рисунок в правом верхнем углу, описание внизу.
+    бирюзовый рисунок в правом верхнем углу, описание внизу, на телефоне под ним ссылка со стрелкой.
     card: title, lead, href, icon (рисунок), tag (ярлык) -#}
 {% from "atoms/Icon/Icon.njk" import Icon %}
+{% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
 {% from "atoms/Tag/Tag.njk" import Tag %}
 {% macro ServiceCard(card) -%}
 <a class="T_Card T_Service" href="{{ card.href }}">
@@ -9,5 +10,6 @@
   {% if card.icon %}{{ Icon(card.icon) }}{% endif %}
   {% if card.tag %}{{ Tag(card.tag, false) }}{% endif %}
   <p class="A_CardLead Subtitle mBody">{{ card.lead }}</p>
+  {{ LinkLine({ label: ui.learnMore, icon: 'diagonal-glyph', pad: true, wide: true }) }}
 </a>
 {%- endmacro %}

@@ -1,6 +1,7 @@
 {#- O_About (Figma main «About SUPROS»): метка, один абзац Title 28 цветом
     text-deep, через 40 ссылка; монограмма справа -#}
 {% from "atoms/LinkLine/LinkLine.njk" import LinkLine %}
+{% from "atoms/Mark/Mark.njk" import Mark %}
 {% macro About(about) -%}
 <section class="O_About W_Grid">
   <p class="M_AboutLabel Label">{{ about.label }}</p>
@@ -8,6 +9,6 @@
     <h2 class="Title Title--l mHeading" data-reveal>{{ about.text }}</h2>
     {{ LinkLine(about.link) }}
   </div>
-  <span class="A_Mark" aria-hidden="true"></span>
+  {{ Mark() }}
 </section>
 {%- endmacro %}

@@ -45,7 +45,7 @@
   },
   "letters": {
     "id": "letters",
-    "title": "Letters of recommendation",
+    "title": "Letters of\nrecommendation",
     "items": [
       { "text": "SUPROS delivered the insulation scope on schedule and without a single HSE incident. Their engineers were on site whenever we needed them.", "name": "Name Surname", "role": "Project Manager, Client company" },
       { "text": "The material take-off from our isometrics came back in days, not weeks — and the quantities matched what we actually installed.", "name": "Name Surname", "role": "Engineering Lead, Client company" },

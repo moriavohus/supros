@@ -24,6 +24,12 @@
     align-items: center;
     gap: var(--space-2-5);
   }
+
+  /* в разметке согласие раньше кнопки: сначала галочка, потом отправка.
+     На широком экране кнопка стоит слева, на телефоне — под согласием */
+  .M_FormActions .A_Button {
+    order: -1;
+  }
 }
 
 
@@ -31,5 +37,14 @@
   .M_RequestForm .M_FieldList {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-2);
+  }
+
+  .M_RequestForm .M_FormActions {
+    flex-direction: column;
+    align-items: stretch;
+
+    .A_Button {
+      order: 0;
+    }
   }
 }

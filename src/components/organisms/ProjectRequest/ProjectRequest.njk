@@ -27,8 +27,8 @@
     </div>
     {{ Upload(request.form.upload) }}
     <div class="M_FormActions">
-      {{ Button({ label: request.form.submit, type: 'submit', variant: 'strong' }) }}
       {{ Consent(request.form.consent, 'Note') }}
+      {{ Button({ label: request.form.submit, type: 'submit', variant: 'strong' }) }}
     </div>
   </form>
 </section>

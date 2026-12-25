@@ -1,6 +1,7 @@
 /* ===== O_Quotes ===== */
 /* Бирюзовая полоса с полями 60 (Figma 2816:36803): заголовок Display 64
-   белым с полями 60, под ним четыре отзыва встык, крайние до краёв окна. */
+   белым с полями 60, под ним четыре отзыва встык, крайние до краёв окна.
+   На телефоне отзывы листаются каруселью. */
 
 .O_Quotes {
   padding-block: var(--space-7-5);
@@ -61,14 +62,31 @@
       padding-block: 0 var(--space-5);
     }
 
+    /* письма листаются пальцем: лента до краёв окна, справа виден край
+       следующего письма. Полосу прокрутки не показываем */
     .M_QuoteList {
-      grid-template-columns: minmax(0, 1fr);
+      display: flex;
+      margin-inline: calc(-1 * var(--grid-margin));
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
     }
 
     .T_QuoteTile:nth-child(n) {
-      min-height: 0;
-      margin-inline: calc(-1 * var(--grid-margin));
+      flex: 0 0 85%;
+      margin-inline: 0;
       padding-inline: var(--grid-margin);
+      scroll-snap-align: start;
+    }
+
+    /* через одно без заливки, чтобы соседние письма не сливались */
+    .T_QuoteTile:nth-child(even) {
+      background: none;
     }
   }
 }

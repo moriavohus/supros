@@ -1,11 +1,12 @@
 {#- T_InfoTile: плитка 345 (Figma Web/Info tile 2665:15622) — номер и иллюстрация сверху,
-    заголовок Subtitle 20 и текст Note 14 снизу. Вся плитка — ссылка, если есть href.
+    заголовок Subtitle 20 и текст Note 14 снизу. Вся плитка — ссылка, если есть href (на телефоне — со стрелкой).
     tile: title, text, illustration, href; tone: strong (бирюзовая) | accent (бледная, текущая) | light (серая);
     number — «01», у плитки-призыва без номера. Ставится в <ul>.
     opts: numberClass (Note по умолчанию; в ценностях Company — Subtitle), titleClass (Subtitle по умолчанию; в членстве Company — Title 28), class (U_BleedStart | U_BleedEnd и раскладка),
     current — ссылка на текущую страницу (aria-current, вид не меняется),
     tone также deep (тёмная бирюза) и glass (серое стекло на фото) — плитки ценностей. -#}
 {% from "atoms/Illustration/Illustration.njk" import Illustration %}
+{% from "atoms/Icon/Icon.njk" import Icon %}
 {% macro InfoTile(tile, tone='strong', number='', opts={}) -%}
 {% set tag = 'a' if tile.href else 'div' %}
 <li class="T_InfoTile T_InfoTile--{{ tone }}{% if opts.class %} {{ opts.class }}{% endif %}">
@@ -18,6 +19,7 @@
       <span class="{{ opts.titleClass or 'Subtitle' }}">{{ tile.title }}</span>
       <span class="Note">{{ tile.text }}</span>
     </span>
+    {% if tile.href %}{{ Icon('diagonal-glyph', 'A_InfoTileArrow') }}{% endif %}
   </{{ tag }}>
 </li>
 {%- endmacro %}

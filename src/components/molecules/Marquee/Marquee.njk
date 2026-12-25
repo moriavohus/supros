@@ -1,6 +1,6 @@
 {#- W_Marquee: бегущая строка логотипов. Первый список читается
     скринридером, копии (copies − 1) нужны для бесшовной склейки и скрыты.
-    props: logos [{src, alt, width, height}], variant (clients | partners),
+    props: logos [{src, alt, width, height}] (без src — name текстом), variant (clients | partners | manufacturers),
            itemClass (A_ClientLogo | A_PartnerChip), label, copies -#}
 {% from "atoms/Image/Image.njk" import Image %}
 {% macro Marquee(props) -%}
@@ -9,7 +9,8 @@
   <ul class="M_MarqueeList"{% if loop.first %} aria-label="{{ props.label }}"{% else %} aria-hidden="true"{% endif %}>
     {% for logo in props.logos %}
     <li class="{{ props.itemClass }}">
-      {{ Image({ src: logo.src, alt: (logo.alt if copy == 0 else ''), width: logo.width or 100, height: logo.height or 100 }) }}
+      {% if logo.src %}{{ Image({ src: logo.src, alt: (logo.alt if copy == 0 else ''), width: logo.width or 100, height: logo.height or 100 }) }}{% else %}<span class="Subtitle mBody">{{ logo.name }}</span>{% endif %}
+
     </li>
     {% endfor %}
   </ul>

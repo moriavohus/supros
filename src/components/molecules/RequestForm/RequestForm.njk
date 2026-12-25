@@ -13,8 +13,8 @@
   </div>
 
   <div class="M_FormActions">
-    {{ Button({ label: form.submit, type: 'submit', variant: opts.buttonVariant }) }}
     {{ Consent(form.consent, opts.consentClass or 'Body Body--l mInput') }}
+    {{ Button({ label: form.submit, type: 'submit', variant: opts.buttonVariant }) }}
   </div>
 </form>
 {%- endmacro %}

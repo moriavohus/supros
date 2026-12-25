@@ -31,7 +31,7 @@
   }
 
   /* рисунок не участвует в раскладке: силуэт за названием, у правого края */
-  .A_Icon {
+  > .A_Icon {
     --icon-size: var(--size-illustration);
 
     position: absolute;
@@ -44,7 +44,7 @@
 
   /* этот рисунок залит плотно, остальные — тонкой полупрозрачной линией:
      цвет светлее, чтобы на вид они были равны */
-  .A_Icon--mto {
+  > .A_Icon--mto {
     color: var(--color-accent-mid);
   }
 
@@ -62,7 +62,7 @@
     transform: scaleY(1);
   }
 
-  .A_Icon {
+  > .A_Icon {
     color: var(--color-white-60);
   }
 
@@ -71,16 +71,48 @@
   }
 }
 
+/* ссылка нужна только там, где нет наведения, — на телефоне */
+.T_Service .A_LinkLine {
+  display: none;
+}
+
 
 @media (max-width: 768px) {
   .T_Service {
-    min-height: var(--height-scope);
+    --line-color: var(--color-line-accent);
 
-    /* мельче, чтобы не заходить на описание */
-    .A_Icon {
+    min-height: 0;
+    gap: var(--space-2);
+
+    /* название держит высоту рисунка, чтобы тот не заходил на описание */
+    h3 {
+      min-height: var(--space-10);
+    }
+
+    > .A_Icon {
       --icon-size: var(--space-10);
 
       right: var(--space-2);
+    }
+
+    .A_LinkLine {
+      display: grid;
+    }
+
+    .A_IconPad {
+      display: grid;
+      border-radius: var(--radius-s);
+      background: var(--color-accent-10);
+      transition: background var(--transition-base);
+    }
+  }
+
+  .T_Service:hover,
+  .T_Service:focus-visible {
+    --line-color: var(--color-white-30);
+
+    .A_IconPad {
+      background: var(--color-white-10);
     }
   }
 }

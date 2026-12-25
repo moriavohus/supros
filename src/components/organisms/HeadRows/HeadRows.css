@@ -58,6 +58,16 @@
       margin-left: calc(-1 * var(--grid-margin));
     }
 
+    /* плитки столбиком: плашка кончается вместе с последней строкой,
+       без пустой полосы и линии под ней */
+    .M_HeadRowsList:nth-child(n) {
+      padding-bottom: 0;
+    }
+
+    .M_NumberedRow:last-child {
+      border-bottom: 0;
+    }
+
     .M_NumberedRow {
       padding-left: var(--grid-margin);
     }

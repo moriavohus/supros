@@ -1,13 +1,19 @@
 {#- O_Partners: партнёры и членство (Figma «Partners grid v2» 2816:36867) — заголовок, две плитки членства
     (Web/Info tile, бледная бирюза) и панель производителей. partners: id, title, lead, memberships [{title, text}],
-    manufacturers {title, items [{name, logo {src, width, height}}]} — без logo название набрано текстом -#}
+    manufacturers {title, items [{name, logo {src, width, height}}]} — без logo название набрано текстом.
+    На десктопе логотипы ячейками в ряд, на телефоне бегущей строкой -#}
 {% from "molecules/InfoTile/InfoTile.njk" import InfoTile %}
-{% from "atoms/Image/Image.njk" import Image %}
+{% from "molecules/Marquee/Marquee.njk" import Marquee %}
 {% macro Partners(partners) -%}
+{% set logos = [] %}
+{% for brand in partners.manufacturers.items %}
+{% set logo = brand.logo or {} %}
+{% set _ = logos.push({ name: brand.name, src: logo.src, alt: brand.name, width: logo.width, height: logo.height }) %}
+{% endfor %}
 <section class="O_Partners W_Grid"{% if partners.id %} id="{{ partners.id }}"{% endif %}>
   <div class="M_PartnersHead">
     <h2 class="Display Display--m mTitle" data-reveal>{{ partners.title }}</h2>
-    {% if partners.lead %}<p class="Lead Lead--medium">{{ partners.lead }}</p>{% endif %}
+    {% if partners.lead %}<p class="Subtitle mBody">{{ partners.lead }}</p>{% endif %}
   </div>
   <ul class="M_Memberships">
     {% for item in partners.memberships %}
@@ -16,11 +22,7 @@
   </ul>
   <div class="M_Manufacturers U_ExtendEnd">
     <h3 class="Title Title--l Title--medium mHeading">{{ partners.manufacturers.title }}</h3>
-    <ul>
-      {% for brand in partners.manufacturers.items %}
-      <li>{% if brand.logo %}{{ Image({ src: brand.logo.src, alt: brand.name, width: brand.logo.width, height: brand.logo.height }) }}{% else %}<span class="Subtitle mBody">{{ brand.name }}</span>{% endif %}</li>
-      {% endfor %}
-    </ul>
+    {{ Marquee({ logos: logos, variant: 'manufacturers', itemClass: 'A_ManufacturerLogo', label: partners.manufacturers.title, copies: 3 }) }}
   </div>
 </section>
 {%- endmacro %}

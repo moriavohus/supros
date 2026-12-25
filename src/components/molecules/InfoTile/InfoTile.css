@@ -110,6 +110,11 @@
   transition: color var(--transition-base);
 }
 
+/* стрелка нужна только там, где нет наведения, — на телефоне */
+.A_InfoTileArrow {
+  display: none;
+}
+
 
 @media (max-width: 768px) {
   .T_InfoTile {
@@ -117,6 +122,19 @@
   }
 
   .M_InfoTileBody {
+    position: relative;
     gap: var(--space-5);
+  }
+
+  /* у стрелки свои поля 8 внутри файла: рисунок встаёт на поле плитки */
+  .A_InfoTileArrow {
+    position: absolute;
+    right: calc(var(--tile-pad) - var(--space-1));
+    bottom: calc(var(--tile-pad) - var(--space-1));
+    display: block;
+  }
+
+  .M_InfoTileBody:has(.A_InfoTileArrow) .M_InfoTileText {
+    padding-right: var(--space-5);
   }
 }

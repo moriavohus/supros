@@ -67,9 +67,5 @@
 @media (max-width: 768px) {
   .O_MarkStatement {
     padding-block: var(--space-6-25);
-
-    .M_MarkStatementMark {
-      display: none;
-    }
   }
 }
